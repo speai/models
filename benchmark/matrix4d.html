@@ -22,7 +22,7 @@
 <script src="../brand.js?v=2348e91866d3"></script>
 <link href="../brand.css?v=2348e91866d3" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
-<link href="https://models.specul.com/en/benchmark/matrix4d.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"选型矩阵 4D：点选显存与量化档，看估算分 | 模型站","description":"先选模型，再按显存档位、量化族、位宽、发布方/口径逐层点选收窄；散点图与表格实时显示每个量化档在所选基准上的估算质量分。","url":"https://models.specul.com/benchmark/matrix4d.html","inLanguage":"zh-CN","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul Models","url":"https://models.specul.com/"}}</script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"选型矩阵 4D：点选显存与量化档，看估算分 | 模型站","description":"先选模型，再按显存档位、量化族、位宽、发布方/口径逐层点选收窄；散点图与表格实时显示每个量化档在所选基准上的估算质量分。","url":"https://models.specul.com/benchmark/matrix4d.html","inLanguage":"zh-CN","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul Models","url":"https://models.specul.com/"}}</script></head>
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a><header class="site-header">
 <div class="container site-bar">
 <a class="brand" href="https://specul.com/" title="投机取巧">
@@ -51,7 +51,7 @@
 <span class="nav-tools">
 <a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
 <button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="https://models.specul.com/en/benchmark/matrix4d.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+<a aria-label="Switch to English" class="icon-btn" href="/en/benchmark/matrix4d.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -84,7 +84,7 @@
 <nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
 </div>
 </aside>
-<main id="main" class="bw-wrap">
+<main class="bw-wrap" id="main">
 <style>
 .bw-wrap{max-width:var(--container);margin:0 auto;padding:0 0 var(--section-pad)}
 .bw-hero{margin:0 0 1.5em}.bw-hero h1{font-size:var(--display-sub);margin:0 0 .28em;line-height:1.12}
@@ -159,27 +159,27 @@ select.bw-sel{background:var(--panel);color:var(--ink);border:1px solid var(--li
 <section class="bw-hero"><h1>量化选型矩阵 4D</h1><p>点选你的显存预算与量化档，直接看这一档在指定基准上大约能跑多少分。官方分 × 保真度 = 估算分。</p><span class="bw-badge">四维筛选 × 估算分 · 2026-12-08 · 公开一手数据</span><a class="bw-sib" href="./index.html">看方法说明 →</a></section>
 <section class="bw-card"><h2>基准任务</h2>
 <p class="bw-sub">点选一个基准，散点图与明细表会立即换成该任务上的估算分。</p>
-<div class="pk-metrics" id="pkMetric"><button class="pk-metric" data-key="tb" aria-pressed="true">Terminal Bench 4.1</button><button class="pk-metric" data-key="ds" aria-pressed="false">DeepSWE v1.1</button><button class="pk-metric" data-key="fc" aria-pressed="false">FrontierCode 2.0</button><button class="pk-metric" data-key="nl" aria-pressed="false">NL2Repo</button><button class="pk-metric" data-key="apex" aria-pressed="false">APEX Agents 1.1</button><button class="pk-metric" data-key="work" aria-pressed="false">Work360</button><button class="pk-metric" data-key="auto" aria-pressed="false">AutomationBench-AA</button><button class="pk-metric" data-key="health" aria-pressed="false">HealthBench Pro</button><button class="pk-metric" data-key="gpqa" aria-pressed="false">GPQA</button><button class="pk-metric" data-key="chart" aria-pressed="false">Chartography</button><button class="pk-metric" data-key="video" aria-pressed="false">VideoIndex</button><button class="pk-metric" data-key="brief" aria-pressed="false">AA-Briefcase (Elo)</button></div>
+<div class="pk-metrics" id="pkMetric"><button aria-pressed="true" class="pk-metric" data-key="tb">Terminal Bench 4.1</button><button aria-pressed="false" class="pk-metric" data-key="ds">DeepSWE v1.1</button><button aria-pressed="false" class="pk-metric" data-key="fc">FrontierCode 2.0</button><button aria-pressed="false" class="pk-metric" data-key="nl">NL2Repo</button><button aria-pressed="false" class="pk-metric" data-key="apex">APEX Agents 1.1</button><button aria-pressed="false" class="pk-metric" data-key="work">Work360</button><button aria-pressed="false" class="pk-metric" data-key="auto">AutomationBench-AA</button><button aria-pressed="false" class="pk-metric" data-key="health">HealthBench Pro</button><button aria-pressed="false" class="pk-metric" data-key="gpqa">GPQA</button><button aria-pressed="false" class="pk-metric" data-key="chart">Chartography</button><button aria-pressed="false" class="pk-metric" data-key="video">VideoIndex</button><button aria-pressed="false" class="pk-metric" data-key="brief">AA-Briefcase (Elo)</button></div>
 </section>
 <section class="bw-card"><h2>点阵图 · 体积 × 估算分</h2><p class="bw-sub">横轴 = 体积 GB（越靠左越省显存） · 纵轴 = 估算分（越靠上质量越高） · 竖线 = 24GB 单卡预算；点选锁定、悬停看详情。</p>
-<svg id="pkPlot" class="pk-plot" viewBox="0 0 980 520" role="img"></svg>
+<svg class="pk-plot" id="pkPlot" role="img" viewbox="0 0 980 520"></svg>
 <div class="pk-legend" id="pkLegend"></div>
-<div class="pk-ctrl" style="margin-top:.6em"><button class="bw-btn" id="pkReset">重置选中</button><label style="font-size:.85em;color:var(--ink-dim)"><input type="checkbox" id="pkLabels"/> 显示档位标签</label><span class="pk-stat" id="pkChartStat"></span></div>
+<div class="pk-ctrl" style="margin-top:.6em"><button class="bw-btn" id="pkReset">重置选中</button><label style="font-size:.85em;color:var(--ink-dim)"><input id="pkLabels" type="checkbox"/> 显示档位标签</label><span class="pk-stat" id="pkChartStat"></span></div>
 </section>
 <section class="bw-card"><h2>① 模型 — ⑤ 发布方 / 评测口径</h2>
 <p class="bw-sub">先选模型 → 再用下面的标签逐层收窄（同一层内多选＝“或”，不同层之间＝“且”）→ 点散点图上的点锁定到表格。</p>
 <div class="pk-models" id="pkModels"></div>
 <div class="pk-layers">
-  <div class="pk-layer"><h3>② 显存档位</h3><p>GGUF 体积所在区间，以及是否落在 24GB 单卡预算内</p><div class="pk-chips" id="pkVram"></div></div>
-  <div class="pk-layer"><h3>③ 量化族</h3><p>量化族；同一档位跨发布方数值不可横比</p><div class="pk-chips" id="pkQuant"></div></div>
-  <div class="pk-layer"><h3>④ 位宽</h3><p>量化位宽；越低越省体积，但退化风险越高</p><div class="pk-chips" id="pkBits"></div></div>
-  <div class="pk-layer" style="grid-column:1/-1"><h3>⑤ 发布方 / 评测口径</h3><p>发布方 + 该面板实际测过的任务，决定保真度怎么算</p><div class="pk-chips" id="pkProvider"></div><div class="pk-chips" id="pkProtocol" style="margin-top:.5em"></div></div>
+<div class="pk-layer"><h3>② 显存档位</h3><p>GGUF 体积所在区间，以及是否落在 24GB 单卡预算内</p><div class="pk-chips" id="pkVram"></div></div>
+<div class="pk-layer"><h3>③ 量化族</h3><p>量化族；同一档位跨发布方数值不可横比</p><div class="pk-chips" id="pkQuant"></div></div>
+<div class="pk-layer"><h3>④ 位宽</h3><p>量化位宽；越低越省体积，但退化风险越高</p><div class="pk-chips" id="pkBits"></div></div>
+<div class="pk-layer" style="grid-column:1/-1"><h3>⑤ 发布方 / 评测口径</h3><p>发布方 + 该面板实际测过的任务，决定保真度怎么算</p><div class="pk-chips" id="pkProvider"></div><div class="pk-chips" id="pkProtocol" style="margin-top:.5em"></div></div>
 </div>
 <div class="pk-ctrl" style="margin-top:1em">
-  <button class="bw-btn" id="pkClear">清空筛选</button>
-  <button class="bw-btn" id="pkPrimary">只看推荐主档</button>
-  <button class="bw-btn" id="pk24">只看 24GB 内</button>
-  <span class="pk-stat" id="pkStat"></span>
+<button class="bw-btn" id="pkClear">清空筛选</button>
+<button class="bw-btn" id="pkPrimary">只看推荐主档</button>
+<button class="bw-btn" id="pk24">只看 24GB 内</button>
+<span class="pk-stat" id="pkStat"></span>
 </div>
 </section>
 <section class="bw-card"><h2>筛选结果明细</h2>
@@ -349,4 +349,4 @@ $('pkReset').onclick=function(){state.lockedId=null;drawChart(chartRows)};
 $('pkLabels').onchange=function(ev){state.showLabels=ev.target.checked;drawChart(chartRows)};
 buildModelBtns();buildLayers();render();
 })();
-</script></body></html>
+</script></html>

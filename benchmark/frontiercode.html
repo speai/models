@@ -22,7 +22,7 @@
 <script src="../brand.js?v=2348e91866d3"></script>
 <link href="../brand.css?v=2348e91866d3" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
-<link href="https://models.specul.com/en/benchmark/frontiercode.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/benchmark/frontiercode.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/benchmark/frontiercode.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"FrontierCode 2.0 · 模型站","description":"把模型官方基准分与各量化档的保真度相乘，估算每个模型、每个量化、每个体积下大致能达到的质量跑分；12 项基准逐项成页，可多选对比。","url":"https://models.specul.com/benchmark/frontiercode.html","inLanguage":"zh-CN","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul Models","url":"https://models.specul.com/"}}</script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"FrontierCode 2.0 · 模型站","description":"把模型官方基准分与各量化档的保真度相乘，估算每个模型、每个量化、每个体积下大致能达到的质量跑分；12 项基准逐项成页，可多选对比。","url":"https://models.specul.com/benchmark/frontiercode.html","inLanguage":"zh-CN","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul Models","url":"https://models.specul.com/"}}</script></head>
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a><header class="site-header">
 <div class="container site-bar">
 <a class="brand" href="https://specul.com/" title="投机取巧">
@@ -51,7 +51,7 @@
 <span class="nav-tools">
 <a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
 <button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="https://models.specul.com/en/benchmark/frontiercode.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+<a aria-label="Switch to English" class="icon-btn" href="/en/benchmark/frontiercode.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -84,7 +84,7 @@
 <nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
 </div>
 </aside>
-<main id="main" class="bw-wrap">
+<main class="bw-wrap" id="main">
 <style>
 .bw-wrap{max-width:var(--container);margin:0 auto;padding:0 0 var(--section-pad)}
 .bw-hero{margin:0 0 1.5em}.bw-hero h1{font-size:var(--display-sub);margin:0 0 .28em;line-height:1.12}
@@ -168,13 +168,13 @@ select.bw-sel{background:var(--panel);color:var(--ink);border:1px solid var(--li
 <section class="bw-hero"><h1>FrontierCode 2.0</h1><p>Frontier code generation · 官方跑分 × 量化保真度 = 估算质量分。纵向比同一模型的不同档位，横向比不同模型、不同体积。</p></section>
 <section class="bw-card"><h2>核心方法</h2><div class="bw-formula">估算分(M, Q, T) = 官方分(M, T) × 保真度(Q) ÷ 100</div>
 <p class="bw-sub">官方分来自 Qwen 官方四模型同协议原权重表；保真度来自各发布方对自己量化档的实测保持率（面板内逐测试几何平均）。两层来自不同评测，结果是方向性估算，不是实测分。</p>
-<div class="bw-ctrl" style="margin-top:.8em"><a class="bw-btn" href="./terminal-bench.html">Terminal Bench 4.1</a><a class="bw-btn" href="./deepswe.html">DeepSWE v1.1</a><a class="bw-btn" href="./frontiercode.html" aria-pressed="true">FrontierCode 2.0</a><a class="bw-btn" href="./nl2repo.html">NL2Repo</a><a class="bw-btn" href="./apex-agents.html">APEX Agents 1.1</a><a class="bw-btn" href="./work360.html">Work360</a><a class="bw-btn" href="./automationbench.html">AutomationBench-AA</a><a class="bw-btn" href="./healthbench.html">HealthBench Pro</a><a class="bw-btn" href="./gpqa.html">GPQA</a><a class="bw-btn" href="./chartography.html">Chartography</a><a class="bw-btn" href="./videoindex.html">VideoIndex</a><a class="bw-btn" href="./aa-briefcase.html">AA-Briefcase (Elo)</a></div></section>
+<div class="bw-ctrl" style="margin-top:.8em"><a class="bw-btn" href="./terminal-bench.html">Terminal Bench 4.1</a><a class="bw-btn" href="./deepswe.html">DeepSWE v1.1</a><a aria-pressed="true" class="bw-btn" href="./frontiercode.html">FrontierCode 2.0</a><a class="bw-btn" href="./nl2repo.html">NL2Repo</a><a class="bw-btn" href="./apex-agents.html">APEX Agents 1.1</a><a class="bw-btn" href="./work360.html">Work360</a><a class="bw-btn" href="./automationbench.html">AutomationBench-AA</a><a class="bw-btn" href="./healthbench.html">HealthBench Pro</a><a class="bw-btn" href="./gpqa.html">GPQA</a><a class="bw-btn" href="./chartography.html">Chartography</a><a class="bw-btn" href="./videoindex.html">VideoIndex</a><a class="bw-btn" href="./aa-briefcase.html">AA-Briefcase (Elo)</a></div></section>
 <section class="bw-card"><h2>FrontierCode 2.0 · 估算质量分</h2>
 <p class="bw-sub">横轴：GGUF 体积（GB）；纵轴：估算分 = 官方分 × 保真度。越靠左上越好。</p>
 <div class="bw-ctrl"><span>模型</span><span id="mtModels"></span></div>
 <div class="bw-ctrl"><span>机构 / 面板</span><span id="mtPanels"></span></div>
 <div class="bw-ctrl"><span>显存档位</span><span id="mtVram"></span></div>
-<svg id="mtChart" class="bw-plot" viewBox="0 0 920 520" role="img"></svg>
+<svg class="bw-plot" id="mtChart" role="img" viewbox="0 0 920 520"></svg>
 <div class="bw-legend" id="mtLegend"></div>
 <p class="bw-note">Pareto 前沿（同图内不被更小且更高分的点支配） · 官方原权重分：Qwen4-35B-A3B 16.1 / Qwen3.8-Flash-Next 27.1 / Qwen3.8-27B 14.9 / Inkling-2-Mini 15.1</p>
 <p class="bw-scrollhint">← 左右滑动查看完整表格 →</p><div class="bw-tblwrap"><table class="bw-tbl"><thead><tr><th>量化档</th><th>模型</th><th>机构</th><th class="num">体积 GB</th><th class="num">保真度</th><th class="num">估算分</th><th class="num">占官方</th></tr></thead><tbody id="mtRows"></tbody></table></div>
@@ -267,4 +267,4 @@ draw();
 }
 if($('idxGrid'))initIndex();else if($('mtChart'))initMetric();
 })();
-</script></body></html>
+</script></html>
