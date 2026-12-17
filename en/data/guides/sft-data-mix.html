@@ -2,27 +2,27 @@
 
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=56ca1930681b"></script>
+<script src="/brand.js?v=ddc9b84ca3c0"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Mixing SFT data: define behaviour before volume | Models</title>
-<meta content="Mixing SFT data: define behaviour before volume" name="description"/>
+<meta content="SFT data mixing guide: choose target behaviours first, then weight and layer instruction data by behaviour and check for bias with a holdout set." name="description"/>
 <link href="https://models.specul.com/en/data/guides/sft-data-mix.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Models" property="og:site_name"/>
 <meta content="https://models.specul.com/en/data/guides/sft-data-mix.html" property="og:url"/>
 <meta content="Mixing SFT data: define behaviour before volume | Models" property="og:title"/>
-<meta content="Mixing SFT data: define behaviour before volume" property="og:description"/>
+<meta content="SFT data mixing guide: choose target behaviours first, then weight and layer instruction data by behaviour and check for bias with a holdout set." property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
+<link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/sections.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Mixing SFT data: define behaviour before volume | Models","description":"Mixing SFT data: define behaviour before volume","url":"https://models.specul.com/en/data/guides/sft-data-mix.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://models.specul.com/en/data/guides/sft-data-mix.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/data/guides/sft-data-mix.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/data/guides/sft-data-mix.html" hreflang="x-default" rel="alternate"/><meta content="Mixing SFT data: define behaviour before volume | Models" name="twitter:title"/><meta content="Mixing SFT data: define behaviour before volume" name="twitter:description"/><meta content="noindex,follow" name="robots"/></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Mixing SFT data: define behaviour before volume | Models","description":"SFT data mixing guide: choose target behaviours first, then weight and layer instruction data by behaviour and check for bias with a holdout set.","url":"https://models.specul.com/en/data/guides/sft-data-mix.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<link href="https://models.specul.com/en/data/guides/sft-data-mix.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/data/guides/sft-data-mix.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/data/guides/sft-data-mix.html" hreflang="x-default" rel="alternate"/><meta content="Mixing SFT data: define behaviour before volume | Models" name="twitter:title"/><meta content="SFT data mixing guide: choose target behaviours first, then weight and layer instruction data by behaviour and check for bias with a holdout set." name="twitter:description"/><meta name="robots" content="noindex,follow"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
