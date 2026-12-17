@@ -19,8 +19,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script src="/brand.js?v=56ca1930681b"></script>
-<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
+<script src="/brand.js?v=ddc9b84ca3c0"></script>
+<link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Open-weight models","url":"https://models.specul.com/en/","description":"One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and…"}</script>
 <meta content="Open-weight models" name="twitter:title"/><meta content="One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and…" name="twitter:description"/><link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/></head>
@@ -38,7 +38,7 @@
 <a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
@@ -1232,9 +1232,8 @@ Kimi K3 open weights
         if (on) shown++;
       });
       if (count) {
+        /* 计数节点只写数字文本；勿写 data-zh/data-en —— 品牌壳会把带 data-en 的整节点在中文页隐藏 */
         count.textContent = shown + ' / ' + cards.length;
-        count.setAttribute('data-zh', shown + ' / ' + cards.length + ' 个量化仓');
-        count.setAttribute('data-en', shown + ' / ' + cards.length + ' quant repos');
       }
     }
 
@@ -1364,9 +1363,8 @@ Kimi K3 open weights
           if (on) shown++;
         });
         if (scount) {
+          /* 计数节点只写数字文本；勿写 data-zh/data-en（同量化仓计数） */
           scount.textContent = shown + ' / ' + scards.length;
-          scount.setAttribute('data-zh', shown + ' / ' + scards.length + ' 个系列');
-          scount.setAttribute('data-en', shown + ' / ' + scards.length + ' series');
         }
       };
       var syncS = function () {

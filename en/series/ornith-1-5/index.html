@@ -19,8 +19,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script src="/brand.js?v=56ca1930681b"></script>
-<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
+<script src="/brand.js?v=ddc9b84ca3c0"></script>
+<link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Ornith 1.5 | Models","description":"The model cards list MIT; both sizes have GGUF coverage. See the tables for individual files and versions.","url":"https://models.specul.com/en/series/ornith-1-5/","isAccessibleForFree":true,"temporalCoverage":"2026-10-30"}</script>
 <meta content="Ornith 1.5 | Models" name="twitter:title"/><meta content="The model cards list MIT; both sizes have GGUF coverage. See the tables for individual files and versions." name="twitter:description"/><link href="https://models.specul.com/series/ornith-1-5/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/series/ornith-1-5/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/series/ornith-1-5/" hreflang="x-default" rel="alternate"/></head>
@@ -38,7 +38,7 @@
 <a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
@@ -2032,9 +2032,8 @@
         if (on) shown++;
       });
       if (count) {
+        /* 计数节点只写数字文本；勿写 data-zh/data-en —— 品牌壳会把带 data-en 的整节点在中文页隐藏 */
         count.textContent = shown + ' / ' + cards.length;
-        count.setAttribute('data-zh', shown + ' / ' + cards.length + ' 个量化仓');
-        count.setAttribute('data-en', shown + ' / ' + cards.length + ' quant repos');
       }
     }
 
@@ -2164,9 +2163,8 @@
           if (on) shown++;
         });
         if (scount) {
+          /* 计数节点只写数字文本；勿写 data-zh/data-en（同量化仓计数） */
           scount.textContent = shown + ' / ' + scards.length;
-          scount.setAttribute('data-zh', shown + ' / ' + scards.length + ' 个系列');
-          scount.setAttribute('data-en', shown + ' / ' + scards.length + ' series');
         }
       };
       var syncS = function () {
