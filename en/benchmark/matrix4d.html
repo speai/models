@@ -5,14 +5,14 @@
 <script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Matrix4D | Models</title>
-<meta content="4D" name="description"/>
+<title>4D benchmark matrix: score, size, fidelity and VRAM</title>
+<meta content="Compare estimated benchmark scores, model size and quantisation fidelity across model tiers in a filterable 4D scatter matrix." name="description"/>
 <link href="https://models.specul.com/en/benchmark/matrix4d.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Models" property="og:site_name"/>
 <meta content="https://models.specul.com/en/benchmark/matrix4d.html" property="og:url"/>
-<meta content="Matrix4D | Models" property="og:title"/>
-<meta content="4D" property="og:description"/>
+<meta content="4D benchmark matrix: score, size, fidelity and VRAM" property="og:title"/>
+<meta content="Compare estimated benchmark scores, model size and quantisation fidelity across model tiers in a filterable 4D scatter matrix." property="og:description"/>
 <meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
@@ -23,7 +23,7 @@
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<link href="https://models.specul.com/en/benchmark/matrix4d.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Matrix4D | Models","description":"4D","url":"https://models.specul.com/en/benchmark/matrix4d.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script><meta content="Matrix4D | Models" name="twitter:title"/><meta content="4D" name="twitter:description"/><meta content="noindex,follow" name="robots"/></head>
+<link href="https://models.specul.com/en/benchmark/matrix4d.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/benchmark/matrix4d.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"4D benchmark matrix: score, size, fidelity and VRAM","description":"Compare estimated benchmark scores, model size and quantisation fidelity across model tiers in a filterable 4D scatter matrix.","url":"https://models.specul.com/en/benchmark/matrix4d.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script><meta content="4D benchmark matrix: score, size, fidelity and VRAM" name="twitter:title"/><meta content="Compare estimated benchmark scores, model size and quantisation fidelity across model tiers in a filterable 4D scatter matrix." name="twitter:description"/></head>
 <body class="brand-ambient has-tabbar">
 <a class="t-skip" href="#main">Skip to main content</a><header class="site-header">
 <div class="container site-bar">
@@ -188,8 +188,8 @@ select.bw-sel{background: var(--bg-inset);color:var(--ink);border: 1px solid var
 <p class="bw-scrollhint">← Swipe left or right to view the full table →</p><div class="bw-tblwrap"><table class="bw-tbl"><thead><tr>
 <th>Quantization setting</th><th>Model</th><th>Organisation / panel</th><th class="num">Size (GB)</th><th class="num">Fidelity</th><th class="num">Estimated score</th><th class="num">Share of official</th><th>Source</th>
 </tr></thead><tbody id="pkRows"></tbody></table></div>
-<p class="bw-note"><b>Basis Redline</b>Fidelity comes from each publisher's own panel; the basis differs across models, so it only indicates direction and does not quote absolute scores. An official-coverage figure above 100% should be read as variance around matching the baseline, not as surpassing the original weights. Estimated scores are directional results assembled across bases; official benchmarks and quantization self-tests share no task subset, so they are not citable measured scores.</p>
-<p class="bw-note">"Recommended main tier" = the priority tier indicated by the publisher/ledger within the same model (like ISTA recommendation, 24GB preferred, dessert), not the total cross-model ranking. This site hasn’t independently reproduced these scores; they’re either self-tested by the publisher or secondarily processed from public data. Data checked: 2026-12-06.</p>
+<p class="bw-note"><b>Scope caveat</b>: Fidelity comes from each publisher's own panel, so protocols differ across models. Use it for direction only, never as an absolute score to cite; a share above 100% of official should be read as variance around parity, not as surpassing the original weights. Estimated scores are directional results stitched across protocols; official benchmarks and quantisation self-tests share no common task subset and are not citable measured scores.</p>
+<p class="bw-note">"Recommended tier" means the tier flagged as preferred within a model by the publisher or ledger (such as an ISTA recommendation, a 24GB first choice or a sweet spot), not an overall cross-model ranking. This site has not independently reproduced these scores; all are publisher self-tests or secondary processing of public data. Data checked: 2026-12-06.</p>
 </section>
 <section class="bw-card"><h2>How is it calculated</h2><div class="bw-formula">Estimated score (M, Q, T) = Official score (M, T) × Fidelity (Q) ÷ 100</div>
 <p class="bw-sub">The official score comes from Qwen's official four-model table under a shared protocol and original weights; fidelity comes from each publisher's measured retention for its own quantization tier (geometric mean per test within the panel). The two layers come from different evaluations, so the result is a directional estimate, not a measured score.</p></section>

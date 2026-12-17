@@ -129,6 +129,20 @@
   <url><loc>https://models.specul.com/data/video-mme.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/wizardlm-evol.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/2026.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/aa-briefcase.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/apex-agents.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/automationbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/chartography.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/deepswe.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/frontiercode.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/gpqa.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/healthbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/matrix4d.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/nl2repo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/terminal-bench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/videoindex.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/benchmark/work360.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/claude/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/doubao/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/gemini/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
