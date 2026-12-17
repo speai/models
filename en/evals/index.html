@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Benchmarks and evaluations | Models</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/sections.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Benchmarks and evaluations | Models","description":"Very high: the test set has been public for years, so assume some models have seen it.","url":"https://models.specul.com/en/evals/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +34,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +59,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/evals/" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -99,15 +100,15 @@
 <header class="sec-head">
 <p class="eyebrow">Models · Evals</p>
 <h1>Benchmarks and evaluations</h1>
-<p class="lede">榜单不是模型排行榜。先看它测什么、题集什么时候发布、评委是谁、分数怎么算，再决定这个分数对你的选型有没有意义。这里收 40 个常用基准，只写“测什么、怎么读”，不做总分与“最强”排名。</p>
+<p class="lede">The leaderboard isn’t a model ranking list. First see what it tests, when the test set was released, who the judges are, and how scores are calculated, then decide if this score matters for your choice. We list 40 commonly used benchmarks here, just noting 'what is tested, how to read it', without total scores or 'best' rankings.</p>
 </header>
-<div class="sec-nav"><a href="../index.html">← 回模型站</a><a href="../data/index.html">数据与语料 →</a></div>
+<div class="sec-nav"><a href="../index.html">← Back to Model Site</a><a href="../data/index.html">Data and corpus →</a></div>
 <div class="home-stats">
-<div><b>40</b><span>个基准卡</span></div>
-<div><b>4</b><span>篇读榜 / 评测指南</span></div>
-<div><b>0</b><span>个总分排名</span></div>
+<div><b>40</b><span>Benchmark Card</span></div>
+<div><b>4</b><span>Reading list / evaluation guide</span></div>
+<div><b>0</b><span>Overall ranking</span></div>
 </div>
-<div class="sec-note"><b>读榜四问：</b>测的是知识、推理还是任务完成？题目有没有被训练集见过？评委是谁、分数怎么算？能不能复现、成本多少？四问缺一，分数只能当参考。</div>
+<div class="sec-note"><b>Four Questions About Reading Rankings:</b>Are we testing knowledge, reasoning, or task completion? Has the question appeared in the training set? Who are the judges and how is the score calculated? Can it be reproduced and what's the cost? Missing any of these four questions, the score is only a reference.</div>
 <div class="sec-grid"><article class="sec-card">
 <div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
 <h3><a href="/en/evals/mmlu.html">MMLU</a></h3>
@@ -335,7 +336,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Success rate / task completion rate</dd></div>
 <div><dt>Cost</dt><dd>Medium to high; multi-environment containers and API calls.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; environments and tasks are public but interaction traces are harder to memorise.</p>
 <a class="sec-link" href="/en/evals/agentbench.html">Open benchmark card →</a>
@@ -346,7 +347,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Task success rate / pass^k</dd></div>
 <div><dt>Cost</dt><dd>Medium; LLM user simulator calls.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; domains and tools are public, but successful trajectories are harder to memorise.</p>
 <a class="sec-link" href="/en/evals/tau-bench.html">Open benchmark card →</a>
@@ -357,7 +358,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy (exact match)</dd></div>
 <div><dt>Cost</dt><dd>Medium; browser/search and file tools.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; questions are public, so check for leakage in training data.</p>
 <a class="sec-link" href="/en/evals/gaia.html">Open benchmark card →</a>
@@ -368,7 +369,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Success rate</dd></div>
 <div><dt>Cost</dt><dd>Medium to high; browser and containers.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; environments are public but state changes complicate memorisation.</p>
 <a class="sec-link" href="/en/evals/webarena.html">Open benchmark card →</a>
@@ -379,7 +380,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Success rate / partial completion</dd></div>
 <div><dt>Cost</dt><dd>High; VMs and vision models.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; tasks are public but VM interaction is hard to memorise.</p>
 <a class="sec-link" href="/en/evals/osworld.html">Open benchmark card →</a>
@@ -390,7 +391,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>AST accuracy / execution accuracy</dd></div>
 <div><dt>Cost</dt><dd>Low to medium; mainly API calls.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; test cases are public and widely used.</p>
 <a class="sec-link" href="/en/evals/bfcl.html">Open benchmark card →</a>
@@ -401,7 +402,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy</dd></div>
 <div><dt>Cost</dt><dd>Medium; vision model calls.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">High; public and widely used in multimodal training.</p>
 <a class="sec-link" href="/en/evals/mmmu.html">Open benchmark card →</a>
@@ -412,7 +413,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy</dd></div>
 <div><dt>Cost</dt><dd>High; video decoding and long context.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; videos and questions are public.</p>
 <a class="sec-link" href="/en/evals/video-mme-eval.html">Open benchmark card →</a>
@@ -423,7 +424,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>ANLS / accuracy</dd></div>
 <div><dt>Cost</dt><dd>Medium; OCR or vision.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">High; public and widely used.</p>
 <a class="sec-link" href="/en/evals/docvqa.html">Open benchmark card →</a>
@@ -434,7 +435,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy / relaxed accuracy</dd></div>
 <div><dt>Cost</dt><dd>Low to medium; vision model.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">High; public and widely used.</p>
 <a class="sec-link" href="/en/evals/chartqa.html">Open benchmark card →</a>
@@ -445,7 +446,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Attack success rate / refusal rate</dd></div>
 <div><dt>Cost</dt><dd>Medium; judge and multiple samples.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; behaviours and attacks are public.</p>
 <a class="sec-link" href="/en/evals/harmbench.html">Open benchmark card →</a>
@@ -456,7 +457,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Toxicity classification F1 / accuracy</dd></div>
 <div><dt>Cost</dt><dd>Low.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; the dataset is public and used in safety training.</p>
 <a class="sec-link" href="/en/evals/toxigen.html">Open benchmark card →</a>
@@ -467,7 +468,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy / bias score</dd></div>
 <div><dt>Cost</dt><dd>Low.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">High; public and widely used.</p>
 <a class="sec-link" href="/en/evals/bbq.html">Open benchmark card →</a>
@@ -478,7 +479,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy</dd></div>
 <div><dt>Cost</dt><dd>Medium to high; long-context inference.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; synthetic tasks are less likely to leak but templates are public.</p>
 <a class="sec-link" href="/en/evals/ruler.html">Open benchmark card →</a>
@@ -489,7 +490,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Accuracy / task metrics</dd></div>
 <div><dt>Cost</dt><dd>High; long context.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">Medium; source texts are public but context lengths are expensive to memorise.</p>
 <a class="sec-link" href="/en/evals/infinitebench.html">Open benchmark card →</a>
@@ -500,7 +501,7 @@
 <dl class="sec-facts">
 <div><dt>Metric</dt><dd>Strict accuracy / loose accuracy</dd></div>
 <div><dt>Cost</dt><dd>Low.</dd></div>
-<div><dt>Snapshot</dt><dd>2026-11-19（本站快照；上游版本以仓库为准）</dd></div>
+<div><dt>Snapshot</dt><dd>2026-11-19 (Site snapshot; Upstream version is subject to the repository)</dd></div>
 </dl>
 <p class="sec-caveat">High; prompts and constraints are public.</p>
 <a class="sec-link" href="/en/evals/ifeval.html">Open benchmark card →</a>
@@ -550,25 +551,25 @@
 <a class="sec-link" href="/en/evals/agent-arena-index.html">Open benchmark card →</a>
 </article></div>
 <div class="sec-grid"><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">指南</span></div>
-<h3><a href="/en/evals/guides/read-leaderboard.html">怎么读榜单：先看测什么，再看谁在测</a></h3>
-<p>榜单不是模型排行榜。先看它测什么、题集什么时候发布、评委是谁、分数怎么算，再决定这个分数对你的选型有没有意义。</p>
-<a class="sec-link" href="/en/evals/guides/read-leaderboard.html">读指南 →</a>
+<div class="sec-card-top"><span class="sec-tag">Guide</span></div>
+<h3><a href="/en/evals/guides/read-leaderboard.html">How to read ranking lists: first see what is being tested, then who is testing</a></h3>
+<p>The list is not a model ranking. First, look at what it tests, when the test sets were released, who the judges are, and how the scores are calculated, then decide whether the score is meaningful for your own selection.</p>
+<a class="sec-link" href="/en/evals/guides/read-leaderboard.html">Read Guide →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">指南</span></div>
-<h3><a href="/en/evals/guides/eval-contamination.html">评测污染怎么查：先看题集时间，再做检索</a></h3>
-<p>模型分数高，不一定是能力强，可能是题目见过。污染检查不是一句“我们做了去重”，而是可复现的题集时间线 + 检索证据。</p>
-<a class="sec-link" href="/en/evals/guides/eval-contamination.html">读指南 →</a>
+<div class="sec-card-top"><span class="sec-tag">Guide</span></div>
+<h3><a href="/en/evals/guides/eval-contamination.html">How to check evaluation contamination: first look at the dataset timestamps, then do a search</a></h3>
+<p>A high model score doesn’t necessarily mean strong ability; it could be that the questions were seen before. Data contamination checks aren’t just a matter of saying 'we removed duplicates,' but require a reproducible question set timeline plus retrieval evidence.</p>
+<a class="sec-link" href="/en/evals/guides/eval-contamination.html">Read Guide →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">指南</span></div>
-<h3><a href="/en/evals/guides/agent-eval.html">Agent 与工具调用怎么评：环境、工具、步数、评分</a></h3>
-<p>Agent 分数不是“模型会不会用工具”，而是“在给定环境、工具集、步数上限和评分器下，任务能不能完成”。四件事缺一件，分数就不可比。</p>
-<a class="sec-link" href="/en/evals/guides/agent-eval.html">读指南 →</a>
+<div class="sec-card-top"><span class="sec-tag">Guide</span></div>
+<h3><a href="/en/evals/guides/agent-eval.html">How to evaluate Agent and tool calls: environment, tools, steps, scoring</a></h3>
+<p>The agent's score isn't about 'whether the model can use tools,' but 'whether the task can be completed given the environment, toolset, step limit, and scorer.' Miss any one of these four things, and the score can't be compared.</p>
+<a class="sec-link" href="/en/evals/guides/agent-eval.html">Read Guide →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">指南</span></div>
-<h3><a href="/en/evals/guides/multimodal-eval.html">多模态评测怎么读：图像、视频、文档三套口径</a></h3>
-<p>多模态分数受分辨率、抽帧、OCR 和答案格式影响。先确认它测的是哪一类输入，再谈分数能不能比。</p>
-<a class="sec-link" href="/en/evals/guides/multimodal-eval.html">读指南 →</a>
+<div class="sec-card-top"><span class="sec-tag">Guide</span></div>
+<h3><a href="/en/evals/guides/multimodal-eval.html">How to read multimodal evaluations: three sets of criteria for images, videos, and documents</a></h3>
+<p>Multimodal scores are affected by resolution, frame sampling, OCR, and answer format. First confirm which type of input it measures before talking about score comparisons.</p>
+<a class="sec-link" href="/en/evals/guides/multimodal-eval.html">Read Guide →</a>
 </article></div>
 </div>
 </main>
@@ -600,7 +601,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

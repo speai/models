@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Choosing a RAG corpus: define the question before the…</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/sections.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Choosing a RAG corpus: define the question before the…","description":"Choosing a RAG corpus: define the question before the documents","url":"https://models.specul.com/en/data/guides/rag-corpus.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +34,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +59,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/data/guides/rag-corpus.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -99,16 +100,16 @@
 <header class="sec-detail">
 <p class="eyebrow">Models · Data · Guide</p>
 <h1>Choosing a RAG corpus: define the question before the documents</h1>
-<p class="sub">RAG 的语料不是“越多越好”。先写清用户会问什么、答案应该来自哪类文档、文档会不会更新，再决定收什么、切多大、怎么评。</p>
+<p class="sub">More RAG data isn't always better. First, figure out what users will ask, which types of documents the answers should come from, and whether the documents will be updated. Then decide what to collect, how much to split, and how to evaluate it.</p>
 </header>
-<div class="sec-nav"><a href="../index.html">← 全部数据</a><a href="../../index.html">模型站</a></div>
+<div class="sec-nav"><a href="../index.html">← all data</a><a href="../../index.html">Models site</a></div>
 <div class="sec-body">
-<h2>先写 20 个真实问题</h2><p>从用户真正会问的问题开始，不要从“我有哪些文档”开始。每个问题标注：答案在哪类文档、是否需要多跳、是否有时效、是否涉及权限。</p><p>如果 20 个问题里有 15 个答案在同一个文档集，就先做这个小集；不要为了覆盖长尾把整个站点抓下来。</p>
-<h2>文档质量比切分参数更重要</h2><p>重复、过时、互相矛盾的文档，会让检索看起来召回很高、答案却互相打架。先做去重、版本标记、失效标记和权限标记，再调 chunk size。</p><p>切分要保留标题层级与表格结构；把一张表切成几段，模型很难拼回关系。对合同、法规、手册这类文档，按节切比按固定字数切更稳。</p>
-<h2>检索与生成分开评</h2><p>检索评召回与排序：正确段落有没有进前 k、排在第几。生成评忠实度与完整性：答案是否只用检索到的内容、有没有漏掉关键条件。</p><p>不要用一个“回答好不好”的总分代替两项。检索错、生成对，是运气；检索对、生成错，是提示或模型问题。分开记，才知道该改哪。</p>
-<h2>更新与权限要进设计</h2><p>文档会更新，索引要能按文档版本重建；删除的文档要从索引里删掉，不能只覆盖页面。权限要在检索层做过滤，不能靠提示词“请不要回答”。</p><p>如果文档含个人信息或客户数据，先做脱敏与访问控制；RAG 不是把数据关进模型里就安全了。</p>
+<h2>First, write 20 real questions</h2><p>Start with questions users will actually ask, not "What documents do I have?" Label each question with: which type of document the answer is in, whether multiple jumps are needed, whether there is a timeline, and whether permission is involved.</p><p>If 15 out of 20 questions have answers in the same document set, start with that small set; don’t crawl the whole site just to cover the long tail.</p>
+<h2>Documentation quality is more important than splitting parameters</h2><p>Duplicate, outdated, and conflicting documents make retrieval appear high but answers clash. First deduplicate, version tag, invalid mark, and permission tag, then adjust chunk size.</p><p>Splitting should retain heading hierarchy and table structure; Splitting a table into several segments makes it difficult for the model to reconnect relationships. For documents like contracts, regulations, and manuals, cutting by section is more stable than by fixed word count.</p>
+<h2>Separate evaluation for retrieval and generation</h2><p>Retrieval evaluation checks recall and ranking: whether the correct paragraph is in the top k, and what rank it’s in. Generation evaluation checks faithfulness and completeness: is the answer only from retrieved content, and did it miss key conditions.</p><p>Don't use a total score of "how did your answer go well" to replace two items? If you get the wrong retrieval and get it right, that's luck; If you get it right or get it wrong, it's a prompt or model problem. Only by recording separately can you know which to correct.</p>
+<h2>Updates and permissions must go into the design</h2><p>Documentation will be updated, the index needs to be rebuilt according to the document version; deleted documents must be removed from the index, not just overwrite pages. Permissions must be filtered at the retrieval layer, not rely on prompt words saying "please do not answer."</p><p>If the document contains personal info or client data, first do data masking and access control; RAG isn’t safe just because the data is locked in the model.</p>
 </div>
-<div class="sec-sources">参考：<a href="https://huggingface.co/datasets/google-research-datasets/natural_questions" rel="noopener" target="_blank">Natural Questions</a> · <a href="https://huggingface.co/datasets/BeIR/beir" rel="noopener" target="_blank">BEIR</a> · <a href="https://docs.ragas.io/" rel="noopener" target="_blank">RAGAS 文档</a></div>
+<div class="sec-sources">References:<a href="https://huggingface.co/datasets/google-research-datasets/natural_questions" rel="noopener" target="_blank">Natural Questions</a> · <a href="https://huggingface.co/datasets/BeIR/beir" rel="noopener" target="_blank">BEIR</a> · <a href="https://docs.ragas.io/" rel="noopener" target="_blank">RAGAS Documentation ·</a></div>
 </div>
 </main>
 <footer class="site-footer foot-single">
@@ -139,7 +140,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

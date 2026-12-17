@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>How to read a dataset card | Models</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/sections.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How to read a dataset card | Models","description":"15T token、3T token、30T token 。token tokenizer ； ； 。 ， ， “ / ”。","url":"https://models.specul.com/en/data/guides/read-dataset-card.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +34,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +59,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/data/guides/read-dataset-card.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -99,16 +100,16 @@
 <header class="sec-detail">
 <p class="eyebrow">Models · Data · Guide</p>
 <h1>How to read a dataset card</h1>
-<p class="sub">数据集卡不是广告页。先看许可、规模口径、语言与获取方式，再看它适合什么任务；四件事缺一件，就不要直接拿来做训练。</p>
+<p class="sub">A dataset card isn't an ad page. First, check the license, size, language, and how to access it, then see what tasks it's suitable for; if any of these four things are missing, don't just use it for training.</p>
 </header>
-<div class="sec-nav"><a href="../index.html">← 全部数据</a><a href="../../index.html">模型站</a></div>
+<div class="sec-nav"><a href="../index.html">← all data</a><a href="../../index.html">Models site</a></div>
 <div class="sec-body">
-<h2>先看许可，不要先看下载量</h2><p>许可决定你能不能用、能不能改、能不能商用、改了之后要不要同样开放。CC-BY 系列通常要署名；CC-BY-SA 有传染性；ODC-BY 也要署名；Apache-2.0 和 MIT 相对宽松，但仍要看数据集打包许可与原始内容许可是不是两件事。</p><p>如果卡片只写“研究用途”或“见原站”，就把它当成未核许可。不要用“别人都在训”来替代许可判断。</p>
-<h2>再看规模口径：token、样本、还是原始网页</h2><p>15T token、3T token、30T 原始 token 不是同一口径。token 数受 tokenizer 影响；样本数受去重影响；原始网页量不等于清洗后可训练量。跨数据集比较时，先统一到同一口径，至少写清“清洗前 / 清洗后”。</p><p>如果一个数据集只给压缩包大小，不给 token 数，就把它当成规模未知，不要按文件大小推算训练量。</p>
-<h2>语言、格式与获取方式决定清洗成本</h2><p>语言覆盖不均会直接改变模型行为。多语言数据集里英文占比高，直接混训会让小语种欠拟合；需要按语言分层采样。格式决定清洗管线：JSONL 比 Parquet 更容易流式处理，URL 元数据要先回源下载。</p><p>gated 数据集要接受条件、可能需要账号；不能把“能下载”当成“能重新分发”。</p>
-<h2>最后看任务适配与偏差说明</h2><p>预训练语料、SFT 数据、偏好数据、评测集、RAG 文档不是同一类东西。把评测集混进 SFT 会污染分数；把偏好数据当 SFT 会学到排序格式而不是回答。</p><p>卡片里的“质量”多是作者自述。找独立复现、去重记录、语言分布和敏感内容过滤说明；找不到就自己在小样本上抽检。</p>
+<h2>Look at the license first, not the download count</h2><p>Licenses determine whether you can use, modify, commercialize, or need to open-source changes. CC-BY usually requires attribution; CC-BY-SA is contagious; ODC-BY also requires attribution; Apache-2.0 and MIT are more permissive, but you still need to check if the dataset packaging license and the original content license are separate things.</p><p>If a card only says 'for research use' or 'see original site,' treat it as unlicensed. Don’t use 'everyone else is training it' as a license justification.</p>
+<h2>Next, look at scale metrics: tokens, samples, or raw webpages</h2><p>15T tokens, 3T tokens, 30T raw tokens are not counted the same way. Token count is affected by the tokenizer; sample count affected by deduplication; raw web volume ≠ cleaned/training volume. When comparing across datasets, unify to the same standard, at least clarify 'before/after cleaning.'</p><p>If a dataset only provides compressed file size but no token count, treat it as unknown scale; don’t infer training volume from file size.</p>
+<h2>Language, format, and acquisition method determine cleaning cost</h2><p>Uneven language coverage directly changes model behavior. English accounts for a high proportion in multilingual datasets; direct mixed training causes misfit for minor languages; Layered sampling by language is required. Format determines cleaning pipeline: JSONL is easier to stream than Parquet, and URL metadata must be downloaded back to the source first.</p><p>Gated datasets require agreeing to terms and might need an account; “can download” doesn’t mean “can redistribute.”</p>
+<h2>Finally, look at task adaptation and bias notes</h2><p>Pretraining corpora, SFT data, preference data, evaluation sets, and RAG docs are different things. Mixing evaluation sets into SFT will mess up scores; treating preference data as SFT will just teach the model ranking formats, not actual answers.</p><p>The "quality" in the cards is mostly the author's own statement. Find independent reproductions, deduplication records, language distribution, and sensitive content filtering explanations; If you can't find them, you randomly check on small samples yourself.</p>
 </div>
-<div class="sec-sources">参考：<a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb" rel="noopener" target="_blank">FineWeb 数据集卡</a> · <a href="https://huggingface.co/datasets/allenai/dolma" rel="noopener" target="_blank">Dolma 数据集卡</a> · <a href="https://creativecommons.org/licenses/" rel="noopener" target="_blank">Creative Commons 许可说明</a></div>
+<div class="sec-sources">References:<a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb" rel="noopener" target="_blank">FineWeb Dataset Card</a> · <a href="https://huggingface.co/datasets/allenai/dolma" rel="noopener" target="_blank">Dolma Dataset Card</a> · <a href="https://creativecommons.org/licenses/" rel="noopener" target="_blank">Creative Commons License Information</a></div>
 </div>
 </main>
 <footer class="site-footer foot-single">
@@ -139,7 +140,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

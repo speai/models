@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Choosing a vision-language model: resolution, grounding…</title>
@@ -20,10 +19,11 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Choosing a vision-language model: resolution, grounding and text reading","description":"VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image…","url":"https://models.specul.com/en/guides/vision-language-selection.html","dateModified":"2026-11-17"}</script>
-<meta content="Choosing a vision-language model: resolution, grounding…" name="twitter:title"/><meta content="VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image…" name="twitter:description"/><meta content="noindex,follow" name="robots"/></head>
+<meta content="Choosing a vision-language model: resolution, grounding…" name="twitter:title"/><meta content="VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image…" name="twitter:description"/><link href="https://models.specul.com/guides/vision-language-selection.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/guides/vision-language-selection.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/guides/vision-language-selection.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -35,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -60,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/guides/vision-language-selection.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/guides/vision-language-selection.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -112,27 +112,27 @@
 </section>
 <section class="fam-sec" id="guide-section-1">
 <h2>Split by task first</h2>
-<p>把「看图」拆成五类：描述、信息抽取、计数、定位坐标、读小字。<br/>VLM 通常在描述与抽取上表现好，在计数、精确定位和小字读取上明显弱。<br/>如果业务主要是票据与表单读字，OCR 加文本模型往往比纯 VLM 更稳、更便宜。</p>
+<p>Break 'image understanding' into five categories: description, information extraction, counting, coordinate positioning, reading small text.<br/>VLMs usually do well in description and extraction tasks, but clearly weaker at counting, precise localization, and reading small text.<br/>If your business mainly involves reading invoices and forms, OCR plus a text model is often more stable and cheaper than pure VLM.</p>
 </section>
 <section class="fam-sec" id="guide-section-2">
 <h2>Resolution is information</h2>
-<p>Qwen2-VL 用动态分辨率把不同尺寸的图片映射成不同数量的视觉 token。<br/>这比固定切图更贴近人类感知，但也意味着大图会消耗更多 token。<br/>选型时先确认：输入图会被缩到多大、切几块、每块多少 token。</p>
-<p>一张 A4 扫描件缩到 1024 长边后，小字可能已经不可读。这时换更大的模型也救不回来。</p>
+<p>Qwen2-VL uses dynamic resolution to map images of different sizes into different amounts of visual tokens.<br/>This is closer to human perception than fixed slicing, but also means larger images consume more tokens.<br/>When choosing, first confirm: how big the input image will be resized, how many splits, and how many tokens per split.</p>
+<p>After scanning an A4 sheet and scaling it down to a 1024 long edge, small text might already be unreadable. At this point, switching to a bigger model won't help.</p>
 </section>
 <section class="fam-sec" id="guide-section-3">
 <h2>Grounding and coordinates</h2>
-<p>普通 VLM 输出文字描述，不输出框或点。<br/>需要「指出在哪里」时，要选支持 grounding 的模型或额外的检测模块；<br/>同时确认坐标口径：原图像素、归一化到 0–1，还是模型内部的网格坐标。<br/>坐标口径弄错，比模型选错更常见。</p>
+<p>Ordinary VLM outputs text descriptions, no boxes or points<br/>When you need to “point out where,” choose a model that supports grounding or add an extra detection module;<br/>Also confirm the coordinate standard: original pixels, normalized 0–1, or the model's internal grid coordinates.<br/>Coordinate metrics are more often mistaken than model selection</p>
 </section>
 <section class="fam-sec" id="guide-section-4">
 <h2>Text and tables</h2>
-<p>VLM 的 OCR 能力不等于文档理解。<br/>表格需要行列结构，票据需要字段对齐，这些都要单独的版面分析与后处理。<br/>验收时不要只看「识别出了几个字」，要看「字段值是否正确、表格行列是否还原」。</p>
+<p>VLM's OCR ability is not the same as document understanding.<br/>Tables need row-and-column structure, receipts need field alignment, and these require separate layout analysis and post-processing.<br/>During acceptance, don’t just check “how many characters were recognized”; check “are the field values correct and are the table rows and columns restored.”</p>
 </section>
 <section class="fam-sec" id="guide-section-5">
 <h2>Evaluation and cost</h2>
-<p>用 30–50 张真实业务图做盲测，分「答对 / 部分对 / 编造」三档；<br/>编造要单列，因为它在业务里最贵。<br/>成本按「图像 token × 单价 + 输出 token」估算。高分辨率与多图输入会把成本抬得很快。</p>
-<p>Qwen2-VL 论文报告 72B 在多模态基准上接近当时的 GPT-4o 与 Claude 3.5 Sonnet。这是论文口径，不等于你的票据任务也同样接近。</p>
-<p><b>边界</b>：论文里的基准分数与具体业务图分布不同；上线前必须用自有样本复测。</p>
-<p><b>先补概念</b>：<a href="https://learn.specul.com/en/term/%E8%A7%86%E8%A7%89%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/" rel="noopener" target="_blank">视觉语言模型</a> 是学 AI 站的相关科普。</p>
+<p>Do a blind test with 30–50 real business images, and classify as 'correct / partially correct / fabricated';<br/>Fabrication should be listed separately because it’s the most expensive in business<br/>Costs are estimated as 'image tokens × unit price + output tokens'. High-res images and multiple inputs can quickly drive up costs.</p>
+<p>The Qwen2-VL paper reports 72B on multimodal benchmarks, close to GPT-4o and Claude 3.5 Sonnet at the time. This is the paper’s claim, and it doesn’t mean your invoice task is equally close.</p>
+<p><b>Boundary</b>: The benchmark score in the paper differs from the distribution in the specific business chart; Before going live, you must retest using your own samples.</p>
+<p><b>First cover the concepts</b>：<a href="https://learn.specul.com/en/term/%E8%A7%86%E8%A7%89%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/" rel="noopener" target="_blank">Vision-language model</a> It's AI learning site related popular science.</p>
 </section>
 <nav aria-label="Next steps" class="fam-sec">
 <h2>What to do next</h2>
@@ -143,9 +143,9 @@
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
 <ul class="fam-src-list">
-<li>CLIP（arXiv 2103.00020，4 亿图文对对比学习与零样本迁移，2026-11-17 直抓摘要页）：<a href="https://arxiv.org/abs/2103.00020" rel="noopener" target="_blank">https://arxiv.org/abs/2103.00020</a></li>
-<li>LLaVA（arXiv 2304.08485，视觉编码器 + LLM 的端到端多模态模型，2026-11-17 直抓摘要页）：<a href="https://arxiv.org/abs/2304.08485" rel="noopener" target="_blank">https://arxiv.org/abs/2304.08485</a></li>
-<li>Qwen2-VL（arXiv 2409.12191，动态分辨率与 M-RoPE，2B/8B/72B 三档，2026-11-17 直抓摘要页）：<a href="https://arxiv.org/abs/2409.12191" rel="noopener" target="_blank">https://arxiv.org/abs/2409.12191</a></li>
+<li>CLIP (arXiv 2103.00020, 400 million image-text pairs for contrastive learning and zero-shot transfer, directly grabbed abstract page on 2026-11-17):<a href="https://arxiv.org/abs/2103.00020" rel="noopener" target="_blank">https://arxiv.org/abs/2103.00020</a></li>
+<li>LLaVA (arXiv 2304.08485, end-to-end multimodal model with visual encoder + LLM, directly grabbed abstract page on 2026-11-17):<a href="https://arxiv.org/abs/2304.08485" rel="noopener" target="_blank">https://arxiv.org/abs/2304.08485</a></li>
+<li>Qwen2-VL (arXiv 2409.12191, dynamic resolution and M-RoPE, three settings: 2B/8B/72B, 2026-11-17 direct summary page):<a href="https://arxiv.org/abs/2409.12191" rel="noopener" target="_blank">https://arxiv.org/abs/2409.12191</a></li>
 </ul>
 <p class="fam-foot">Base source snapshot: 2026-11-17; item-specific additions and check scope appear in the text and source labels. Check original specifications, methods and conditions.</p>
 </section>
@@ -179,7 +179,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

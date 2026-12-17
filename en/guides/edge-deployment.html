@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Edge deployment: bandwidth, quantisation and power…</title>
@@ -20,10 +19,11 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Edge deployment: bandwidth, quantisation and power","description":"An edge device is not a small server: memory bandwidth, power and cooling become the ceiling before compute does. Accept on tokens per second, peak…","url":"https://models.specul.com/en/guides/edge-deployment.html","dateModified":"2026-11-17"}</script>
-<meta content="Edge deployment: bandwidth, quantisation and power…" name="twitter:title"/><meta content="An edge device is not a small server: memory bandwidth, power and cooling become the ceiling before compute does. Accept on tokens per second, peak…" name="twitter:description"/><meta content="noindex,follow" name="robots"/></head>
+<meta content="Edge deployment: bandwidth, quantisation and power…" name="twitter:title"/><meta content="An edge device is not a small server: memory bandwidth, power and cooling become the ceiling before compute does. Accept on tokens per second, peak…" name="twitter:description"/><link href="https://models.specul.com/guides/edge-deployment.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/guides/edge-deployment.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/guides/edge-deployment.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -35,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -60,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/guides/edge-deployment.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/guides/edge-deployment.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -112,38 +112,38 @@
 </section>
 <section class="fam-sec" id="guide-section-1">
 <h2>Bandwidth hits first</h2>
-<p>解码每生成一个 token 都要把激活的权重读一遍。端侧常见瓶颈是内存带宽，而不是峰值算力。</p>
-<p>以 Jetson AGX Thor 为例。128GB LPDDR5X、273 GB/s、40–130W。</p>
-<p>粗算：7B 模型 4-bit 约 3.5GB 权重。理想情况下每 token 至少读一遍。273 GB/s 给出一个很粗的上界。</p>
-<p>实际还要加上 KV cache、采样与框架开销，达不到纸面上限。</p>
+<p>During decoding, each generated token requires reading the activated weights once. A common bottleneck on edge devices is memory bandwidth, not peak compute.</p>
+<p>Taking Jetson AGX Thor as an example. 128GB LPDDR5X, 273 GB/s, 40–130W.</p>
+<p>Rough estimate: a 7B model with 4-bit weights is about 3.5GB. Ideally, each token is read at least once. 273 GB/s gives a very rough upper limit.</p>
+<p>You also need to account for KV cache, sampling, and framework overheads; you won’t hit the theoretical max.</p>
 </section>
 <section class="fam-sec" id="guide-section-2">
 <h2>Quantisation decides fit</h2>
-<p>端侧优先看 4-bit 与混合精度。Q4 通常比 FP16 小 3–4 倍，质量损失要在自己的任务上测。<br/>低于 4-bit 时，质量下降与算子支持问题都会变多。不是所有推理框架都支持同一套量化格式。</p>
-<p>先确认框架支持的格式（GGUF、ONNX、MLX 等），再谈模型。</p>
+<p>On the edge side, prioritize 4-bit and mixed precision. Q4 is usually 3–4 times smaller than FP16, and you need to test quality loss on your own tasks.<br/>Below 4-bit, quality drops and operator support issues increase. Not all inference frameworks support the same quantization format.</p>
+<p>First confirm framework-supported formats (GGUF, ONNX, MLX, etc.), then talk about models</p>
 </section>
 <section class="fam-sec" id="guide-section-3">
 <h2>Unified vs discrete memory</h2>
-<p>统一内存（CPU/GPU 共享）能把更大的模型装进同一池，但带宽通常低于独立显存。<br/>独立显存快，但容量固定，装不下就要卸载到内存或闪存。</p>
-<p>LLM in a Flash 的思路是把权重放在闪存，按需换入 DRAM。这样能跑约两倍于 DRAM 的模型。速度取决于闪存带宽与读取连续性。</p>
+<p>Unified memory (shared CPU/GPU) lets bigger models fit into the same pool, but bandwidth is usually lower than dedicated VRAM.<br/>Dedicated VRAM is fast but has a fixed size; if it’s full, you have to offload to system memory or flash.</p>
+<p>The idea of LLM in a Flash is to keep weights on flash storage and load into DRAM as needed. This allows models about twice the size of DRAM to run. Speed depends on flash bandwidth and read continuity.</p>
 </section>
 <section class="fam-sec" id="guide-section-4">
 <h2>Power and cooling</h2>
-<p>端侧设备常有 40–130W 的功耗窗口，持续推理会触发降频。<br/>验收要测「连续跑 30 分钟后的 token/s」，而不是开机第一分钟。<br/>风扇与外壳设计会改变可持续功耗，进而改变真实吞吐。</p>
+<p>Edge devices often have a 40–130W power window; continuous inference will trigger throttling.<br/>Acceptance testing should measure “tokens/s after running continuously for 30 minutes,” not just the first minute after starting.<br/>The fan and casing design can change sustainable power usage, which in turn changes actual throughput.</p>
 </section>
 <section class="fam-sec" id="guide-section-5">
 <h2>Acceptance checklist</h2>
 <ul>
-<li>目标模型 + 目标量化格式，能否在设备上加载并跑满上下文。</li>
-<li>batch=1 的首字延迟与 decode token/s。连续 30 分钟后的衰减。</li>
-<li>内存峰值与是否触发交换/卸载。</li>
-<li>断电重启后的冷启动时间。</li>
-<li>真实任务的答案质量，不只看困惑度。</li>
+<li>Target model + target quantization format, check if it can load and run the full context on your device.</li>
+<li>First-letter latency at batch=1 and decode tokens/sec. Decay after 30 continuous minutes</li>
+<li>Memory peak and whether to trigger swap/unload.</li>
+<li>Cold start time after a power cycle</li>
+<li>Real task answer quality isn’t just about perplexity</li>
 </ul>
-<p><b>边界</b></p>
-<p>端侧数字高度依赖具体设备、量化格式与推理框架。本文只给估算方法，不给跨设备排名。</p>
-<p><b>先补概念</b></p>
-<p><a href="https://learn.specul.com/en/term/%E9%87%8F%E5%8C%96/" rel="noopener" target="_blank">量化</a> 是学 AI 站的相关科普。</p>
+<p><b>Boundary</b></p>
+<p>Edge-side numbers depend heavily on the specific device, quantization format, and inference framework. This article only gives estimation methods, not cross-device rankings.</p>
+<p><b>First cover the concepts</b></p>
+<p><a href="https://learn.specul.com/en/term/%E9%87%8F%E5%8C%96/" rel="noopener" target="_blank">Quantization</a> It's AI learning site related popular science.</p>
 </section>
 <nav aria-label="Next steps" class="fam-sec">
 <h2>What to do next</h2>
@@ -154,9 +154,9 @@
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
 <ul class="fam-src-list">
-<li>NVIDIA Jetson Thor（128GB LPDDR5X、273 GB/s、40–130W、2070 FP4 TFLOPS，2026-11-17 直抓官方规格页）：<a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/" rel="noopener" target="_blank">https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/</a></li>
-<li>ONNX Runtime 文档（跨平台推理引擎与执行提供器，2026-11-17 直抓官方文档）：<a href="https://onnxruntime.ai/docs/" rel="noopener" target="_blank">https://onnxruntime.ai/docs/</a></li>
-<li>LLM in a Flash（arXiv 2312.11514，有限 DRAM 下从闪存按需加载权重，2026-11-17 直抓摘要页）：<a href="https://arxiv.org/abs/2312.11514" rel="noopener" target="_blank">https://arxiv.org/abs/2312.11514</a></li>
+<li>NVIDIA Jetson Thor (128GB LPDDR5X, 273 GB/s, 40–130W, 2070 FP4 TFLOPS, official spec page grabbed on 2026-11-17):<a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/" rel="noopener" target="_blank">https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/</a></li>
+<li>ONNX Runtime documentation (cross-platform inference engine and execution providers, grabbed directly from the official docs on 2026-11-17):<a href="https://onnxruntime.ai/docs/" rel="noopener" target="_blank">https://onnxruntime.ai/docs/</a></li>
+<li>LLM in a Flash (arXiv 2312.11514, load weights from flash on demand under limited DRAM, 2026-11-17 direct link to abstract)<a href="https://arxiv.org/abs/2312.11514" rel="noopener" target="_blank">https://arxiv.org/abs/2312.11514</a></li>
 </ul>
 <p class="fam-foot">Base source snapshot: 2026-11-17; item-specific additions and check scope appear in the text and source labels. Check original specifications, methods and conditions.</p>
 </section>
@@ -190,7 +190,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

@@ -31,10 +31,12 @@
    现在一律继承共享层 ✓ 由 `_audit/token-purity.mjs` 守住。 */
 
 .page-head{margin-bottom:var(--section-pad-sm)}
-.eyebrow{color:var(--brand);font-size:var(--fs-xs);letter-spacing:.08em;margin:0 0 .4em}
+.eyebrow{
+  margin:0 0 .4em;
+}
 .page-head h1{margin:0 0 .3em}
 .page-head h1 .sub{display:block;font-size:var(--fs-xs);color:var(--ink-dim);font-weight:400;letter-spacing:0;margin-top:.5em}
-.lede{color:var(--text-dim);font-size:var(--fs-sm);line-height:1.62;max-width:var(--measure)}
+.lede{}
 .home-head{margin-bottom:2em}
 .home-head .lede b{color:var(--text)}
 .lede-sub{margin-top:.9em;padding:.7em .9em;border-left:3px solid var(--brand);background:var(--bg-soft);border-radius:0 6px 6px 0;font-size:var(--fs-xs)}
@@ -201,7 +203,9 @@ details.all-quants summary{cursor:pointer;font-size:var(--fs-xs);color:var(--bra
 .lic-src{font-size:var(--fs-xs);margin-left:.4em;color:var(--muted)}
 .warn-inline{margin:.4em 0 0;font-size:var(--fs-xs);color:var(--gold);line-height:1.6}
 
-.badge{display:inline-block;font-size:var(--fs-xs);padding:.1em .42em;border-radius:var(--r-xs);letter-spacing:.03em;vertical-align:middle}
+.badge{
+  display:inline-block; padding:.1em .42em; border-radius:var(--r-xs); letter-spacing:.03em; vertical-align:middle;
+}
 .badge-off{background:rgba(139,124,248,.16);color:var(--vio);border:1px solid rgba(139,124,248,.4)}
 .badge-im{background:rgba(34,211,197,.12);color:var(--brand);border:1px solid rgba(34,211,197,.3);margin-left:.3em}
 
