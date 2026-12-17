@@ -293,7 +293,6 @@
   <url><loc>https://models.specul.com/en/license.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/quant-frontier.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/quant-lab.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/series/deepseek-v4/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/series/gemma-4/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/series/glm-5/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -352,5 +351,5 @@
   <url><loc>https://models.specul.com/evals/webarena.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/quant-frontier.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/quant-lab.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  
 </urlset>
