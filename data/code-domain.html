@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<script src="../brand.js?v=ddc9b84ca3c0"></script>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer src="../brand.js?v=0f5068992789"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>代码与领域 · 数据 · AI 模型</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="../brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
+<link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
 <link href="../site.css" rel="stylesheet"/>
 <link href="../sections.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"代码与领域 · 数据 · AI 模型","description":"代码与领域数据集索引：The Stack、StarCoderData、PubMedQA、CommitPackFT、APPS。每张卡写清许可、规模、获取方式与使用边界。","url":"https://models.specul.com/data/code-domain.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
@@ -103,6 +104,7 @@
 </header>
 <div class="sec-nav"><a href="index.html">← 全部数据</a><a href="../index.html">模型站</a></div>
 <nav aria-label="数据分类" class="sec-nav" data-ui-aria-label-en="Dataset categories" data-ui-aria-label-zh="数据分类"><a href="pretrain.html"><span data-zh="">预训练语料</span><span data-en="">Pretraining corpora</span></a><a href="sft.html"><span data-zh="">指令与 SFT</span><span data-en="">Instruction &amp; SFT</span></a><a href="preference.html"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></a><a href="eval.html"><span data-zh="">评测集</span><span data-en="">Evaluation sets</span></a><a href="rag.html"><span data-zh="">RAG 文档</span><span data-en="">RAG corpora</span></a><a href="multimodal.html"><span data-zh="">多模态</span><span data-en="">Multimodal</span></a><a aria-current="page" href="code-domain.html"><span data-zh="">代码与领域</span><span data-en="">Code &amp; domain</span></a><a href="synthetic.html"><span data-zh="">合成数据</span><span data-en="">Synthetic data</span></a></nav>
+<h2 class="u-sr-only">数据集条目</h2>
 <div class="sec-grid"><article class="sec-card">
 <div class="sec-card-top"><span class="sec-tag"><span data-zh="">代码与领域</span><span data-en="">Code &amp; domain</span></span></div>
 <h3><a href="the-stack.html"><span data-zh="">The Stack</span><span data-en="">The Stack</span></a></h3>
