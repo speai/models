@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍 · 选型组 · AI 模型</title>
+  <meta name="description" content="同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。" />
+  <link rel="canonical" href="https://models.specul.com/evals/guides/select-by-edition.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍 · 选型组 · AI 模型" />
+  <meta property="og:url" content="https://models.specul.com/evals/guides/select-by-edition.html" />
+  <meta property="og:title" content="选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍 · 选型组 · AI 模型" />
+  <meta property="og:description" content="同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../../brand.js?v=0f5068992789"></script>
+  <link rel="stylesheet" href="../../brand.css?v=0f5068992789" />
+  <link rel="stylesheet" href="../../site.css?v=1fdafe53b8d3" />
+  <link rel="stylesheet" href="../../sections.css?v=12ec19223048" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍 · 选型组 · AI 模型","description":"同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。","url":"https://models.specul.com/evals/guides/select-by-edition.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+</head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
+<div class="container">
+<header class="sec-detail">
+  <p class="eyebrow">Models · Evals · <span data-zh>选型组</span><span data-en>Selection group</span></p>
+  <h1><span data-zh>选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍</span><span data-en>Selection 7 · Open model families and generations: choosing sizes within a family</span></h1>
+  <p class="sub"><span data-zh>同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。</span><span data-en>同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。</span></p>
+</header>
+<div class="sec-nav"><a href="../index.html"><span data-zh>← 全部评测</span><span data-en>← All evals</span></a><a href="../../index.html"><span data-zh>模型站</span><span data-en>Models</span></a></div>
+<div class="sec-body">
+<h2><span data-zh>四种常见变体</span><span data-en>Four common variants</span></h2><p><span data-zh>密集模型：每 token 激活全部参数，显存与算力需求直观；小尺寸适合端侧与单卡。</span><span data-en>Dense: every parameter is active per token, so memory and compute are straightforward; small sizes fit edge and single-GPU use.</span></p><p><span data-zh>MoE：总参大、激活参数小，显存要按总参估算而算力按激活参数估算；推理框架支持度要先确认。</span><span data-en>MoE: large total but small active parameters; estimate memory from total and compute from active, and confirm serving-framework support first.</span></p><p><span data-zh>蒸馏版：用大模型输出训练小模型，任务风格接近教师但知识面更窄；核对蒸馏数据与许可。</span><span data-en>Distilled: trained on a larger model’s outputs, closer in style but narrower in knowledge; check distillation data and licence.</span></p><p><span data-zh>量化版：降低权重精度换取显存与速度，质量变化依任务而定；不要假设“某量化档位对所有模型都无损”。</span><span data-en>Quantised: lower weight precision for memory and speed, with task-dependent quality loss; never assume a tier is lossless for every model.</span></p>
+<h2><span data-zh>三步取舍</span><span data-en>Three-step trade-off</span></h2><p><span data-zh>先按显存与并发预算排出能跑的尺寸区间（权重 + KV 缓存 + 运行时开销）。</span><span data-en>Derive the feasible size range from VRAM and concurrency budget (weights + KV cache + runtime overhead).</span></p><p><span data-zh>在同一任务验收集上比较“更大的量化版”与“更小的全精度版”，而不是只看参数量。</span><span data-en>On the same acceptance set compare a larger quantised model with a smaller full-precision one, not parameter counts alone.</span></p><p><span data-zh>检查同系列的许可证、上下文与工具调用支持是否一致，避免以为“同系列都一样”。</span><span data-en>Check whether licence, context and tool support match across the family; do not assume family members are alike.</span></p>
+<h2><span data-zh>边界</span><span data-en>Boundaries</span></h2><p><span data-zh>本站的量化页面只汇总公开资料，不做自测评测；任何质量结论以你自己的任务验收为准。</span><span data-en>This site’s quantisation pages summarise public material and run no first-party benchmarks; quality conclusions come from your own acceptance tests.</span></p>
+</div>
+<div class="sec-sources"><span data-zh>参考</span><span data-en>Sources</span>：<a href="https://models.specul.com/" target="_blank" rel="noopener">模型站系列总览</a> · <a href="https://models.specul.com/license.html" target="_blank" rel="noopener">模型站许可证页</a> · <a href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener">Qwen 官方模型卡</a></div>
+</div>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</nav>
+</body>
+</html>
