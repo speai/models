@@ -1,29 +1,28 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="../brand.js?v=0f5068992789"></script>
-
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>多模态 · 数据 · AI 模型</title>
-<meta content="多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME。每张卡写清许可、规模、获取方式与使用边界。" name="description"/>
-<link href="https://models.specul.com/data/multimodal.html" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="多模态 · 数据 · AI 模型" property="og:site_name"/>
-<meta content="https://models.specul.com/data/multimodal.html" property="og:url"/>
-<meta content="多模态 · 数据 · AI 模型" property="og:title"/>
-<meta content="多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME。每张卡写清许可、规模、获取方式与使用边界。" property="og:description"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<link href="../sections.css?v=12ec19223048" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"多模态 · 数据 · AI 模型","description":"多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME。每张卡写清许可、规模、获取方式与使用边界。","url":"https://models.specul.com/data/multimodal.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link href="https://models.specul.com/data/multimodal.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/data/multimodal.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/data/multimodal.html" hreflang="x-default" rel="alternate"/></head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>多模态 · 数据 · AI 模型</title>
+  <meta name="description" content="多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME、VQA v2、LibriSpeech。每张卡写清许可、规模、获取方式与使用边界。" />
+  <link rel="canonical" href="https://models.specul.com/data/multimodal.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="多模态 · 数据 · AI 模型" />
+  <meta property="og:url" content="https://models.specul.com/data/multimodal.html" />
+  <meta property="og:title" content="多模态 · 数据 · AI 模型" />
+  <meta property="og:description" content="多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME、VQA v2、LibriSpeech。每张卡写清许可、规模、获取方式与使用边界。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../brand.js?v=0f5068992789"></script>
+  <link rel="stylesheet" href="../brand.css?v=0f5068992789" />
+  <link rel="stylesheet" href="../site.css?v=1fdafe53b8d3" />
+  <link rel="stylesheet" href="../sections.css?v=12ec19223048" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"多模态 · 数据 · AI 模型","description":"多模态数据集索引：LAION-5B、DataComp-1B、COCO Captions、LLaVA-Instruct-150K、Video-MME、VQA v2、LibriSpeech。每张卡写清许可、规模、获取方式与使用边界。","url":"https://models.specul.com/data/multimodal.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+</head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -32,177 +31,199 @@
      ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
      （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav aria-label="站点导航" class="nav-links">
-<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
-<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
-<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
-<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
-</nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
-<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
 <div class="container">
 <header class="sec-head">
-<p class="eyebrow">Models · Data · <span data-zh="">多模态</span><span data-en="">Multimodal</span></p>
-<h1><span data-zh="">多模态</span><span data-en="">Multimodal</span></h1>
-<p class="lede"><span data-zh="">图文、视频与音频对；图像版权随源站，不能默认可商用。 这一页收 5 张卡；点进单卡看许可、规模、任务适配与使用边界。</span><span data-en="">Image–text, video and audio pairs; image copyright follows the source site and is not automatically commercial-use. This page lists 5 dataset cards; open a card for licence, size, task fit and use boundaries.</span></p>
+  <p class="eyebrow">Models · Data · <span data-zh>多模态</span><span data-en>Multimodal</span></p>
+  <h1><span data-zh>多模态</span><span data-en>Multimodal</span></h1>
+  <p class="lede"><span data-zh>图文、视频与音频对；图像版权随源站，不能默认可商用。 这一页收 7 张卡；点进单卡看许可、规模、任务适配与使用边界。</span><span data-en>Image–text, video and audio pairs; image copyright follows the source site and is not automatically commercial-use. This page lists 7 dataset cards; open a card for licence, size, task fit and use boundaries.</span></p>
 </header>
 <div class="sec-nav"><a href="index.html">← 全部数据</a><a href="../index.html">模型站</a></div>
-<nav aria-label="数据分类" class="sec-nav" data-ui-aria-label-en="Dataset categories" data-ui-aria-label-zh="数据分类"><a href="pretrain.html"><span data-zh="">预训练语料</span><span data-en="">Pretraining corpora</span></a><a href="sft.html"><span data-zh="">指令与 SFT</span><span data-en="">Instruction &amp; SFT</span></a><a href="preference.html"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></a><a href="eval.html"><span data-zh="">评测集</span><span data-en="">Evaluation sets</span></a><a href="rag.html"><span data-zh="">RAG 文档</span><span data-en="">RAG corpora</span></a><a aria-current="page" href="multimodal.html"><span data-zh="">多模态</span><span data-en="">Multimodal</span></a><a href="code-domain.html"><span data-zh="">代码与领域</span><span data-en="">Code &amp; domain</span></a><a href="synthetic.html"><span data-zh="">合成数据</span><span data-en="">Synthetic data</span></a></nav>
-<h2 class="u-sr-only">数据集条目</h2>
+<nav class="sec-nav" aria-label="数据分类" data-ui-aria-label-zh="数据分类" data-ui-aria-label-en="Dataset categories"><a href="pretrain.html"><span data-zh>预训练语料</span><span data-en>Pretraining corpora</span></a><a href="sft.html"><span data-zh>指令与 SFT</span><span data-en>Instruction &amp; SFT</span></a><a href="preference.html"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></a><a href="eval.html"><span data-zh>评测集</span><span data-en>Evaluation sets</span></a><a href="rag.html"><span data-zh>RAG 文档</span><span data-en>RAG corpora</span></a><a href="multimodal.html" aria-current="page"><span data-zh>多模态</span><span data-en>Multimodal</span></a><a href="code-domain.html"><span data-zh>代码与领域</span><span data-en>Code &amp; domain</span></a><a href="synthetic.html"><span data-zh>合成数据</span><span data-en>Synthetic data</span></a></nav>
+<h2 class="u-sr-only"><span data-zh>数据集</span><span data-en>Datasets</span></h2>
 <div class="sec-grid"><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag"><span data-zh="">多模态</span><span data-en="">Multimodal</span></span></div>
-<h3><a href="laion5b.html"><span data-zh="">LAION-5B</span><span data-en="">LAION-5B</span></a></h3>
-<p><span data-zh="">大规模图文对，适合研究对比学习与图文检索。</span><span data-en="">Large-scale image-text pairs for contrastive learning and image-text retrieval research.</span></p>
-<dl class="sec-facts">
-<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">58.5 亿图文对（URL 元数据）</span><span data-en="">5.85B image-text pairs (URL metadata)</span></dd></div>
-<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">元数据 CC-BY-4.0；图像版权随源站</span><span data-en="">Metadata CC-BY-4.0; image copyright follows the source site</span></dd></div>
-<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">元数据下载 / 图像需回源</span><span data-en="">Metadata download / images fetched from source</span></dd></div>
-</dl>
-<p class="sec-caveat"><span data-zh="">不托管图像；URL 会失效，图像许可与肖像权要逐条核对，不能默认可商用。</span><span data-en="">Images are not hosted; URLs break and image licences and portrait rights must be checked individually. Do not assume commercial use.</span></p>
-<a class="sec-link" href="laion5b.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="laion5b.html"><span data-zh>LAION-5B</span><span data-en>LAION-5B</span></a></h3>
+  <p><span data-zh>大规模图文对，适合研究对比学习与图文检索。</span><span data-en>Large-scale image-text pairs for contrastive learning and image-text retrieval research.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>58.5 亿图文对（URL 元数据）</span><span data-en>5.85B image-text pairs (URL metadata)</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>元数据 CC-BY-4.0；图像版权随源站</span><span data-en>Metadata CC-BY-4.0; image copyright follows the source site</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>元数据下载 / 图像需回源</span><span data-en>Metadata download / images fetched from source</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>不托管图像；URL 会失效，图像许可与肖像权要逐条核对，不能默认可商用。</span><span data-en>Images are not hosted; URLs break and image licences and portrait rights must be checked individually. Do not assume commercial use.</span></p>
+  <a class="sec-link" href="laion5b.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag"><span data-zh="">多模态</span><span data-en="">Multimodal</span></span></div>
-<h3><a href="datacomp1b.html"><span data-zh="">DataComp-1B</span><span data-en="">DataComp-1B</span></a></h3>
-<p><span data-zh="">固定训练预算下比较数据筛选方法，适合做可复现的缩放实验。</span><span data-en="">Compares data-filtering methods under a fixed training budget, enabling reproducible scaling experiments.</span></p>
-<dl class="sec-facts">
-<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 14 亿图文对</span><span data-en="">About 1.4B image-text pairs</span></dd></div>
-<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">CC-BY-4.0（元数据）；图像随源站</span><span data-en="">CC-BY-4.0 (metadata); images follow source</span></dd></div>
-<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载元数据</span><span data-en="">Direct metadata download</span></dd></div>
-</dl>
-<p class="sec-caveat"><span data-zh="">图像不随数据集重新分发；商用前要核对源站许可与肖像权。</span><span data-en="">Images are not redistributed with the dataset. Check source licences and portrait rights before commercial use.</span></p>
-<a class="sec-link" href="datacomp1b.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="datacomp1b.html"><span data-zh>DataComp-1B</span><span data-en>DataComp-1B</span></a></h3>
+  <p><span data-zh>固定训练预算下比较数据筛选方法，适合做可复现的缩放实验。</span><span data-en>Compares data-filtering methods under a fixed training budget, enabling reproducible scaling experiments.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 14 亿图文对</span><span data-en>About 1.4B image-text pairs</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC-BY-4.0（元数据）；图像随源站</span><span data-en>CC-BY-4.0 (metadata); images follow source</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载元数据</span><span data-en>Direct metadata download</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>图像不随数据集重新分发；商用前要核对源站许可与肖像权。</span><span data-en>Images are not redistributed with the dataset. Check source licences and portrait rights before commercial use.</span></p>
+  <a class="sec-link" href="datacomp1b.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag"><span data-zh="">多模态</span><span data-en="">Multimodal</span></span></div>
-<h3><a href="coco-captions.html"><span data-zh="">COCO Captions</span><span data-en="">COCO Captions</span></a></h3>
-<p><span data-zh="">图像描述的标准基线，标注格式稳定，适合做小规模对照。</span><span data-en="">A standard captioning baseline with stable annotation format, suitable for small controlled comparisons.</span></p>
-<dl class="sec-facts">
-<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 33 万张图 / 每图 5 条描述</span><span data-en="">About 330k images / 5 captions each</span></dd></div>
-<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">标注 CC-BY-4.0；图像随 Flickr 源站</span><span data-en="">Annotations CC-BY-4.0; images follow Flickr sources</span></dd></div>
-<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
-</dl>
-<p class="sec-caveat"><span data-zh="">图像来自 Flickr，许可不统一；不能把整个数据集默认成商用可分发。</span><span data-en="">Images come from Flickr with mixed licences. Do not treat the whole dataset as commercially redistributable.</span></p>
-<a class="sec-link" href="coco-captions.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="coco-captions.html"><span data-zh>COCO Captions</span><span data-en>COCO Captions</span></a></h3>
+  <p><span data-zh>图像描述的标准基线，标注格式稳定，适合做小规模对照。</span><span data-en>A standard captioning baseline with stable annotation format, suitable for small controlled comparisons.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 33 万张图 / 每图 5 条描述</span><span data-en>About 330k images / 5 captions each</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>标注 CC-BY-4.0；图像随 Flickr 源站</span><span data-en>Annotations CC-BY-4.0; images follow Flickr sources</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>图像来自 Flickr，许可不统一；不能把整个数据集默认成商用可分发。</span><span data-en>Images come from Flickr with mixed licences. Do not treat the whole dataset as commercially redistributable.</span></p>
+  <a class="sec-link" href="coco-captions.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag"><span data-zh="">多模态</span><span data-en="">Multimodal</span></span></div>
-<h3><a href="llava-instruct-150k.html"><span data-zh="">LLaVA-Instruct-150K</span><span data-en="">LLaVA-Instruct-150K</span></a></h3>
-<p><span data-zh="">用 GPT 生成图文指令，覆盖描述、推理与对话，是早期多模态 SFT 的常用基线。</span><span data-en="">GPT-generated image-text instructions covering description, reasoning and dialogue; an early multimodal SFT baseline.</span></p>
-<dl class="sec-facts">
-<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">15 万条图文指令</span><span data-en="">150k image-text instructions</span></dd></div>
-<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">LLaVA 数据条款；图像随 COCO</span><span data-en="">LLaVA data terms; images follow COCO</span></dd></div>
-<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">Hugging Face 直接下载</span><span data-en="">Hugging Face direct download</span></dd></div>
-</dl>
-<p class="sec-caveat"><span data-zh="">指令由模型生成，存在幻觉与风格偏差；图像来自 COCO，版权随源数据集。</span><span data-en="">Instructions are model-generated and can contain hallucinations and style bias; images come from COCO and carry its terms.</span></p>
-<a class="sec-link" href="llava-instruct-150k.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="llava-instruct-150k.html"><span data-zh>LLaVA-Instruct-150K</span><span data-en>LLaVA-Instruct-150K</span></a></h3>
+  <p><span data-zh>用 GPT 生成图文指令，覆盖描述、推理与对话，是早期多模态 SFT 的常用基线。</span><span data-en>GPT-generated image-text instructions covering description, reasoning and dialogue; an early multimodal SFT baseline.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>15 万条图文指令</span><span data-en>150k image-text instructions</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>LLaVA 数据条款；图像随 COCO</span><span data-en>LLaVA data terms; images follow COCO</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>Hugging Face 直接下载</span><span data-en>Hugging Face direct download</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>指令由模型生成，存在幻觉与风格偏差；图像来自 COCO，版权随源数据集。</span><span data-en>Instructions are model-generated and can contain hallucinations and style bias; images come from COCO and carry its terms.</span></p>
+  <a class="sec-link" href="llava-instruct-150k.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag"><span data-zh="">多模态</span><span data-en="">Multimodal</span></span></div>
-<h3><a href="video-mme.html"><span data-zh="">Video-MME</span><span data-en="">Video-MME</span></a></h3>
-<p><span data-zh="">覆盖不同时长与领域的视频问答，适合测长视频理解与时间定位。</span><span data-en="">Video QA across durations and domains, useful for long-video understanding and temporal grounding.</span></p>
-<dl class="sec-facts">
-<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">900 段视频 / 2,700 题</span><span data-en="">900 videos / 2,700 questions</span></dd></div>
-<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">CC-BY-4.0（以数据卡为准）</span><span data-en="">CC-BY-4.0 (see dataset card)</span></dd></div>
-<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">Hugging Face / 官方页</span><span data-en="">Hugging Face / official page</span></dd></div>
-</dl>
-<p class="sec-caveat"><span data-zh="">视频来源与版权需逐条核对；题集公开后污染风险上升。</span><span data-en="">Video sources and copyright need item-by-item review; contamination risk rises after public release.</span></p>
-<a class="sec-link" href="video-mme.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="video-mme.html"><span data-zh>Video-MME</span><span data-en>Video-MME</span></a></h3>
+  <p><span data-zh>覆盖不同时长与领域的视频问答，适合测长视频理解与时间定位。</span><span data-en>Video QA across durations and domains, useful for long-video understanding and temporal grounding.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>900 段视频 / 2,700 题</span><span data-en>900 videos / 2,700 questions</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC-BY-4.0（以数据卡为准）</span><span data-en>CC-BY-4.0 (see dataset card)</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>Hugging Face / 官方页</span><span data-en>Hugging Face / official page</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>视频来源与版权需逐条核对；题集公开后污染风险上升。</span><span data-en>Video sources and copyright need item-by-item review; contamination risk rises after public release.</span></p>
+  <a class="sec-link" href="video-mme.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+</article><article class="sec-card">
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="vqa-v2.html"><span data-zh>VQA v2</span><span data-en>VQA v2</span></a></h3>
+  <p><span data-zh>每条问题配多个人工答案，并成对加入互补图像，减少纯语言先验可答对的题。</span><span data-en>Each question has multiple human answers and a complementary image pair to reduce language-prior shortcuts.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 110 万组问答</span><span data-en>About 1.1M question-answer pairs</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>标注 CC BY 4.0；图像随 COCO/Flickr</span><span data-en>Annotations CC BY 4.0; images per COCO/Flickr</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>按页面说明下载</span><span data-en>Per site instructions</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>图像版权随 Flickr 原图；开放题型评分需做答案归一化，噪声不小。</span><span data-en>Image copyright stays with Flickr originals; open-ended scoring needs answer normalisation and remains noisy.</span></p>
+  <a class="sec-link" href="vqa-v2.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+</article><article class="sec-card">
+  <div class="sec-card-top"><span class="sec-tag"><span data-zh>多模态</span><span data-en>Multimodal</span></span></div>
+  <h3><a href="librispeech.html"><span data-zh>LibriSpeech</span><span data-en>LibriSpeech</span></a></h3>
+  <p><span data-zh>来自 LibriVox 有声书，附人工对齐转录，是 ASR 误词率的标准基线之一。</span><span data-en>LibriVox audiobooks with aligned human transcripts; a standard word-error-rate baseline for ASR.</span></p>
+  <dl class="sec-facts">
+    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>1,000 小时英文朗读</span><span data-en>1,000 hours of read English speech</span></dd></div>
+    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC BY 4.0</span><span data-en>CC BY 4.0</span></dd></div>
+    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
+  </dl>
+  <p class="sec-caveat"><span data-zh>朗读风格与清晰录音条件，和真实客服、会议、噪声场景差距大；不能直接外推生产准确率。</span><span data-en>Read, clean audio differs sharply from support calls, meetings and noisy settings; does not predict production accuracy.</span></p>
+  <a class="sec-link" href="librispeech.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
 </article></div>
 </div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span>
-<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
-</nav>
-<nav aria-label="Legal and corrections" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
-</nav>
-</div>
-</footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
 </nav>
 </body>
 </html>
