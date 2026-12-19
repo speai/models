@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<meta charset="utf-8">
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer src="../brand.js?v=0f5068992789"></script>
-<meta charset="utf-8"/>
+
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>量化基准专栏：官方分 × 保真度 → 估算质量分 | 模型站</title>
 <meta content="模型基准实测与量化保真度：12 项基准逐项成页，可多选对比各模型档位、体积与 VRAM 适配，附官方来源与误差说明。" name="description"/>
@@ -22,7 +23,7 @@
 <link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="../brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="../site.css" rel="stylesheet"/>
+<link href="../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"量化基准专栏：官方分 × 保真度 → 估算质量分 | 模型站","description":"模型基准实测与量化保真度：12 项基准逐项成页，可多选对比各模型档位、体积与 VRAM 适配，附官方来源与误差说明。","url":"https://models.specul.com/benchmark/index.html","inLanguage":"zh-CN","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul Models","url":"https://models.specul.com/"}}</script></head>
 <body class="brand-ambient has-tabbar">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a><header class="site-header">
@@ -87,7 +88,7 @@
 </div>
 </aside>
 <main class="bw-wrap" id="main">
-<link rel="stylesheet" href="/benchmark/benchmark.css?v=20261218a"/>
+<link rel="stylesheet" href="/benchmark/benchmark.css?v=99dcb72df1df"/>
 <section class="bw-hero"><h1>量化基准专栏</h1><p>官方跑分 × 量化保真度 = 估算质量分。纵向比同一模型的不同档位，横向比不同模型、不同体积。</p><span class="bw-badge">二次加工 · 2026-12-06 · 公开一手数据</span><a class="bw-sib" href="/quant-frontier.html">看量化选型图 →</a></section>
 <section class="bw-card" id="pickEntry"><h2>交互式选型矩阵 · 打开矩阵 4D</h2><p class="bw-sub">把「官方跑分 × 量化保真度 = 估算分」做成可点选的交互页：横轴是模型体积、纵轴是估算分，先选一个基准任务，再按显存档位、量化族、位宽与发布方逐层点选，54 个量化档实时收窄、表格联动，一眼看清「多大显存能换到多少分」。想跨模型横向比一比？点下面的按钮进入矩阵 4D。</p><p><a class="bw-btn" href="./matrix4d.html">打开矩阵 4D →</a></p></section>
 <section class="bw-card"><h2>核心方法</h2><div class="bw-formula">估算分(M, Q, T) = 官方分(M, T) × 保真度(Q) ÷ 100</div><p class="bw-sub">官方分来自 Qwen 官方四模型同协议原权重表；保真度来自各发布方对自己量化档的实测保持率（面板内逐测试几何平均）。两层来自不同评测，结果是方向性估算，不是实测分。</p><p class="bw-note">估算分是跨口径拼接的方向性结果：官方基准是 agentic / 通用专项，量化保真度来自各家自测（AIME25 / GPQA-D / LCB / 4-Bench 等），两者没有公共任务子集。唯一字面交集 GPQA 的题目子集也不同。只能判断“谁明显更好 / 是否接近”，不可当可引用的实测分。</p></section>
