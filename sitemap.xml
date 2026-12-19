@@ -128,6 +128,11 @@
   <url><loc>https://models.specul.com/data/ultrafeedback.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/video-mme.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/wizardlm-evol.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deep-reads/distillation-and-small-models.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deep-reads/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deep-reads/model-release-reading.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deep-reads/moe-architecture-tradeoffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deep-reads/open-weights-licence-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/2026.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/benchmark/aa-briefcase.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/benchmark/apex-agents.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -199,6 +204,11 @@
   <url><loc>https://models.specul.com/en/data/ultrafeedback.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/data/video-mme.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/data/wizardlm-evol.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deep-reads/distillation-and-small-models.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deep-reads/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deep-reads/model-release-reading.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deep-reads/moe-architecture-tradeoffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deep-reads/open-weights-licence-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/agent-arena-index.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/agentbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/alpaca-eval.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
