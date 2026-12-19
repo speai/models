@@ -2,9 +2,10 @@
 
 <html data-lang="en" lang="en">
 <head>
+<meta charset="utf-8">
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer src="/brand.js?v=0f5068992789"></script>
-<meta charset="utf-8"/>
+
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Quantization benchmarks: official score × fidelity | Models</title>
 <meta content="Official score × quantization fidelity = estimated score. Compare model tiers by GGUF size, VRAM fit and benchmark, with sources and stated limits." name="description"/>
@@ -23,7 +24,7 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="/site.css" rel="stylesheet"/>
+<link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
 <link href="https://models.specul.com/en/benchmark/index.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/benchmark/index.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/benchmark/index.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Quantization benchmarks: official score × fidelity | Models","description":"Official score × quantization fidelity = estimated score. Compare model tiers by GGUF size, VRAM fit and benchmark, with sources and stated limits.","url":"https://models.specul.com/en/benchmark/","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script><meta content="Quantization benchmarks: official score × fidelity | Models" name="twitter:title"/><meta content="Official score × quantization fidelity = estimated score. Compare model tiers by GGUF size, VRAM fit and benchmark, with sources and stated limits." name="twitter:description"/></head>
 <body class="brand-ambient has-tabbar">
 <a class="t-skip" href="#main">Skip to main content</a><header class="site-header">
@@ -88,7 +89,7 @@
 </div>
 </aside>
 <main class="bw-wrap" id="main">
-<link rel="stylesheet" href="/benchmark/benchmark.css?v=20261218a"/>
+<link rel="stylesheet" href="/benchmark/benchmark.css?v=99dcb72df1df"/>
 <section class="bw-hero"><h1>Quantization Benchmark Section</h1><p>Official score × Quantization fidelity = Estimated quality score. Compare vertically across different tiers of the same model, and horizontally across different models and sizes.</p><span class="bw-badge">Secondary processing · 2026-12-06 · publicly release raw data</span><a class="bw-sib" href="/en/quant-frontier.html">View Quantization Selection Chart →</a></section>
 <section class="bw-card" id="pickEntry"><h2>Interactive selection matrix · open 4D matrix</h2><p class="bw-sub">“Official score × quantization fidelity = estimated score” as a clickable interactive page: the X-axis is model size and the Y-axis is estimated score. Pick a benchmark task first, then narrow by VRAM tier, quantization family, bit-width and publisher; all 54 quantization tiers update live and the table follows along, showing at a glance how much score a given VRAM budget buys. Want to compare across models? Use the button below to open the 4D matrix.</p><p><a class="bw-btn" href="/en/benchmark/matrix4d.html">Open Matrix 4D →</a></p></section>
 <section class="bw-card"><h2>Core method</h2><div class="bw-formula">Estimated score (M, Q, T) = Official score (M, T) × Fidelity (Q) ÷ 100</div><p class="bw-sub">The official score comes from Qwen's official four-model table under a shared protocol and original weights; fidelity comes from each publisher's measured retention for its own quantization tier (geometric mean per test within the panel). The two layers come from different evaluations, so the result is a directional estimate, not a measured score.</p><p class="bw-note">Estimated scores are directional results stitched across different metrics: official benchmarks are agentic/general-task, and quantization fidelity comes from self-tests (AIME25/GPQA-D/LCB/4-Bench, etc.), with no common task subsets. The only literal overlap is in GPQA, but the question subsets also differ. Can only determine “which is obviously better / whether it’s close,” not actual scores you can cite.</p></section>
