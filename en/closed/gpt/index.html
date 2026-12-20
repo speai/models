@@ -23,16 +23,9 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GPT（闭源 API） 闭源谱系卡","description":"The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also…","url":"https://models.specul.com/en/closed/gpt/","dateModified":"2026-11-19"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"GPT（闭源 API） 闭源谱系卡","description":"The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also…","url":"https://models.specul.com/en/closed/gpt/","dateModified":"2026-12-20"}</script>
 <meta content="GPT (closed API) closed model · official spec snapshot ·…" name="twitter:title"/><meta content="The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also…" name="twitter:description"/><link href="https://models.specul.com/closed/gpt/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/gpt/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/gpt/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
@@ -102,15 +95,12 @@
 <div class="container">
 <nav class="crumbs"><a href="https://models.specul.com/en/">← Back to the open-weight map</a></nav>
 <header class="page-head">
-<p class="eyebrow">OpenAI　·　closed model lineage card　·　current generation GPT-6.2 generation (Astra / Sol)（2026-11）</p>
+<p class="eyebrow">OpenAI　·　closed model lineage card　·　current generation GPT-6.3 generation (Astra)（2026-12）</p>
 <h1>GPT (closed API)<span class="sub">closed model · official spec snapshot · with review cycle</span></h1>
 <p class="lede">The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also runs an open-weight line (gpt-oss) — a different thing from this API line; this site cards both.</p>
 <p class="closed-access"><b>How you can use it：</b>API and ChatGPT subscription; weights are not open.</p>
 <p class="fam-onsite">On the open-weight side this site covers the gpt-oss line (family card + quantisation comparison); the GPT-6 line ships no weights, so quantisation does not apply.</p>
 </header>
-<section class="stale-banner" role="alert">
-<b>Time for a refresh</b>　Last data as of 2026-11-19; per the 30-day review cycle it should have been re-checked by 2026-12-19. Closed vendors change specs without notice — everything below reflects the data date and may have changed since. Check the official pages.
-</section>
 <section class="fam-sec cn-sec">
 <h2>China availability <small>domestic / direct access / CAC filing · snapshot 2026-10-20</small></h2>
 <ul class="fam-claims cn-rows">
@@ -125,8 +115,13 @@
 <h2>Generations <small>as recorded by official releases and docs</small></h2>
 <ul class="fam-gens">
 <li class="fam-gen">
+<div class="fam-gen-head"><b>GPT-6.3 Astra</b><span class="fam-gen-date">2026-12</span></div>
+<p>Released on 2026-12-11: a reasoning model for complex coding, visual design and research; adds direct audio input, a video understanding tool and persistent reasoning across tool calls, with low/medium/high/xhigh/max reasoning effort; Fast mode is supported, Ultrafast is not (official release notes and model page).</p>
+<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">official page ↗</a>
+</li>
+<li class="fam-gen">
 <div class="fam-gen-head"><b>GPT-6.2 Astra / Sol</b><span class="fam-gen-date">2026-11</span></div>
-<p>Two 6.2 tiers: Astra targets complex professional work; Sol balances speed and cost on multistep tasks. Both launched on 2026-11-17 (official release notes).</p>
+<p>Previous generation (launched 2026-11-17): two tiers — Astra targets complex professional work; Sol balances speed and cost on multistep tasks (official release notes).</p>
 <a class="fam-src" href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">official page ↗</a>
 </li>
 <li class="fam-gen">
@@ -144,19 +139,21 @@
 <section class="fam-sec">
 <h2>Official spec facts (each with a source) <small>as of</small></h2>
 <ul class="fam-claims cn-rows">
-<li><b>Context window</b>　1,050,000 tokens (GPT-6.2 Astra, Microsoft Foundry model catalog)<a class="fam-src" href="https://ai.azure.com/catalog/models/gpt-6.2-astra" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Max output</b>　128,000 tokens (same page)<a class="fam-src" href="https://ai.azure.com/catalog/models/gpt-6.2-astra" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Pricing pointer</b>　Billed by tier and usage; this site does not copy numbers — see the official pricing table.<a class="fam-src" href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Input modalities</b>　Text + image input, text output; both models work with the Responses and Chat Completions APIs (same page)<a class="fam-src" href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>What changed</b>　Both 6.2 tiers improve on their predecessors on demanding tasks while generating fewer output tokens; Astra targets complex professional work, Sol balances speed and cost on multistep tasks (same page)<a class="fam-src" href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Context window</b>　1,050,000 tokens (GPT-6.3 Astra, official model page)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Input and output limits</b>　922,000 max input tokens, 128,000 max output tokens (same page)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Knowledge cutoff</b>　May 18, 2026 (same page)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Input modalities</b>　Text + image + audio input, text output; video is handled through the video understanding tool in the Responses API (official model page)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Reasoning and modes</b>　Fixed reasoning effort supports low / medium / high / xhigh / max; persistent reasoning lets Astra work toward a goal across multiple tool calls (omit reasoning effort there); Fast mode is supported, Ultrafast is not (same page)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Pricing pointer</b>　Billed by tier and usage; this site does not copy numbers — see the official pricing table.<a class="fam-src" href="https://developers.openai.com/api/docs/pricing" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>What changed</b>　6.3 targets complex coding, visual design and research, stressing following project conventions, checking its work and trying another approach when a check fails; versus 6.2 it adds native audio input, a video understanding tool and persistent reasoning (official model page and release notes)<a class="fam-src" href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">source ↗</a></li>
 </ul>
 <p class="fam-claims-note">The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</p>
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>OpenAI model release notes (2026-11-17: GPT-6.2 Astra / Sol live): <a href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">https://help.openai.com/zh-hant/articles/9624314-model-release-notes</a></li><li>Microsoft Foundry model catalog · GPT-6.2 Astra (1050k context / 128k output): <a href="https://ai.azure.com/catalog/models/gpt-6.2-astra" rel="noopener" target="_blank">https://ai.azure.com/catalog/models/gpt-6.2-astra</a></li><li>GPT-6 Astra official model page (direct fetch via proxy 200 on 2026-10-30): <a href="https://platform.openai.com/docs/models/gpt-6-astra" rel="noopener" target="_blank">https://platform.openai.com/docs/models/gpt-6-astra</a></li><li>OpenAI API platform homepage frontier-model specs (search snapshot 2026-10-30, same basis as the model page): <a href="https://openai.com/api/" rel="noopener" target="_blank">https://openai.com/api/</a></li>
+<ul class="fam-src-list"><li>OpenAI model release notes (2026-12-11: GPT-6.3 Astra live; 2026-11-17: GPT-6.2 Astra / Sol live): <a href="https://help.openai.com/zh-hant/articles/9624314-model-release-notes" rel="noopener" target="_blank">https://help.openai.com/zh-hant/articles/9624314-model-release-notes</a></li><li>GPT-6.3 Astra official model page (1,050,000 context / 922,000 max input / 128,000 max output / knowledge cutoff 2026-05-18; rechecked 2026-12-20): <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" rel="noopener" target="_blank">https://developers.openai.com/api/docs/models/gpt-6.3-astra</a></li><li>Microsoft Foundry model catalog · GPT-6.2 Astra (previous-generation 1050k context / 128k output): <a href="https://ai.azure.com/catalog/models/gpt-6.2-astra" rel="noopener" target="_blank">https://ai.azure.com/catalog/models/gpt-6.2-astra</a></li><li>GPT-6 Astra official model page (direct fetch via proxy 200 on 2026-10-30): <a href="https://platform.openai.com/docs/models/gpt-6-astra" rel="noopener" target="_blank">https://platform.openai.com/docs/models/gpt-6-astra</a></li><li>OpenAI API platform homepage frontier-model specs (search snapshot 2026-10-30, same basis as the model page): <a href="https://openai.com/api/" rel="noopener" target="_blank">https://openai.com/api/</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-11-19 · 30-day review cycle · next look by 2026-12-19 (overdue — see the note above).</p>
+<p class="fam-foot">Data as of 2026-12-20 · 30-day review cycle · next look by 2027-01-19.</p>
 </section>
 </div>
 </main>

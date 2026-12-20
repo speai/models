@@ -23,16 +23,9 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Qwen（闭源 API） 闭源谱系卡","description":"The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models…","url":"https://models.specul.com/en/closed/qwen/","dateModified":"2026-11-20"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Qwen（闭源 API） 闭源谱系卡","description":"The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models…","url":"https://models.specul.com/en/closed/qwen/","dateModified":"2026-12-20"}</script>
 <meta content="Qwen (closed API) closed model · official spec snapshot ·…" name="twitter:title"/><meta content="The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models…" name="twitter:description"/><link href="https://models.specul.com/closed/qwen/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/qwen/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/qwen/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
@@ -104,13 +97,10 @@
 <header class="page-head">
 <p class="eyebrow">Alibaba Cloud / Alibaba　·　closed model lineage card　·　current generation Qwen4-Max (2.4T, 1M context, native vision)（2026-11）</p>
 <h1>Qwen (closed API)<span class="sub">closed model · official spec snapshot · with review cycle</span></h1>
-<p class="lede">The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models are promised for open source. Read API terms and the future open-weight licence separately; they are not one model.</p>
-<p class="closed-access"><b>How you can use it：</b>QwenCloud and Alibaba Cloud Model Studio API; Qwen4-Max and Qwen3.8-Max run through the closed API, while smaller Qwen4 family models are promised for open source (official blog).</p>
-<p class="fam-onsite">On the open-weight side this site covers the qwen3-8 series (family card and quantisation comparison); Qwen4-Max is API-only today, so local quantisation does not apply.</p>
+<p class="lede">The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models have begun opening (Qwen4-35B-A3B, December 2026, Apache-2.0). Read API terms and the open-weight licence separately; they are not one model.</p>
+<p class="closed-access"><b>How you can use it：</b>QwenCloud and Alibaba Cloud Model Studio API; Qwen4-Max and Qwen3.8-Max run through the closed API, while smaller Qwen4 family models have begun opening: Qwen4-35B-A3B arrived on Hugging Face / ModelScope in December 2026 (Apache-2.0).</p>
+<p class="fam-onsite">On the open-weight side this site covers the qwen3-8 series (family card and quantisation comparison); Qwen4-Max is API-only while Qwen4-35B-A3B is now open-weight — see its official model card.</p>
 </header>
-<section class="stale-banner" role="alert">
-<b>Time for a refresh</b>　Last data as of 2026-11-20; per the 30-day review cycle it should have been re-checked by 2026-12-20. Closed vendors change specs without notice — everything below reflects the data date and may have changed since. Check the official pages.
-</section>
 <section class="fam-sec cn-sec">
 <h2>China availability <small>domestic / direct access / CAC filing · snapshot 2026-11-19</small></h2>
 <ul class="fam-claims cn-rows">
@@ -147,6 +137,7 @@
 <li><b>Parameter scale</b>　2.4 trillion total parameters (Qwen4-Max, official release); 71B active per token, 25% fewer than Qwen3.8-Max.<a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Context window</b>　1,000,000 tokens (Qwen4-Max, official release)<a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Input modalities</b>　Native vision plus text; the official model docs say it handles image and video understanding (official model docs)<a class="fam-src" href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Open-weight sibling</b>　Qwen4-35B-A3B: 35B main parameters / 3B activated (plus 20B n-gram embedding and 2B MTP modules), 1,048,576 context, native text/image/video input to text output, Apache-2.0 licence, published on Hugging Face in December 2026<a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Pricing pointer</b>　Billed through Token Plan or API usage; this site does not copy numbers — see the QwenCloud pricing page.<a class="fam-src" href="https://docs.qwencloud.com/developer-guides/getting-started/model-prices" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Official benchmarks</b>　The official release claims 6th on Code Arena and strong results on Agents’ Last Exam, Vals Index, JobBench and Chartography; all vendor-reported, not independently reproduced.<a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Product entry</b>　QwenCloud, QwenWork, Qoder and QwenStudio; enterprises use Alibaba Cloud Model Studio (official blog and cloud docs).<a class="fam-src" href="https://qwen.ai/blog?id=qwen4-max" rel="noopener" target="_blank">source ↗</a></li>
@@ -155,9 +146,9 @@
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>Alibaba Group newsroom: Qwen4-Max (2026-11-16): <a href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">https://www.alibabagroup.com/en-US/document-2060139246777270272</a></li><li>Qwen official blog: Qwen4-Max (2026-11-16): <a href="https://qwen.ai/blog?id=qwen4-max" rel="noopener" target="_blank">https://qwen.ai/blog?id=qwen4-max</a></li><li>Alibaba Cloud Model Studio docs: qwen4-max-preview (updated 2026-11-11): <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview" rel="noopener" target="_blank">https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview</a></li><li>Alibaba Cloud blog: Qwen3.8-Max (2026-08-03, with open-weight plan): <a href="https://www.alibabacloud.com/blog/qwen3-8-max-a-new-bar-for-coding-and-cowork_603421" rel="noopener" target="_blank">https://www.alibabacloud.com/blog/qwen3-8-max-a-new-bar-for-coding-and-cowork_603421</a></li><li>QwenCloud pricing page (pricing pointer; this site copies no numbers): <a href="https://docs.qwencloud.com/developer-guides/getting-started/model-prices" rel="noopener" target="_blank">https://docs.qwencloud.com/developer-guides/getting-started/model-prices</a></li>
+<ul class="fam-src-list"><li>Alibaba Group newsroom: Qwen4-Max (2026-11-16): <a href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">https://www.alibabagroup.com/en-US/document-2060139246777270272</a></li><li>Qwen official blog: Qwen4-Max (2026-11-16): <a href="https://qwen.ai/blog?id=qwen4-max" rel="noopener" target="_blank">https://qwen.ai/blog?id=qwen4-max</a></li><li>Alibaba Cloud Model Studio docs: qwen4-max-preview (updated 2026-11-11): <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview" rel="noopener" target="_blank">https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview</a></li><li>Alibaba Cloud blog: Qwen3.8-Max (2026-08-03, with open-weight plan): <a href="https://www.alibabacloud.com/blog/qwen3-8-max-a-new-bar-for-coding-and-cowork_603421" rel="noopener" target="_blank">https://www.alibabacloud.com/blog/qwen3-8-max-a-new-bar-for-coding-and-cowork_603421</a></li><li>QwenCloud pricing page (pricing pointer; this site copies no numbers): <a href="https://docs.qwencloud.com/developer-guides/getting-started/model-prices" rel="noopener" target="_blank">https://docs.qwencloud.com/developer-guides/getting-started/model-prices</a></li><li>Qwen official Hugging Face model card: Qwen4-35B-A3B (released December 2026, Apache-2.0, 35B main parameters / 1M context): <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-11-20 · 30-day review cycle · next look by 2026-12-20 (overdue — see the note above).</p>
+<p class="fam-foot">Data as of 2026-12-20 · 30-day review cycle · next look by 2027-01-19.</p>
 </section>
 </div>
 </main>
