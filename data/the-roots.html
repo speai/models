@@ -24,13 +24,6 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"The ROOTS Corpus · 数据卡 · AI 模型","description":"The ROOTS Corpus 数据集卡：1.6TB 原始文本，46 种语言，46 种自然语言与编程语言，各子集许可不同，见数据卡清单。不是单一许可的数据集；组装后仍含低资源语言与受限来源，需逐项核对。","url":"https://models.specul.com/data/the-roots.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
 <link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
   <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
   <header class="site-header">
