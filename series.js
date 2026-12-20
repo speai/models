@@ -39,9 +39,10 @@
     } catch (e) { /* file:// 等场景下静默降级：功能可用，只是地址栏不同步 */ }
   }
 
-  /* ── 系列页：量化仓筛选 ── */
-  var wraps = Array.prototype.slice.call(document.querySelectorAll('.vwrap'));
-  wraps.forEach(function (wrap) {
+  /* ── 系列页：量化仓筛选（函数化：重页懒加载注入 .vwrap 后可由事件再次初始化） ── */
+  function initWrap(wrap) {
+    if (!wrap || wrap.__speculWrapInit) return;
+    wrap.__speculWrapInit = true;
     var q = wrap.querySelector('.vq');
     var sels = Array.prototype.slice.call(wrap.querySelectorAll('.vsel'));
     var count = wrap.querySelector('.vcount');
@@ -103,15 +104,17 @@
     q.addEventListener('input', function () { apply(); sync(); });
     sels.forEach(function (s) { s.addEventListener('change', function () { apply(); sync(); }); });
     apply();
-  });
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.vwrap')).forEach(initWrap);
 
   /* ═══ B4（2026-10-09）· 显存倒推决策工具 ═══
    * 按真实实测体积算能装下哪些档位：可装 = sizeGB × 1.15 ≤ 显存。
    * 15% 余量是页面自己声明的口径（运行时 + KV cache），与静态速查表一致。
    * 每个答案都带来源（量化者 + HF 发布页链接）—— B4 的验收是「可溯源到具体数据行」。
    * `?vram=12` 可分享（与 B2 的筛选参数同一套路）。 */
-  var vt = document.querySelector('.vramtool');
-  if (vt) {
+  function initVt(vt) {
+    if (!vt || vt.__speculVtInit) return;
+    vt.__speculVtInit = true;
     var vtIn = vt.querySelector('.vt-in');
     var vtOut = vt.querySelector('.vt-out');
     var vtDataEl = vt.querySelector('.vt-data');
@@ -169,6 +172,18 @@
     new MutationObserver(function () { renderVram(); })
       .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   }
+  Array.prototype.slice.call(document.querySelectorAll('.vramtool')).forEach(initVt);
+
+  /* 重页懒加载（series-lazy.js）：B/D 区块注入后触发，初始化其中的筛选器与显存工具。
+   * 多成员系列里每个成员各有一个 .vramtool —— 旧代码只初始化第一个，这里一并修正。 */
+  document.addEventListener('specul:series-hydrated', function (e) {
+    var node = e && e.detail && e.detail.node;
+    if (!node || !node.querySelectorAll) return;
+    Array.prototype.slice.call(node.querySelectorAll('.vwrap')).forEach(initWrap);
+    Array.prototype.slice.call(node.querySelectorAll('.vramtool')).forEach(initVt);
+    if (node.matches && node.matches('.vwrap')) initWrap(node);
+    if (node.matches && node.matches('.vramtool')) initVt(node);
+  });
 
   /* ── 索引页：系列筛选 ── */
   var sf = document.querySelector('.sfilter');  if (sf) {
