@@ -26,13 +26,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"开放权重该怎么选 · AI 模型","url":"https://models.specul.com/","description":"想在本地跑大模型？两步都有出处：先看家族谱系卡选家族/代次/尺寸/许可，再看系列页选量化版（11 个系列、16 个模型仓、129 个量化仓、1262 个量化档、54 位量化者、1337 个 GGUF 文件）。不托管权重。"}</script>
 <link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
@@ -527,7 +520,7 @@
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-19）</span><span data-en="">review overdue (2026-12-19)</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
@@ -552,12 +545,12 @@
 <h3><span data-zh="">Gemini（闭源 API）</span><span data-en="">Gemini (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">Google DeepMind</span><span data-en="">Google DeepMind</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Gemini 4 系（Carbon / Argon / Neon / Hydrogen）</span><span data-en="">Gemini 4 line (Carbon / Argon / Neon / Hydrogen)</span></b> · 2026-11</p>
+<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Gemini 4 系（Carbon / Argon / Neon / Hydrogen / Helium）</span><span data-en="">Gemini 4 line (Carbon / Argon / Neon / Hydrogen / Helium)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">Google 的闭源旗舰线；与开放权重的 Gemma 是两条线，别混。选型注意官方「预览版」标注——预览意味着规格与价格都可能变，这里只抄快照。</span><span data-en="">Google's closed flagship line; distinct from the open-weight Gemma line — do not conflate them. Note the official "preview" labels: preview means specs and prices may change; this site only snapshots.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>6</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-20）</span><span data-en="">review overdue (2026-12-20)</span></span>
+<span><b>8</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
@@ -582,12 +575,12 @@
 <h3><span data-zh="">GPT（闭源 API）</span><span data-en="">GPT (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">OpenAI</span><span data-en="">OpenAI</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">GPT-6.2 代（Astra / Sol）</span><span data-en="">GPT-6.2 generation (Astra / Sol)</span></b> · 2026-11</p>
+<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">GPT-6.3 代（Astra）</span><span data-en="">GPT-6.3 generation (Astra)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">闭源旗舰线：能力声明以官方发布页为准，这里只抄规格不背书横评。注意 OpenAI 另有一条开放权重线（gpt-oss），与这条 API 线是两回事——这里两边都有卡。</span><span data-en="">The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also runs an open-weight line (gpt-oss) — a different thing from this API line; this site cards both.</span></p>
 <div class="m-famcard-meta">
-<span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-19）</span><span data-en="">review overdue (2026-12-19)</span></span>
+<span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>7</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
@@ -597,12 +590,12 @@
 <h3><span data-zh="">Grok（闭源 API）</span><span data-en="">Grok (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">xAI（官方文档页 2026-10 自称 SpaceXSI）</span><span data-en="">xAI (official docs self-brand as SpaceXSI, Oct 2026)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Grok 4.7</span><span data-en="">Grok 4.7</span></b> · 2026-08</p>
+<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Grok 4.7</span><span data-en="">Grok 4.7</span></b> · 2026-09</p>
 <p class="m-famcard-sum"><span data-zh="">闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自称 SpaceXSI（Memphis 数据中心口径），品牌归属变化这里不推测、只记录页面原文。</span><span data-en="">A closed flagship line (code and agentic focus): specs copied from official docs. Honest note: in the 2026-10-20 snapshot the official docs self-brand as SpaceXSI (Memphis data-center wording); this site records the page text without speculating on brand changes.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>4</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-19）</span><span data-en="">review overdue (2026-12-19)</span></span>
+<span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
@@ -613,11 +606,11 @@
 <span class="m-famcard-vendor"><span data-zh="">月之暗面（Moonshot AI）</span><span data-en="">Moonshot AI</span></span>
 </div>
 <p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Kimi K3.1 Pro（3T 级，1M 上下文）</span><span data-en="">Kimi K3.1 Pro (3T-class, 1M context)</span></b> · 2026-10</p>
-<p class="m-famcard-sum"><span data-zh="">国产闭源旗舰，但它是这里唯一「API 与开放权重双轨」的家族：K3 权重在 Hugging Face / ModelScope 开放（自定义 Kimi K3 License），API 走 platform.kimi.com。选型时两条路径的许可与数据条款不同，分开读。</span><span data-en="">The domestic closed flagship — yet the only family here with dual tracks: K3 weights are open on Hugging Face / ModelScope (custom Kimi K3 License) while the API runs on platform.kimi.com. Licences and data terms differ between the two paths — read them separately.</span></p>
+<p class="m-famcard-sum"><span data-zh="">国产「API 与开放权重双轨」的家族：K3.1 Pro 与 K3 权重在 Hugging Face / ModelScope 开放（Kimi K3.1 Pro / Kimi K3 自定义许可），API 走 platform.kimi.com。选型时两条路径的许可与数据条款不同，分开读。</span><span data-en="">A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi K3 licences), while the API runs on platform.kimi.com. Licences and data terms differ between the two paths — read them separately.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-19）</span><span data-en="">review overdue (2026-12-19)</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
@@ -628,11 +621,11 @@
 <span class="m-famcard-vendor"><span data-zh="">阿里云 / 阿里巴巴</span><span data-en="">Alibaba Cloud / Alibaba</span></span>
 </div>
 <p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Qwen4-Max（2.4T，1M 上下文，原生视觉）</span><span data-en="">Qwen4-Max (2.4T, 1M context, native vision)</span></b> · 2026-11</p>
-<p class="m-famcard-sum"><span data-zh="">国产闭源旗舰里参数规模最大的一档，且与开放权重线并行：Max 走 API，Qwen4 小模型后续开源。选型时把「API 条款」与「后续开放权重许可」分开读，不要把两者混成一个模型。</span><span data-en="">The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models are promised for open source. Read API terms and the future open-weight licence separately; they are not one model.</span></p>
+<p class="m-famcard-sum"><span data-zh="">国产闭源旗舰里参数规模最大的一档，且与开放权重线并行：Max 走 API，Qwen4 小模型已开始开源（Qwen4-35B-A3B，2026-12，Apache-2.0）。选型时把「API 条款」与「开放权重许可」分开读，不要把两者混成一个模型。</span><span data-en="">The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models have begun opening (Qwen4-35B-A3B, December 2026, Apache-2.0). Read API terms and the open-weight licence separately; they are not one model.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>6</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-warn"><span data-zh="">该再看一遍了（2026-12-20）</span><span data-en="">review overdue (2026-12-20)</span></span>
+<span><b>7</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
 <div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
