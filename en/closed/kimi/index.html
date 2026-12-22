@@ -23,7 +23,7 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Kimi（闭源 API） 闭源谱系卡","description":"A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi…","url":"https://models.specul.com/en/closed/kimi/","dateModified":"2026-12-20"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Kimi（闭源 API） 闭源谱系卡","description":"A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi…","url":"https://models.specul.com/en/closed/kimi/","dateModified":"2026-12-22"}</script>
 <meta content="Kimi (closed API) closed model · official spec snapshot ·…" name="twitter:title"/><meta content="A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi…" name="twitter:description"/><link href="https://models.specul.com/closed/kimi/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/kimi/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/kimi/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -95,10 +95,10 @@
 <div class="container">
 <nav class="crumbs"><a href="https://models.specul.com/en/">← Back to the open-weight map</a></nav>
 <header class="page-head">
-<p class="eyebrow">Moonshot AI　·　closed model lineage card　·　current generation Kimi K3.1 Pro (3T-class, 1M context)（2026-10）</p>
+<p class="eyebrow">Moonshot AI　·　closed model lineage card　·　current generation Kimi K3.1 Pro (flagship) + K3.2 Flash (first Flash tier)（2026-12）</p>
 <h1>Kimi (closed API)<span class="sub">closed model · official spec snapshot · with review cycle</span></h1>
 <p class="lede">A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi K3 licences), while the API runs on platform.kimi.com. Licences and data terms differ between the two paths — read them separately.</p>
-<p class="closed-access"><b>How you can use it：</b>platform.kimi.com API and the Kimi app; K3.1 Pro and K3 weights are both open (the open-weight side cards the kimi-k3 series) — API and open weights are two usage paths to the same models.</p>
+<p class="closed-access"><b>How you can use it：</b>platform.kimi.com API and the Kimi app; K3.1 Pro and K3 weights are both open (the open-weight side cards the kimi-k3 series). K3.2 Flash rolls out from 22 December across Kimi Work / Kimi Code / Kimi.ai / the Kimi app, with API access and open weights promised in the coming weeks.</p>
 <p class="fam-onsite">On the open-weight side this site covers the kimi-k3 series (family card + quantisation); see the official model page for K3.1 Pro weights and licence. The chat product light entry lives on the tools site.</p>
 </header>
 <section class="fam-sec cn-sec">
@@ -114,6 +114,11 @@
 <section class="fam-sec">
 <h2>Generations <small>as recorded by official releases and docs</small></h2>
 <ul class="fam-gens">
+<li class="fam-gen">
+<div class="fam-gen-head"><b>Kimi K3.2 Flash</b><span class="fam-gen-date">2026-12</span></div>
+<p>Moonshot’s first Flash model, released 22 December 2026: 1M-token context and native image/video input for high-frequency work such as document processing, information extraction, classification and real-time assistants; rolling out from launch day across Kimi Work / Kimi Code / Kimi.ai / the Kimi app, with API access and open weights in the coming weeks; adapted to Huawei Ascend 950DT and T-Head Zhenwu M890; Moonshot says K3.1 Pro stays stronger on demanding tasks and a clear gap to other frontier models remains.</p>
+<a class="fam-src" href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener" target="_blank">official page ↗</a>
+</li>
 <li class="fam-gen">
 <div class="fam-gen-head"><b>Kimi K3.1 Pro / Highspeed</b><span class="fam-gen-date">2026-10</span></div>
 <p>K3.1 Pro / Highspeed launched in October 2026: 3T-class (2.8T total / 104B active), 1M context, thinking mode only; Highspeed outputs roughly 2–3x faster; full weights were released on Hugging Face on 2026-11-04 (official announcement and model page).</p>
@@ -139,14 +144,15 @@
 <li><b>Weight release</b>　Full model weights were released on Hugging Face on 2026-11-04 (moonshotai/Kimi-K3.1-Pro under the custom Kimi K3.1 Pro licence); the official model page confirms open weights<a class="fam-src" href="https://www.kimi.com/ai-models/kimi-k3-1-pro" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Official benchmarks</b>　Terminal-Bench 4.0 65.7%, above GPT-6 Astra at 58.2% and slightly below Claude Opus 5.5 at 66.4%; Kimi Code Bench 3.0 Long-horizon 61.2% (official tech blog, vendor-reported)<a class="fam-src" href="https://www.kimi.ai/blog/kimi-k3-1-pro" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Highspeed variant</b>　K3.1 Pro Highspeed keeps the same intelligence at roughly 2–3x output speed and about 2x the token consumption (official announcement)<a class="fam-src" href="https://www.kimi.com/news/kimi-k3-1-pro" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Lightweight tier (K3.2 Flash)</b>　First Flash model, positioned by Moonshot as balancing speed and cost; 1M-token context, native image and video input; Moonshot states K3.1 Pro remains stronger on harder tasks and a gap remains to other frontier models; adapted to Huawei Ascend 950DT and T-Head Zhenwu M890 (official blog, 22 December 2026)<a class="fam-src" href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener" target="_blank">source ↗</a></li>
 </ul>
 <p class="fam-claims-note">The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</p>
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>Kimi K3.1 Pro official model page (rechecked 2026-12-20: open weights released on Hugging Face, 2.8T total / 1M context): <a href="https://www.kimi.com/ai-models/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.com/ai-models/kimi-k3-1-pro</a></li><li>Kimi API Platform quickstart (K3.1 Pro reasoning_effort supports low/high/max, default max): <a href="https://platform.kimi.ai/docs/get-your-api-key#model-parameter-notes" rel="noopener" target="_blank">https://platform.kimi.ai/docs/get-your-api-key#model-parameter-notes</a></li><li>Kimi official announcement: Kimi K3.1 Pro (2026-10): <a href="https://www.kimi.com/news/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.com/news/kimi-k3-1-pro</a></li><li>Kimi tech blog: Kimi K3.1 Pro (English, with Terminal-Bench 4.0 figures and weight-release note): <a href="https://www.kimi.ai/blog/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.ai/blog/kimi-k3-1-pro</a></li><li>Kimi Code docs: K3.1 Pro model configuration (1M context / thinking effort): <a href="https://www.kimi.com/code/docs/kimi-code/models.html" rel="noopener" target="_blank">https://www.kimi.com/code/docs/kimi-code/models.html</a></li><li>Kimi open-platform API docs (K3 context/thinking/reasoning-effort parameters): <a href="https://platform.kimi.com/docs/guide/kimi-k3-quickstart" rel="noopener" target="_blank">https://platform.kimi.com/docs/guide/kimi-k3-quickstart</a></li>
+<ul class="fam-src-list"><li>Kimi official blog: Meet Kimi K3.2 Flash (2026-12-22: 1M context / image &amp; video input / domestic chip adaptation / API and weights plan): <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" rel="noopener" target="_blank">https://www.kimi.ai/blog/kimi-k3-2-flash</a></li><li>Kimi K3.1 Pro official model page (rechecked 2026-12-20: open weights released on Hugging Face, 2.8T total / 1M context): <a href="https://www.kimi.com/ai-models/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.com/ai-models/kimi-k3-1-pro</a></li><li>Kimi API Platform quickstart (K3.1 Pro reasoning_effort supports low/high/max, default max): <a href="https://platform.kimi.ai/docs/get-your-api-key#model-parameter-notes" rel="noopener" target="_blank">https://platform.kimi.ai/docs/get-your-api-key#model-parameter-notes</a></li><li>Kimi official announcement: Kimi K3.1 Pro (2026-10): <a href="https://www.kimi.com/news/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.com/news/kimi-k3-1-pro</a></li><li>Kimi tech blog: Kimi K3.1 Pro (English, with Terminal-Bench 4.0 figures and weight-release note): <a href="https://www.kimi.ai/blog/kimi-k3-1-pro" rel="noopener" target="_blank">https://www.kimi.ai/blog/kimi-k3-1-pro</a></li><li>Kimi Code docs: K3.1 Pro model configuration (1M context / thinking effort): <a href="https://www.kimi.com/code/docs/kimi-code/models.html" rel="noopener" target="_blank">https://www.kimi.com/code/docs/kimi-code/models.html</a></li><li>Kimi open-platform API docs (K3 context/thinking/reasoning-effort parameters): <a href="https://platform.kimi.com/docs/guide/kimi-k3-quickstart" rel="noopener" target="_blank">https://platform.kimi.com/docs/guide/kimi-k3-quickstart</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-12-20 · 30-day review cycle · next look by 2027-01-19.</p>
+<p class="fam-foot">Data as of 2026-12-22 · 30-day review cycle · next look by 2027-01-21.</p>
 </section>
 </div>
 </main>
