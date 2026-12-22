@@ -97,49 +97,43 @@
 <h1>Open-weight models</h1>
 <p class="site-hero-deck">21 families, chosen by size, quantisation and licence.</p>
 </header>
-<section class="bench-spot" data-scope="inner" aria-labelledby="bench-spot-title">
+<section class="bench-spot quant-spot" data-scope="inner" aria-labelledby="bench-spot-title">
 <style>
-.bench-spot .bs-inner{width:100%;padding:18px 0 8px}
-.bench-spot .bs-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:24px;align-items:end;margin-bottom:14px}
-.bench-spot .bs-head h2{margin:0;font-size:clamp(20px,2.2vw,27px);line-height:1.22;letter-spacing:-.01em}
+.bench-spot .qs-inner{display:grid;grid-template-columns:minmax(0,720px) minmax(0,1fr);gap:clamp(22px,3vw,40px);align-items:center;padding:18px 0 10px}
+.bench-spot .qs-figure{position:relative;display:block;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
+.bench-spot .qs-figure img{display:block;width:100%;height:auto;aspect-ratio:1320/720;object-fit:cover;transition:transform .35s ease}
+.bench-spot .qs-figure:hover img{transform:scale(1.012)}
+.bench-spot .qs-zoom{position:absolute;right:12px;bottom:12px;padding:6px 11px;border-radius:999px;background:rgba(15,13,22,.82);color:#fff;font-size:.78rem;font-weight:600;border:1px solid rgba(255,255,255,.16);line-height:1.3;transition:background .2s}
+.bench-spot .qs-figure:hover .qs-zoom{background:var(--brand)}
+.bench-spot .qs-copy{min-width:0}
 .bench-spot .bs-kicker{display:inline-block;margin:0 0 .45em;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cat-teal-ink,var(--brand))}
-.bench-spot .bs-head p{margin:0;color:var(--ink-dim);font-size:.88rem;line-height:1.6}
-.bench-spot .bs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.bench-spot .bs-grid a{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
-.bench-spot .bs-grid a:hover{border-color:var(--brand);transform:translateY(-2px)}
-.bench-spot .bs-grid img{display:block;width:100%;height:auto;aspect-ratio:880/470;object-fit:cover}
-.bench-spot .bs-cap{display:block;padding:11px 16px 13px}
-.bench-spot .bs-cap small{font-size:.8rem;color:var(--ink-dim);letter-spacing:.02em;line-height:1.35}
-.bench-spot .bs-foot{margin:11px 0 0;font-size:.84rem;color:var(--ink-dim);line-height:1.6}
+.bench-spot .qs-copy h2{margin:0 0 .55em;font-size:clamp(21px,2.2vw,29px);line-height:1.2;letter-spacing:-.01em}
+.bench-spot .qs-lead{margin:0 0 13px;color:var(--ink-dim);font-size:.94rem;line-height:1.65}
+.bench-spot .qs-points{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:7px}
+.bench-spot .qs-points li{position:relative;padding-left:15px;font-size:.86rem;line-height:1.58;color:var(--ink-dim)}
+.bench-spot .qs-points li::before{content:"";position:absolute;left:0;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.bench-spot .qs-points b{color:var(--ink);font-weight:600}
+.bench-spot .bs-foot{margin:0;font-size:.86rem;color:var(--ink-dim);line-height:1.6}
 .bench-spot .bs-foot a{color:var(--brand);text-decoration:none;font-weight:600}
 .bench-spot .bs-foot a:hover{text-decoration:underline}
-.bench-spot .bs-foot .bs-sep{color:var(--ink-dim);margin:0 .55em}
-@media(max-width:760px){.bench-spot .bs-head{grid-template-columns:1fr;gap:8px}.bench-spot .bs-grid{grid-template-columns:1fr;gap:10px}}
+.bench-spot .qs-btn{display:inline-flex;align-items:center;gap:4px;padding:7px 13px;border-radius:999px;background:var(--brand);color:#0b0a10!important;font-weight:700;text-decoration:none;margin-right:14px}
+.bench-spot .qs-btn:hover{text-decoration:none!important;filter:brightness(1.08)}
+.bench-spot .qs-figure .qs-img-en{display:none}
+html[data-lang="en"] .bench-spot .qs-figure .qs-img-zh{display:none}
+html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
+@media(max-width:860px){.bench-spot .qs-inner{grid-template-columns:1fr;gap:16px}.bench-spot .qs-copy h2{font-size:clamp(20px,5vw,26px)}}
 </style>
-<div class="bs-inner">
-<div class="bs-head"><div><span class="bs-kicker">Quant selection · new site quant.specul.com</span><h2 id="bench-spot-title">Which quantisation should you run locally?</h2></div><p>Official benchmark scores × quant fidelity estimate real quality: 24 benchmarks, 5 models and a unified Unsloth UD-Q2_K_XL tier, all interactive on the new site. Three benchmarks shown at random; open one for the full comparison.</p></div>
-<div class="bs-grid" id="benchShots"><a href="https://quant.specul.com/en/benchmark/terminal-bench.html"><img src="https://quant.specul.com/assets/bench/en-dark/terminal-bench.png" alt="Terminal Bench 4.1" width="880" height="470" loading="eager" decoding="async"><span class="bs-cap"><small>Agentic terminal tasks</small></span></a><a href="https://quant.specul.com/en/benchmark/deepswe.html"><img src="https://quant.specul.com/assets/bench/en-dark/deepswe.png" alt="DeepSWE v1.1" width="880" height="470" loading="eager" decoding="async"><span class="bs-cap"><small>Software engineering</small></span></a><a href="https://quant.specul.com/en/benchmark/frontiercode.html"><img src="https://quant.specul.com/assets/bench/en-dark/frontiercode.png" alt="FrontierCode 2.0" width="880" height="470" loading="eager" decoding="async"><span class="bs-cap"><small>Frontier code generation</small></span></a></div>
-<p class="bs-foot"><a href="https://quant.specul.com/en/">Open the quant selection matrix →</a><span class="bs-sep">·</span><a href="https://quant.specul.com/en/benchmark/">All 24 benchmarks →</a></p>
+<div class="qs-inner">
+<a class="qs-figure" href="https://quant.specul.com/en/" aria-label="Open the quant selection matrix and view the interactive chart"><img src="https://quant.specul.com/assets/overview-scatter-en-dark.png" alt="Five models: size vs estimated composite scatter chart" width="1320" height="720" loading="eager" decoding="async"><span class="qs-zoom">Click for interactive chart →</span></a>
+<div class="qs-copy">
+<span class="bs-kicker">Local deployment · quant selection · quant.specul.com</span>
+<h2 id="bench-spot-title">Which quantisation should you run locally?</h2>
+<p class="qs-lead">Moved to the new site quant.specul.com: one chart shows how 5 models and 67 quantisation tiers trade size against estimated quality.</p>
+<ul class="qs-points"><li><b>Estimated composite</b> = official benchmark score × quant fidelity, normalised across 24 benchmarks and 4 use-case scenarios</li><li><b>5 models · 67 quant tiers</b>; solid points mark the unified Unsloth UD-Q2_K_XL comparison tier</li><li><b>Open the full chart</b>: click the preview to switch benchmarks, use-case composites and model filters, and open the 24 benchmark pages</li></ul>
+<p class="bs-foot"><a class="qs-btn" href="https://quant.specul.com/en/">Open interactive chart →</a><a href="https://quant.specul.com/en/benchmark/">All 24 benchmarks →</a></p>
 </div>
-<script>
-(function(){
-  var grid=document.getElementById('benchShots');
-  if(!grid)return;
-  var pool=[{"slug":"terminal-bench","name":"Terminal Bench 4.1","cap":"Agentic terminal tasks","img":"https://quant.specul.com/assets/bench/en-dark/terminal-bench.png","href":"https://quant.specul.com/en/benchmark/terminal-bench.html"},{"slug":"deepswe","name":"DeepSWE v1.1","cap":"Software engineering","img":"https://quant.specul.com/assets/bench/en-dark/deepswe.png","href":"https://quant.specul.com/en/benchmark/deepswe.html"},{"slug":"frontiercode","name":"FrontierCode 2.0","cap":"Frontier code generation","img":"https://quant.specul.com/assets/bench/en-dark/frontiercode.png","href":"https://quant.specul.com/en/benchmark/frontiercode.html"},{"slug":"nl2repo","name":"NL2Repo","cap":"Natural language to repo","img":"https://quant.specul.com/assets/bench/en-dark/nl2repo.png","href":"https://quant.specul.com/en/benchmark/nl2repo.html"},{"slug":"apex-agents","name":"APEX Agents 1.1","cap":"Agentic composite","img":"https://quant.specul.com/assets/bench/en-dark/apex-agents.png","href":"https://quant.specul.com/en/benchmark/apex-agents.html"},{"slug":"work360","name":"Work360","cap":"Workflow tasks","img":"https://quant.specul.com/assets/bench/en-dark/work360.png","href":"https://quant.specul.com/en/benchmark/work360.html"},{"slug":"automationbench","name":"AutomationBench-AA","cap":"Automation tasks","img":"https://quant.specul.com/assets/bench/en-dark/automationbench.png","href":"https://quant.specul.com/en/benchmark/automationbench.html"},{"slug":"healthbench","name":"HealthBench Pro","cap":"Medical QA","img":"https://quant.specul.com/assets/bench/en-dark/healthbench.png","href":"https://quant.specul.com/en/benchmark/healthbench.html"},{"slug":"gpqa","name":"GPQA","cap":"Science reasoning QA","img":"https://quant.specul.com/assets/bench/en-dark/gpqa.png","href":"https://quant.specul.com/en/benchmark/gpqa.html"},{"slug":"chartography","name":"Chartography","cap":"Chart understanding","img":"https://quant.specul.com/assets/bench/en-dark/chartography.png","href":"https://quant.specul.com/en/benchmark/chartography.html"},{"slug":"videoindex","name":"VideoIndex","cap":"Video retrieval","img":"https://quant.specul.com/assets/bench/en-dark/videoindex.png","href":"https://quant.specul.com/en/benchmark/videoindex.html"},{"slug":"aa-briefcase","name":"AA-Briefcase (Elo)","cap":"Arena Elo (different scale)","img":"https://quant.specul.com/assets/bench/en-dark/aa-briefcase.png","href":"https://quant.specul.com/en/benchmark/aa-briefcase.html"},{"slug":"gdp-pdf","name":"GDP.pdf","cap":"PDF document understanding","img":"https://quant.specul.com/assets/bench/en-dark/gdp-pdf.png","href":"https://quant.specul.com/en/benchmark/gdp-pdf.html"},{"slug":"terminal-bench-science","name":"Terminal-Bench-Science 0.1","cap":"Science terminal tasks","img":"https://quant.specul.com/assets/bench/en-dark/terminal-bench-science.png","href":"https://quant.specul.com/en/benchmark/terminal-bench-science.html"},{"slug":"hle-diamond","name":"HLE-Diamond","cap":"Hard knowledge & reasoning","img":"https://quant.specul.com/assets/bench/en-dark/hle-diamond.png","href":"https://quant.specul.com/en/benchmark/hle-diamond.html"},{"slug":"critpt-v2","name":"CritPt v2 (Hard Subset)","cap":"Research-level physics reasoning","img":"https://quant.specul.com/assets/bench/en-dark/critpt-v2.png","href":"https://quant.specul.com/en/benchmark/critpt-v2.html"},{"slug":"mmmu-pro","name":"MMMU-Pro","cap":"Multimodal reasoning (10-option)","img":"https://quant.specul.com/assets/bench/en-dark/mmmu-pro.png","href":"https://quant.specul.com/en/benchmark/mmmu-pro.html"},{"slug":"aa-omniscience-accuracy","name":"AA-Omniscience v1.1 Accuracy","cap":"Factual accuracy, 3,000 questions","img":"https://quant.specul.com/assets/bench/en-dark/aa-omniscience-accuracy.png","href":"https://quant.specul.com/en/benchmark/aa-omniscience-accuracy.html"},{"slug":"aa-omniscience-non-hallucination","name":"AA-Omniscience v1.1 Non-Hallucination","cap":"Non-hallucination / abstention calibration","img":"https://quant.specul.com/assets/bench/en-dark/aa-omniscience-non-hallucination.png","href":"https://quant.specul.com/en/benchmark/aa-omniscience-non-hallucination.html"},{"slug":"mlcr-aa","name":"MLCR-AA","cap":"Medical long-context reasoning","img":"https://quant.specul.com/assets/bench/en-dark/mlcr-aa.png","href":"https://quant.specul.com/en/benchmark/mlcr-aa.html"},{"slug":"osworld-v2-1","name":"OSWorld v2.1","cap":"Desktop computer use","img":"https://quant.specul.com/assets/bench/en-dark/osworld-v2-1.png","href":"https://quant.specul.com/en/benchmark/osworld-v2-1.html"},{"slug":"agents-last-exam-v1-1","name":"Agents' Last Exam v1.1","cap":"Long-horizon general agents","img":"https://quant.specul.com/assets/bench/en-dark/agents-last-exam-v1-1.png","href":"https://quant.specul.com/en/benchmark/agents-last-exam-v1-1.html"},{"slug":"videomme-v2","name":"VideoMME v2","cap":"Video understanding","img":"https://quant.specul.com/assets/bench/en-dark/videomme-v2.png","href":"https://quant.specul.com/en/benchmark/videomme-v2.html"},{"slug":"omnilingual-gaia","name":"Omnilingual GAIA (non-English)","cap":"Multilingual agentic research (non-English)","img":"https://quant.specul.com/assets/bench/en-dark/omnilingual-gaia.png","href":"https://quant.specul.com/en/benchmark/omnilingual-gaia.html"}];
-  var idx=pool.map(function(_,i){return i});
-  for(var i=idx.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=idx[i];idx[i]=idx[j];idx[j]=t}
-  try{var last=sessionStorage.getItem('specul-quant-shots-models');if(last){var p=JSON.parse(last);if(p&&p.length===3&&p.every(function(v,k){return v===idx.slice(0,3)[k]})){var t=idx[3];idx[3]=idx[0];idx[0]=t}}}catch(e){}
-  try{sessionStorage.setItem('specul-quant-shots-models',JSON.stringify(idx.slice(0,3)))}catch(e){}
-  grid.textContent='';
-  idx.slice(0,3).forEach(function(k){
-    var x=pool[k],a=document.createElement('a');a.href=x.href;
-    var img=document.createElement('img');img.src=x.img;img.alt=x.name;img.width=880;img.height=470;img.loading='eager';img.decoding='async';
-    var cap=document.createElement('span');cap.className='bs-cap';
-    var sm=document.createElement('small');sm.textContent=x.cap;
-    cap.appendChild(sm);a.appendChild(img);a.appendChild(cap);grid.appendChild(a);
-  });
-})();
-</script></section>
+</div>
+</section>
 
 <section class="vz-section" id="lineage">
 <div class="container">

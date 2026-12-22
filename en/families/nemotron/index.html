@@ -23,7 +23,7 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nemotron 家族谱系卡","description":"NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is…","url":"https://models.specul.com/en/families/nemotron/","dateModified":"2026-11-21"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nemotron 家族谱系卡","description":"NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is…","url":"https://models.specul.com/en/families/nemotron/","dateModified":"2026-12-22"}</script>
 <meta content="Nemotron model family lineage card | Models" name="twitter:title"/><meta content="NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is…" name="twitter:description"/><link href="https://models.specul.com/families/nemotron/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/families/nemotron/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/families/nemotron/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -95,7 +95,7 @@
 <div class="container">
 <nav class="crumbs"><a href="https://models.specul.com/en/">← All families</a></nav>
 <header class="page-head">
-<p class="eyebrow">NVIDIA　·　current generation Nemotron 3.5（2026-11）</p>
+<p class="eyebrow">NVIDIA　·　current generation Nemotron 3.5 / Cascade-3（2026-12）</p>
 <h1>Nemotron<span class="sub">model family lineage card</span></h1>
 <p class="lede">NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is not “another open model” but the coupling with NVIDIA’s inference stack, NIM and hardware; without NVIDIA hardware the benefit is smaller.</p>
 <p class="fam-onsite fam-onsite-no">No Nemotron quantisation comparison yet: the three tiers span very different sizes and the GGUF ecosystem is still early, below this site’s ~300k-download threshold.</p>
@@ -119,7 +119,7 @@
 </article>
 <article>
 <h3>Rule it out first if</h3>
-<p>To run the max tier (550B-A55B cluster), estimate GPU memory and budget based on this tier first; don’t use small machines as a substitute for the min-tier experience.</p>
+<p>要跑最大档（30B-A3B（Cascade-3，编码 Agent，1M 上下文，OpenMDW-1.1）），显存和预算先按这一档估；小机器别拿最小档的体验代替。</p>
 </article>
 </div>
 <p class="fam-fit-next">Next: <a href="https://tools.specul.com/en/finder/">narrow to three candidates</a> · <a href="https://models.specul.com/en/license.html">check the licence</a> · <a href="https://tools.specul.com/en/guides/">open task playbooks</a></p>
@@ -127,6 +127,11 @@
 <section class="fam-sec">
 <h2>Generations</h2>
 <ul class="fam-gens">
+<li class="fam-gen">
+<div class="fam-gen-head"><b>Nemotron-Labs Cascade-3-30B-A3B</b><span class="fam-gen-date">2026-12-18</span></div>
+<p>Open-sourced 18 December 2026 on Hugging Face under OpenMDW-1.1: an approximately 30B-total / 3B-active MoE with a 1,048,576-token context, post-trained from Nemotron-3-Nano-30B-A3B-Base with Cascade RL and multi-domain on-policy distillation (MOPD) for agentic coding; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, NL2Repo 55.6 and CyberGym 74.5 (vendor figures; 15.4 on HLE without tools).</p>
+<a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank">official page ↗</a>
+</li>
 <li class="fam-gen">
 <div class="fam-gen-head"><b>Nemotron 3.5 Lightning 30B-A3B</b><span class="fam-gen-date">2026-11</span></div>
 <p>Lightweight tier: 30B total / 3B active MoE, aimed at single-machine and low-latency agents; the official page states a 1M context.</p>
@@ -146,7 +151,7 @@
 </section>
 <section class="fam-sec">
 <h2>Size tiers</h2>
-<ul class="fam-tiers"><li>30B-A3B (single machine / low latency)</li><li>120B-A12B (multi-GPU)</li><li>550B-A55B (cluster)</li></ul>
+<ul class="fam-tiers"><li>30B-A3B (single machine / low latency)</li><li>120B-A12B (multi-GPU)</li><li>550B-A55B (cluster)</li><li>30B-A3B (Cascade-3, coding agents, 1M context, OpenMDW-1.1)</li></ul>
 </section>
 <section class="fam-sec">
 <h2>Licences</h2>
@@ -156,14 +161,16 @@
 <h2>Official capability claims (with sources)</h2>
 <ul class="fam-claims">
 <li>NVIDIA’s official Nemotron page lists Lightning 30B-A3B, Super 120B-A12B and Ultra 550B-A55B, with a 1M context and an open-model licence.<a class="fam-src" href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank">source ↗</a></li>
+<li>NVIDIA Research page and HF model card: Nemotron-Labs Cascade-3-30B-A3B is an approximately 30B-total / 3B-active MoE with a 1,048,576-token context under OpenMDW-1.1; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, SWE Pro V1 59.4, NL2Repo 55.6, CyberGym 74.5, GPQA-Diamond 84.8 and 15.4 on HLE without tools.<a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank">source ↗</a></li>
+<li>NVIDIA Research page and HF model card: Nemotron-Labs Cascade-3-30B-A3B is an approximately 30B-total / 3B-active MoE with a 1,048,576-token context under OpenMDW-1.1; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, SWE Pro V1 59.4, NL2Repo 55.6, CyberGym 74.5, GPQA-Diamond 84.8 and 15.4 on HLE without tools.<a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank">source ↗</a></li>
 </ul>
 <p class="fam-claims-note">The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</p>
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>NVIDIA · Nemotron LLM official information page: <a href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank">https://developer.nvidia.com/nemotron</a></li><li>NVIDIA · Nemotron model cards and licence entry: <a href="https://huggingface.co/nvidia" rel="noopener" target="_blank">https://huggingface.co/nvidia</a></li>
+<ul class="fam-src-list"><li>NVIDIA Research: Nemotron-Labs Cascade-3 (18 Dec): <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank">https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</a></li><li>Hugging Face: Nemotron-Labs-Cascade-3-30B-A3B model card: <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="noopener" target="_blank">https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a></li><li>NVIDIA · Nemotron LLM official information page: <a href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank">https://developer.nvidia.com/nemotron</a></li><li>NVIDIA · Nemotron model cards and licence entry: <a href="https://huggingface.co/nvidia" rel="noopener" target="_blank">https://huggingface.co/nvidia</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-11-21 — fields we did not measure are left blank.</p>
+<p class="fam-foot">Data as of 2026-12-22 — fields we did not measure are left blank.</p>
 </section>
 </div>
 </main>

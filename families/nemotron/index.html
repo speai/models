@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Nemotron 家族 · 开放权重谱系</title>
-<meta content="Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-11-21。" name="description"/>
+<meta content="Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5 / Cascade-3、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-22。" name="description"/>
 <link href="https://models.specul.com/families/nemotron/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Nemotron 家族 · 开放权重谱系" property="og:site_name"/>
 <meta content="https://models.specul.com/families/nemotron/" property="og:url"/>
 <meta content="Nemotron 家族 · 开放权重谱系" property="og:title"/>
-<meta content="Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-11-21。" property="og:description"/>
+<meta content="Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5 / Cascade-3、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-22。" property="og:description"/>
 <meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
@@ -23,7 +23,7 @@
 <script defer="" src="../../brand.js?v=b5b4ab3c7f9b"></script>
 <link href="../../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="../../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nemotron 家族谱系卡","description":"Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-11-21。","url":"https://models.specul.com/families/nemotron/","dateModified":"2026-11-21"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Nemotron 家族谱系卡","description":"Nemotron（NVIDIA）的家族谱系卡：当前代 Nemotron 3.5 / Cascade-3、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-22。","url":"https://models.specul.com/families/nemotron/","dateModified":"2026-12-22"}</script>
 <link href="https://models.specul.com/families/nemotron/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/families/nemotron/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/families/nemotron/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -95,7 +95,7 @@
 <div class="container">
 <nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh="">全部家族</span><span data-en="">All families</span></a></nav>
 <header class="page-head">
-<p class="eyebrow"><span data-zh="">NVIDIA</span><span data-en="">NVIDIA</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">Nemotron 3.5</span><span data-en="">Nemotron 3.5</span>（2026-11）</p>
+<p class="eyebrow"><span data-zh="">NVIDIA</span><span data-en="">NVIDIA</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">Nemotron 3.5 / Cascade-3</span><span data-en="">Nemotron 3.5 / Cascade-3</span>（2026-12）</p>
 <h1><span data-zh="">Nemotron</span><span data-en="">Nemotron</span><span class="sub"><span data-zh="">模型家族谱系卡</span><span data-en="">model family lineage card</span></span></h1>
 <p class="lede"><span data-zh="">NVIDIA 的开放权重 agent 家族：三档 MoE 覆盖单机到集群，主打长上下文、推理与本地 agent。它的价值不在“又一个开源模型”，而在把 NVIDIA 的推理栈、NIM 与硬件适配绑在一起；如果你不用 NVIDIA 硬件，收益会打折。</span><span data-en="">NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is not “another open model” but the coupling with NVIDIA’s inference stack, NIM and hardware; without NVIDIA hardware the benefit is smaller.</span></p>
 <p class="fam-onsite fam-onsite-no"><span data-zh="">本站尚未收录 Nemotron 的量化对比：三档尺寸跨度大，GGUF 生态与下载量还在早期，未达到本站约 30 万下载的门槛。</span><span data-en="">No Nemotron quantisation comparison yet: the three tiers span very different sizes and the GGUF ecosystem is still early, below this site’s ~300k-download threshold.</span></p>
@@ -119,7 +119,7 @@
 </article>
 <article>
 <h3><span data-zh="">别先选</span><span data-en="">Rule it out first if</span></h3>
-<p>要跑最大档（550B-A55B（集群）），显存和预算先按这一档估；小机器别拿最小档的体验代替。</p>
+<p>要跑最大档（30B-A3B（Cascade-3，编码 Agent，1M 上下文，OpenMDW-1.1）），显存和预算先按这一档估；小机器别拿最小档的体验代替。</p>
 </article>
 </div>
 <p class="fam-fit-next"><span data-zh="">下一步：</span><span data-en="">Next: </span><a href="https://tools.specul.com/finder/"><span data-zh="">按任务筛 3 个候选</span><span data-en="">narrow to three candidates</span></a> · <a href="https://models.specul.com/license.html"><span data-zh="">查许可证</span><span data-en="">check the licence</span></a> · <a href="https://tools.specul.com/guides/"><span data-zh="">看任务手册</span><span data-en="">open task playbooks</span></a></p>
@@ -127,6 +127,11 @@
 <section class="fam-sec">
 <h2><span data-zh="">代次</span><span data-en="">Generations</span></h2>
 <ul class="fam-gens">
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Nemotron-Labs Cascade-3-30B-A3B</span><span data-en="">Nemotron-Labs Cascade-3-30B-A3B</span></b><span class="fam-gen-date">2026-12-18</span></div>
+<p><span data-zh="">2026-12-18 在 Hugging Face 以 OpenMDW-1.1 开源：约 30B 总参 / 3B 激活 MoE，1,048,576 token 上下文，由 Nemotron-3-Nano-30B-A3B-Base 经 Cascade RL 与多领域同策略蒸馏（MOPD）后训练，面向 Agent 编码；官方自报 Terminal-Bench 2.1 85.3、SWE Verified 75.7、NL2Repo 55.6、CyberGym 74.5（厂商口径，无工具 HLE 15.4）。</span><span data-en="">Open-sourced 18 December 2026 on Hugging Face under OpenMDW-1.1: an approximately 30B-total / 3B-active MoE with a 1,048,576-token context, post-trained from Nemotron-3-Nano-30B-A3B-Base with Cascade RL and multi-domain on-policy distillation (MOPD) for agentic coding; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, NL2Repo 55.6 and CyberGym 74.5 (vendor figures; 15.4 on HLE without tools).</span></p>
+<a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
 <li class="fam-gen">
 <div class="fam-gen-head"><b><span data-zh="">Nemotron 3.5 Lightning 30B-A3B</span><span data-en="">Nemotron 3.5 Lightning 30B-A3B</span></b><span class="fam-gen-date">2026-11</span></div>
 <p><span data-zh="">轻量档：30B 总参 / 3B 激活 MoE，面向单机与低延迟 agent；官方给出 1M 上下文。</span><span data-en="">Lightweight tier: 30B total / 3B active MoE, aimed at single-machine and low-latency agents; the official page states a 1M context.</span></p>
@@ -146,7 +151,7 @@
 </section>
 <section class="fam-sec">
 <h2><span data-zh="">尺寸档</span><span data-en="">Size tiers</span></h2>
-<ul class="fam-tiers"><li><span data-zh="">30B-A3B（单机/低延迟）</span><span data-en="">30B-A3B (single machine / low latency)</span></li><li><span data-zh="">120B-A12B（多卡）</span><span data-en="">120B-A12B (multi-GPU)</span></li><li><span data-zh="">550B-A55B（集群）</span><span data-en="">550B-A55B (cluster)</span></li></ul>
+<ul class="fam-tiers"><li><span data-zh="">30B-A3B（单机/低延迟）</span><span data-en="">30B-A3B (single machine / low latency)</span></li><li><span data-zh="">120B-A12B（多卡）</span><span data-en="">120B-A12B (multi-GPU)</span></li><li><span data-zh="">550B-A55B（集群）</span><span data-en="">550B-A55B (cluster)</span></li><li><span data-zh="">30B-A3B（Cascade-3，编码 Agent，1M 上下文，OpenMDW-1.1）</span><span data-en="">30B-A3B (Cascade-3, coding agents, 1M context, OpenMDW-1.1)</span></li></ul>
 </section>
 <section class="fam-sec">
 <h2><span data-zh="">许可</span><span data-en="">Licences</span></h2>
@@ -156,14 +161,16 @@
 <h2><span data-zh="">官方能力声明（带出处）</span><span data-en="">Official capability claims (with sources)</span></h2>
 <ul class="fam-claims">
 <li><span data-zh="">NVIDIA 官方 Nemotron 页面列出 Lightning 30B-A3B、Super 120B-A12B、Ultra 550B-A55B 三档，并标注 1M 上下文与开放模型许可。</span><span data-en="">NVIDIA’s official Nemotron page lists Lightning 30B-A3B, Super 120B-A12B and Ultra 550B-A55B, with a 1M context and an open-model licence.</span><a class="fam-src" href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">NVIDIA 官方研究页与 HF 模型卡：Nemotron-Labs Cascade-3-30B-A3B 为约 30B 总参 / 3B 激活 MoE，1,048,576 token 上下文，OpenMDW-1.1 许可；自报 Terminal-Bench 2.1 85.3、SWE Verified 75.7、SWE Pro V1 59.4、NL2Repo 55.6、CyberGym 74.5、GPQA-Diamond 84.8、无工具 HLE 15.4。</span><span data-en="">NVIDIA Research page and HF model card: Nemotron-Labs Cascade-3-30B-A3B is an approximately 30B-total / 3B-active MoE with a 1,048,576-token context under OpenMDW-1.1; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, SWE Pro V1 59.4, NL2Repo 55.6, CyberGym 74.5, GPQA-Diamond 84.8 and 15.4 on HLE without tools.</span><a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">NVIDIA 官方研究页与 HF 模型卡：Nemotron-Labs Cascade-3-30B-A3B 为约 30B 总参 / 3B 激活 MoE，1,048,576 token 上下文，OpenMDW-1.1 许可；自报 Terminal-Bench 2.1 85.3、SWE Verified 75.7、SWE Pro V1 59.4、NL2Repo 55.6、CyberGym 74.5、GPQA-Diamond 84.8、无工具 HLE 15.4。</span><span data-en="">NVIDIA Research page and HF model card: Nemotron-Labs Cascade-3-30B-A3B is an approximately 30B-total / 3B-active MoE with a 1,048,576-token context under OpenMDW-1.1; NVIDIA-reported Terminal-Bench 2.1 85.3, SWE Verified 75.7, SWE Pro V1 59.4, NL2Repo 55.6, CyberGym 74.5, GPQA-Diamond 84.8 and 15.4 on HLE without tools.</span><a class="fam-src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
 </ul>
 <p class="fam-claims-note"><span data-zh="">以上都来自厂商官方页面或官方自评基准的原文；厂商自己的横评，这里照原文转述，不当结论。</span><span data-en="">The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</span></p>
 </section>
 <section class="fam-sec fam-sources">
 <h2><span data-zh="">出处</span><span data-en="">Sources</span></h2>
-<ul class="fam-src-list"><li><span data-zh="">NVIDIA · Nemotron LLM 官方信息页：</span><span data-en="">NVIDIA · Nemotron LLM official information page: </span><a href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank">https://developer.nvidia.com/nemotron</a></li><li><span data-zh="">NVIDIA · Nemotron 模型卡与许可入口：</span><span data-en="">NVIDIA · Nemotron model cards and licence entry: </span><a href="https://huggingface.co/nvidia" rel="noopener" target="_blank">https://huggingface.co/nvidia</a></li>
+<ul class="fam-src-list"><li><span data-zh="">NVIDIA Research：Nemotron-Labs Cascade-3（12-18）：</span><span data-en="">NVIDIA Research: Nemotron-Labs Cascade-3 (18 Dec): </span><a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/" rel="noopener" target="_blank">https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/</a></li><li><span data-zh="">Hugging Face：Nemotron-Labs-Cascade-3-30B-A3B 模型卡：</span><span data-en="">Hugging Face: Nemotron-Labs-Cascade-3-30B-A3B model card: </span><a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="noopener" target="_blank">https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a></li><li><span data-zh="">NVIDIA · Nemotron LLM 官方信息页：</span><span data-en="">NVIDIA · Nemotron LLM official information page: </span><a href="https://developer.nvidia.com/nemotron" rel="noopener" target="_blank">https://developer.nvidia.com/nemotron</a></li><li><span data-zh="">NVIDIA · Nemotron 模型卡与许可入口：</span><span data-en="">NVIDIA · Nemotron model cards and licence entry: </span><a href="https://huggingface.co/nvidia" rel="noopener" target="_blank">https://huggingface.co/nvidia</a></li>
 </ul>
-<p class="fam-foot"><span data-zh="">资料时间：2026-11-21 · 没实测的字段就留空，不猜。</span><span data-en="">Data as of 2026-11-21 — fields we did not measure are left blank.</span></p>
+<p class="fam-foot"><span data-zh="">资料时间：2026-12-22 · 没实测的字段就留空，不猜。</span><span data-en="">Data as of 2026-12-22 — fields we did not measure are left blank.</span></p>
 </section>
 </div>
 </main>
