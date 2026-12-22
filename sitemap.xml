@@ -61,20 +61,6 @@
   <url><loc>https://models.specul.com/series/qwen3-8/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/license.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/2026.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/aa-briefcase.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/apex-agents.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/automationbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/chartography.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/deepswe.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/frontiercode.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/gpqa.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/healthbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/matrix4d.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/nl2repo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/terminal-bench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/videoindex.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/benchmark/work360.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/aime-2024.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/apps.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/data/beir.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -154,20 +140,6 @@
   <url><loc>https://models.specul.com/deep-reads/moe-architecture-tradeoffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/deep-reads/open-weights-licence-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/2026.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/aa-briefcase.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/apex-agents.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/automationbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/chartography.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/deepswe.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/frontiercode.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/gpqa.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/healthbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/matrix4d.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/nl2repo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/terminal-bench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/videoindex.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/benchmark/work360.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/claude/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/doubao/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/gemini/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -441,5 +413,4 @@
   <url><loc>https://models.specul.com/evals/workarena.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/zerobench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/quant-frontier.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
