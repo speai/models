@@ -23,7 +23,7 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…","url":"https://models.specul.com/en/closed/claude/","dateModified":"2026-12-20"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…","url":"https://models.specul.com/en/closed/claude/","dateModified":"2026-12-22"}</script>
 <meta content="Claude (closed API) closed model · official spec snapshot…" name="twitter:title"/><meta content="A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…" name="twitter:description"/><link href="https://models.specul.com/closed/claude/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/claude/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/claude/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -95,7 +95,7 @@
 <div class="container">
 <nav class="crumbs"><a href="https://models.specul.com/en/">← Back to the open-weight map</a></nav>
 <header class="page-head">
-<p class="eyebrow">Anthropic　·　closed model lineage card　·　current generation Claude 5.2 generation (Fable 5.2 / Mythos 5.2)（2026-11）</p>
+<p class="eyebrow">Anthropic　·　closed model lineage card　·　current generation Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)（2026-12）</p>
 <h1>Claude (closed API)<span class="sub">closed model · official spec snapshot · with review cycle</span></h1>
 <p class="lede">A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not evergreen pointers (stated in official docs) — match versions by ID.</p>
 <p class="closed-access"><b>How you can use it：</b>API and Claude subscription; weights are not open.</p>
@@ -115,13 +115,18 @@
 <h2>Generations <small>as recorded by official releases and docs</small></h2>
 <ul class="fam-gens">
 <li class="fam-gen">
-<div class="fam-gen-head"><b>Claude 5.2 generation (Fable 5.2 / Mythos 5.2)</b><span class="fam-gen-date">2026-11</span><span class="fam-gen-cur">current</span></div>
+<div class="fam-gen-head"><b>Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</b><span class="fam-gen-date">2026-12</span><span class="fam-gen-cur">current</span></div>
+<p>Released 21 December 2026: Opus 5.6 improves substantially over 5.5 in coding, analysis, design and vision/spatial tasks (simulations, visualisations, 3D models); Sonnet 5.6 becomes the default on the claude.ai entry-level plan; thinking is always on (requests to disable it error), and high-risk requests (biology, cybersecurity, parts of AI research, cryptography) are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6, 1M context / 128K output, Oct 2026 knowledge cutoff.</p>
+<a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">official page ↗</a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b>Claude 5.2 generation (Fable 5.2 / Mythos 5.2)</b><span class="fam-gen-date">2026-11</span></div>
 <p>Two 5.2 tiers: Fable 5.2 carries cyber/bio safeguards; Mythos 5.2 is limited to verified organizations. Same underlying model; official model pages list 1M context / 128K output.</p>
 <a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">official page ↗</a>
 </li>
 <li class="fam-gen">
 <div class="fam-gen-head"><b>Claude 5.5 generation (Opus / Sonnet / Haiku)</b><span class="fam-gen-date">2026-09–10</span></div>
-<p>Contemporaneous tiers: official announcements show Fable 5.1 (09-15), Opus 5.5 (09-22), Sonnet 5.5 (09-28) and Haiku 5.5 (10-07) launching in sequence; as of 2026-12-20 the official model overview lists Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, all with 1M context / 128K max output and a Jun 2026 knowledge cutoff, plus retirement dates (no sooner than Sep/Oct 2027).</p>
+<p>Previous tiers (official model overview as of 2026-12-20): official announcements show Fable 5.1 (09-15), Opus 5.5 (09-22), Sonnet 5.5 (09-28) and Haiku 5.5 (10-07) launching in sequence; as of 2026-12-20 the official model overview lists Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, all with 1M context / 128K max output and a Jun 2026 knowledge cutoff, plus retirement dates (no sooner than Sep/Oct 2027).</p>
 <a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">official page ↗</a>
 </li>
 <li class="fam-gen">
@@ -134,19 +139,19 @@
 <section class="fam-sec">
 <h2>Official spec facts (each with a source) <small>as of</small></h2>
 <ul class="fam-claims cn-rows">
-<li><b>Context window</b>　1M tokens (official model pages for Fable 5.2 / Mythos 5.2)<a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Max output</b>　128K tokens (same page)<a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Pricing pointer</b>　Billed by tier and usage; this site does not copy numbers — see the official pricing table.<a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>Knowledge cutoff</b>　Jun 2026 (reliable cutoff, same page)<a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">source ↗</a></li>
-<li><b>What changed</b>　5.2 generates up to 30% faster than 5.1 and lowers pricing; Fable and Mythos share one underlying model, with Fable carrying cyber/bio safeguards and Mythos limited to verified organizations (official announcement).<a class="fam-src" href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Context window</b>　1M tokens (Opus 5.6 / Sonnet 5.6; official platform model overview search snapshot)<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Max output</b>　128K tokens (same page)<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Pricing pointer</b>　Billed by tier and usage; this site does not copy numbers — the official announcement says Opus 5.6 / Sonnet 5.6 are priced the same as their predecessors; see the official pricing table.<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>Knowledge cutoff</b>　Oct 2026 (Opus 5.6 / Sonnet 5.6; official platform docs search snapshot)<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>What changed</b>　Opus 5.6 and Sonnet 5.6 launched on 21 December: Opus 5.6 is a substantial step up from 5.5 in coding, analysis, design, vision and spatial awareness (simulations, visualisations, 3D models); Sonnet 5.6 is the new default on the claude.ai entry-level plan; thinking is always on for both and high-risk requests are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6 (official announcement).<a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">source ↗</a></li>
 </ul>
 <p class="fam-claims-note">The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</p>
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>Anthropic announcements index (rechecked 2026-12-20: Fable 5.2 / Mythos 5.2 remain the latest, no new closed flagship in December announcements): <a href="https://www.anthropic.com/news/announcements?display=list" rel="noopener" target="_blank">https://www.anthropic.com/news/announcements?display=list</a></li><li>Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li>Claude Fable 5.2 official model page (1M context / 128K output; specs unchanged on 2026-12-20 recheck; pricing table on the official page): <a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li>Claude model overview (platform.claude.com, direct fetch 200 on 2026-10-30 but body is dynamically rendered; specs recovered via search snapshot and annotated as such): <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li>Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): <a href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank">https://www.anthropic.com/claude/sonnet</a></li>
+<ul class="fam-src-list"><li>Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6 (2026-12-21): <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li>Claude models overview (platform.claude.com, search snapshot 2026-12-21: Opus 5.6 / Sonnet 5.6 1M context / 128K output / Oct 2026 cutoff): <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li>Anthropic announcements index (rechecked 2026-12-21: latest release is Opus 5.6 / Sonnet 5.6): <a href="https://www.anthropic.com/news/announcements?display=list" rel="noopener" target="_blank">https://www.anthropic.com/news/announcements?display=list</a></li><li>Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li>Claude Fable 5.2 official model page (1M context / 128K output; see official table for pricing): <a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li>Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): <a href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank">https://www.anthropic.com/claude/sonnet</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-12-20 · 30-day review cycle · next look by 2027-01-19.</p>
+<p class="fam-foot">Data as of 2026-12-22 · 30-day review cycle · next look by 2027-01-21.</p>
 </section>
 </div>
 </main>
