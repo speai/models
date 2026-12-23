@@ -21,24 +21,26 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   TII（阿联酋技术创新研究院）　当前代 Falcon H1R 7B（2026-01）　2 代　许可 falcon-tii-license　没有它的量化对比
 - [Gemma](https://models.specul.com/families/gemma/): 尺寸档最全的家族（E2B 到 31B），端侧到服务器一条线；许可是 Apache-2.0 + 使用政策组合，下载前读政策原文。这里的 gemma-4 系列覆盖其中三档。
   Google DeepMind　当前代 Gemma 4（2026-03）　2 代　许可 apache-2.0　量化对比：gemma-4
-- [GLM 智谱](https://models.specul.com/families/glm/): 中文 agent 与代码强项、迭代节奏极快（半年四代）。大杯与 Flash 杯许可不同——本地部署优先 MIT 的 Flash 杯。这里的 glm-5 系列在 GLM-5.3 上。
-  智谱 AI · Z.ai　当前代 GLM-5.3（2026-08）　4 代　许可 mit, other　量化对比：glm-5
+- [GLM 智谱](https://models.specul.com/families/glm/): 智谱的闭源旗舰路线：GLM-5.3 是开放权重编码强档；GLM-5.4 改用 Loop Transformer（750B 基座循环两遍）主打长程智能体与泛 Coding，发布时 API 与权重均未开放，12-02 起上线火山方舟并获得多模态输入。选型时要把「Coding Plan 可用」与「公开 API/权重未放出」分开核对；厂商 2–3T 级智能为主观对标，缺第三方复现。
+  智谱 AI · Z.ai　当前代 GLM-5.4（750B 基座 Loop Transformer）（2026-11）　5 代　许可 mit, other　量化对比：glm-5
 - [gpt-oss](https://models.specul.com/families/gpt-oss/): OpenAI 首次放出的开放权重 MoE：Apache-2.0、官方就按「量化后交付」设计（MXFP4），单卡可跑是它的主打场景。这里有 gpt-oss 系列的量化对比。
   OpenAI　当前代 gpt-oss（2025-08）　1 代　许可 apache-2.0　量化对比：gpt-oss
 - [Granite](https://models.specul.com/families/granite/): IBM 的企业向开放权重家族：尺寸克制、许可干净、强调工作流与编码，适合在合规要求高的企业里做私有部署。它不是“跑分最强”路线，优势在许可、可审计与企业集成。
   IBM　当前代 Granite 4.2（2026-11）　3 代　许可 apache-2.0　没有它的量化对比
 - [KAT Coder](https://models.specul.com/families/kat/): 快手 Kwaipilot 的代码家族：API 版闭源、Dev 版开放权重。它是这里的「派生模型」代表——官方自己声明基座是 Qwen3.6-35B-A3B，选它等于选 Qwen 谱系 + 快手代码后训练。
   Kwaipilot（快手）　当前代 KAT-Coder-V2.5（2026-07）　2 代　许可 apache-2.0　量化对比：kat-coder
-- [Kimi](https://models.specul.com/families/kimi/): 国产开放权重旗舰：K3.1 Pro 把 K3 的后训练推到新一档，2.8T 总参 / 104B 激活、1M 上下文，权重于 2026-11-04 开放，许可为自定义 Kimi K3.1 Pro License。对话产品「Kimi 智能助手」在网信办首批备案；模型权重与备案是两回事。
-  月之暗面（Moonshot AI）　当前代 Kimi K3.1 Pro（2026-10）　4 代　许可 other, other　量化对比：kimi-k3
+- [Kimi](https://models.specul.com/families/kimi/): 月之暗面开放权重旗舰家族：K3.1 Pro（2.8T-A104B、1M 上下文、原生多模态）负责高难任务，K3.2 Flash 补上速度/成本档并首次原生支持视频输入，同时适配国产昇腾与真武芯片。选型时应按任务难度分派，而不是把 Flash 当旗舰平替；K3.2 Flash 的权重与 API 截至 12-22 仍是「未来几周」计划。
+  月之暗面（Moonshot AI）　当前代 Kimi K3.2 Flash / K3.1 Pro（2026-12）　5 代　许可 other, other　量化对比：kimi-k3
 - [Laguna](https://models.specul.com/families/laguna/): 代码专用家族里许可最宽的一族（OpenMDW-1.1 完全宽松）；主打「本地机器跑 agentic coding」，激活 3B 是它的本地性来源。这里有 Laguna XS-2.1 的量化对比。
   Poolside　当前代 Laguna 2.1 / XS.2（2026-08）　2 代　许可 openmdw-1.1　量化对比：laguna
 - [Llama](https://models.specul.com/families/llama/): 全球生态最大的开放权重家族：微调、量化、工具链覆盖最全，但许可是带归属条款（Built with Llama）与规模条款（7 亿 MAU）的社区许可，商用前读全文。
   Meta　当前代 Llama 4（2025-04）　3 代　许可 other　没有它的量化对比
+- [美团 LongCat](https://models.specul.com/families/longcat/): 美团面向长程智能体与 Visual Coding 的原生多模态开放权重旗舰：1.6T-A48B、1M 上下文、MIT 商用友好，并围绕国产算力做了 W4A4 部署优化。适合需要开放权重、整项目构建与视觉-代码联合任务的团队；模型体积大（HF 权重页显示约 1.8T 参数 / BF16），本地部署门槛高，应先核对官方推理与量化文档。
+  美团（北京）　当前代 LongCat-2.5（2026-11）　3 代　许可 mit　没有它的量化对比
 - [MiniCPM](https://models.specul.com/families/minicpm/): 国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。
   面壁智能 · OpenBMB　当前代 MiniCPM5（2026-08）　3 代　许可 apache-2.0　量化对比：minicpm5
-- [Mistral](https://models.specul.com/families/mistral/): 欧洲开放权重旗舰：1T 级 MoE + 1M 上下文 + 视觉输入，许可为修改版 MIT（MaaS 需单独授权）。适合需要「开放权重 + 欧洲合规叙事 + 多语言」的部署者；本地运行门槛极高，官方提供 NVFP4 量化档与 DSpark 投机解码草稿头。
-  Mistral AI（法国）　当前代 Mistral Large 4（2026-10）　5 代　许可 mistral-ecosystem-open-weight, apache-2.0, other　没有它的量化对比
+- [Mistral](https://models.specul.com/families/mistral/): 欧洲开放权重旗舰家族：Mistral 5 预览把旗舰级 MoE 压到 95B/422B 两档并保留 1M 上下文与视觉输入、修改版 MIT 许可；Mistral Large 4（1T 级）仍是上一代最大开放权重。12-22 成立的 Mistral Discovery 把科研团队与开放方法/数据打包，强化「科学主权」叙事。部署前需核对修改版 MIT 的托管与大企业条款，本地运行门槛依档位差异极大。
+  Mistral AI（法国）　当前代 Mistral 5 Nano / Flash（预览）（2026-12）　6 代　许可 mistral-ecosystem-open-weight-5, mistral-ecosystem-open-weight, apache-2.0, other　没有它的量化对比
 - [Muse](https://models.specul.com/families/muse/): Meta 在 Llama 之外的新开放权重线（meta-models org）。Glimmer 1.5 起以 Apache-2.0 在 HF 与 dev.meta.ai 公开，提供全精度与 INT4/NVFP4 权重及 muse-inference；本站仍只收 Muse Glimmer 30B 的量化对比，1.5 的代次与规格记在家族卡。
   Meta　当前代 Muse Glimmer 1.5（2026-12）　3 代　许可 apache-2.0　量化对比：muse-glimmer
 - [Nemotron](https://models.specul.com/families/nemotron/): NVIDIA 的开放权重 agent 家族：三档 MoE 覆盖单机到集群，主打长上下文、推理与本地 agent。它的价值不在“又一个开源模型”，而在把 NVIDIA 的推理栈、NIM 与硬件适配绑在一起；如果你不用 NVIDIA 硬件，收益会打折。
@@ -51,8 +53,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   微软（Microsoft）　当前代 Phi-4-reasoning 系（2026-08）　3 代　许可 mit　没有它的量化对比
 - [千问 Qwen](https://models.specul.com/families/qwen/): 中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。
   阿里巴巴 · 通义千问　当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）（2026-12）　5 代　许可 apache-2.0, other　量化对比：qwen3-8
-- [腾讯混元](https://models.specul.com/families/tencent/): 中文开放权重家族里少有的「大总参 + 高激活」路线：Hy4 正式版为 770B 总参 / 49B 激活，主打视觉理解、长上下文与长程 agent；Hy4 flash 则用 224B 总参 / 12B 激活换速度与成本。权重于 2026-11-20 开放，许可为 Tencent Hy License，非 OSI 标准许可；这里暂时没有 GGUF 量化收录，选型前先看许可原文与硬件门槛。
-  腾讯　当前代 Hy4 / Hy4 flash（2026-11）　4 代　许可 other　没有它的量化对比
+- [腾讯混元](https://models.specul.com/families/tencent/): 腾讯混元开放权重家族：Hy4（770B-A49B、1M 上下文、含视觉理解、Tencent Hy License）与 Hy4 flash（224B 总参/12B 激活、开源）覆盖主力与轻量档；12-21 的 Hy4.1 flash 是办公向新轻量模型，但仅开放限额白名单公测，未公开参数、上下文、基准或开源/API 时间，不能按已开源或全量上线对待。
+  腾讯　当前代 Hy4.1 flash（公测）/ Hy4（2026-12）　5 代　许可 other　没有它的量化对比
 - [Thinking Machines · Inkling](https://models.specul.com/families/thinkingmachines/): 同一代的两条线：Small 是 594B 级旗舰，用来打前沿 Agent / 多模态任务；Mini 是 26B 级本地节点，用循环层换容量。两者都是 Apache-2.0、1M 上下文，但硬件门槛相差一个数量级，不能互相替代。
   Thinking Machines Lab　当前代 Inkling 2 Small（2026-11）　2 代　许可 apache-2.0　没有它的量化对比
 
@@ -61,15 +63,15 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
 对照面：只记当前代、官方规格事实（每条挂官方出处）、资料时间和复核周期。不采价格数字，不排名。复核到期的卡页顶有横幅。
 
 - [Claude（闭源 API）](https://models.specul.com/closed/claude/): 闭源旗舰线（agentic 编码与企业向）：官方模型总览是规格真相源；官方文档将模型 ID 定义为固定版本，而非持续更新的别名；选型时应核对具体 ID。
-  Anthropic　当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）（2026-12）　5 条官方事实　资料 2026-12-22　复核周期 30 天
+  Anthropic　当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）（2026-12）　6 条官方事实　资料 2026-12-23　复核周期 30 天
 - [豆包（闭源 API）](https://models.specul.com/closed/doubao/): 国产闭源主力：对话产品「豆包」与 API「Doubao-Seed」同族两条线；服务在网信办备案（Beijing-YunQue-20230821，豆包大模型=云雀更名，官方备案公示页确认）。代次更替快，卡片上标了资料时间和复核周期。
   字节跳动 · 火山引擎　当前代 Doubao-Seed 2.2 系（Turbo 261215 / Seed-Evolving）+ SeedRealtime 1.0（2026-12）　7 条官方事实　资料 2026-12-22　复核周期 30 天
 - [Gemini（闭源 API）](https://models.specul.com/closed/gemini/): Google 的闭源旗舰线；与开放权重的 Gemma 是两条线，别混。选型注意官方「预览版」标注——预览意味着规格与价格都可能变，这里只抄快照。
   Google DeepMind　当前代 Gemini 4 系 + 音频/决策/音乐线（2026-12）　13 条官方事实　资料 2026-12-22　复核周期 30 天
 - [GLM（闭源 API）](https://models.specul.com/closed/glm/): GLM-5.4 是闭源首发、开放权重待定的过渡代。Coding Plan 用户现在能在工具里用上，公开 API 与权重还要等；要本地跑仍看 5.3 与 MIT 的 Flash 杯。
-  智谱 AI · Z.ai　当前代 GLM-5.4（750B 基座，官方称 2–3T 级智能）（2026-11）　3 条官方事实　资料 2026-11-25　复核周期 30 天
+  智谱 AI · Z.ai　当前代 GLM-5.4（750B 基座，官方称 2–3T 级智能）（2026-11）　4 条官方事实　资料 2026-12-23　复核周期 30 天
 - [GPT（闭源 API）](https://models.specul.com/closed/gpt/): 闭源旗舰线：能力声明以官方发布页为准，这里只抄规格不背书横评。注意 OpenAI 另有一条开放权重线（gpt-oss），与这条 API 线是两回事——这里两边都有卡。
-  OpenAI　当前代 GPT-6.3 / GPT-Ada（Voyager 预览）（2026-12）　34 条官方事实　资料 2026-12-22　复核周期 30 天
+  OpenAI　当前代 GPT-6.3 / GPT-Ada（Voyager 预览）（2026-12）　35 条官方事实　资料 2026-12-23　复核周期 30 天
 - [Grok（闭源 API）](https://models.specul.com/closed/grok/): 闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自称 SpaceXSI（Memphis 数据中心口径），品牌归属变化这里不推测、只记录页面原文。
   xAI（官方文档页 2026-10 自称 SpaceXSI）　当前代 Grok 4.7（2026-09）　5 条官方事实　资料 2026-12-20　复核周期 30 天
 - [Kimi（闭源 API）](https://models.specul.com/closed/kimi/): 国产「API 与开放权重双轨」的家族：K3.1 Pro 与 K3 权重在 Hugging Face / ModelScope 开放（Kimi K3.1 Pro / Kimi K3 自定义许可），API 走 platform.kimi.com。选型时两条路径的许可与数据条款不同，分开读。
