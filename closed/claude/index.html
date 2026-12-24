@@ -1,205 +1,201 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Claude（闭源 API） · 闭源谱系卡</title>
-  <meta name="description" content="Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-23。" />
-  <link rel="canonical" href="https://models.specul.com/closed/claude/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Claude（闭源 API） · 闭源谱系卡" />
-  <meta property="og:url" content="https://models.specul.com/closed/claude/" />
-  <meta property="og:title" content="Claude（闭源 API） · 闭源谱系卡" />
-  <meta property="og:description" content="Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-23。" />
-  <meta property="og:image" content="https://specul.com/home-shots/og-home.jpg?v=20261123d" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../../site.css?v=1fdafe53b8d3" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-23。","url":"https://models.specul.com/closed/claude/","dateModified":"2026-12-23"}</script>
-<link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Claude（闭源 API） · 闭源谱系卡</title>
+<meta content="Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-24。" name="description"/>
+<link href="https://models.specul.com/closed/claude/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Claude（闭源 API） · 闭源谱系卡" property="og:site_name"/>
+<meta content="https://models.specul.com/closed/claude/" property="og:url"/>
+<meta content="Claude（闭源 API） · 闭源谱系卡" property="og:title"/>
+<meta content="Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-24。" property="og:description"/>
+<meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"Claude（闭源 API）（Anthropic）的闭源谱系卡：当前代 Claude 5.6 代（Opus 5.6 / Sonnet 5.6）、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-24。","url":"https://models.specul.com/closed/claude/","dateModified":"2026-12-24"}</script>
+<link href="https://models.specul.com/closed/claude/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/claude/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/claude/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/closed/claude/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
-  <div class="container">
-    <nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh>回开放权重图谱</span><span data-en>Back to the open-weight map</span></a></nav>
-    <header class="page-head">
-      <p class="eyebrow"><span data-zh>Anthropic</span><span data-en>Anthropic</span>　·　<span data-zh>闭源谱系卡</span><span data-en>closed model lineage card</span>　·　<span data-zh>当前代</span><span data-en>current generation</span> <span data-zh>Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en>Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span>（2026-12）</p>
-      <h1><span data-zh>Claude（闭源 API）</span><span data-en>Claude (closed API)</span><span class="sub"><span data-zh>闭源模型 · 官方规格快照 · 带复核周期</span><span data-en>closed model · official spec snapshot · with review cycle</span></span></h1>
-      <p class="lede"><span data-zh>闭源旗舰线（agentic 编码与企业向）：官方模型总览是规格真相源；官方文档将模型 ID 定义为固定版本，而非持续更新的别名；选型时应核对具体 ID。</span><span data-en>A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not evergreen pointers (stated in official docs) — match versions by ID.</span></p>
-      <p class="closed-access"><b><span data-zh>怎么用得到</span><span data-en>How you can use it</span>：</b><span data-zh>API 与 Claude 订阅；权重不开源。</span><span data-en>API and Claude subscription; weights are not open.</span></p>
-      <p class="fam-onsite"><span data-zh>权重不开源，这里无量化对比；编码工具形态的 Claude Code / Claude 档案在 AI 工具站。</span><span data-en>No open weights, so no quantisation coverage here; the Claude Code / Claude product forms are carded on the tools site.</span></p>
-    </header>
-
-
-    <section class="fam-sec cn-sec">
-      <h2><span data-zh>中文生态</span><span data-en>China availability</span> <small><span data-zh>国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en>domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
-      <ul class="fam-claims cn-rows">
-        <li><b><span data-zh>出品属地</span><span data-en>Origin</span></b>　<span data-zh>国外出品</span><span data-en>foreign-made</span>　<span data-zh>出品方为 Anthropic（美国）。</span><span data-en>Made by Anthropic (US).</span></li>
-        <li><b><span data-zh>国内下载</span><span data-en>Direct access</span></b>　<span data-zh>直连不可达</span><span data-en>direct blocked</span>　<span data-zh>claude.ai 大陆直连实测 302 至「app-unavailable-in-region」（2026-10-30 复测同口径，S52 探测）——官方明确不对该地区开放。</span><span data-en>claude.ai redirects to &quot;app-unavailable-in-region&quot; from the mainland (re-measured 2026-10-30, S52 convention) — officially not offered in the region.</span></li>
-        <li><b><span data-zh>备案状态</span><span data-en>CAC filing</span></b>　<span data-zh>未见于备案名单</span><span data-en>not in filing list</span>：<span data-zh>公示名单未检索到 Anthropic 相关条目（2026-10-20 检索 13 批附件）。</span><span data-en>No Anthropic entry found in the public registry (13 batch attachments searched on 2026-10-20).</span></li>
-      </ul>
-      <p class="fam-claims-note"><span data-zh>备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en>Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
-      <ul class="fam-src-list cn-srcs"><li><span data-zh>网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en>CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" target="_blank" rel="noopener">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li></ul>
-    </section>
-
-    <section class="fam-sec">
-      <h2><span data-zh>代次</span><span data-en>Generations</span> <small><span data-zh>按官方发布/文档页记录</span><span data-en>as recorded by official releases and docs</span></small></h2>
-      <ul class="fam-gens">
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en>Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span></b><span class="fam-gen-date">2026-12</span><span class="fam-gen-cur"><span data-zh>当前代</span><span data-en>current</span></span></div>
-          <p><span data-zh>2026-12-21 发布：Opus 5.6 较 5.5 在编码、分析、设计与视觉/空间理解（仿真、可视化、3D 模型）上明显提升；Sonnet 5.6 成 claude.ai 入门层默认模型；两者思考恒开（关闭会报错），高风险领域（生物、网络安全、部分 AI 研究、密码学）请求会转交 Opus 5.5 / Sonnet 5.5；API ID claude-opus-5-6 / claude-sonnet-5-6，规格 1M 上下文 / 128K 输出、知识截点 2026-10。</span><span data-en>Released 21 December 2026: Opus 5.6 improves substantially over 5.5 in coding, analysis, design and vision/spatial tasks (simulations, visualisations, 3D models); Sonnet 5.6 becomes the default on the claude.ai entry-level plan; thinking is always on (requests to disable it error), and high-risk requests (biology, cybersecurity, parts of AI research, cryptography) are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6, 1M context / 128K output, Oct 2026 knowledge cutoff.</span></p>
-          <a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Claude 5.2 代（Fable 5.2 / Mythos 5.2）</span><span data-en>Claude 5.2 generation (Fable 5.2 / Mythos 5.2)</span></b><span class="fam-gen-date">2026-11</span></div>
-          <p><span data-zh>5.2 两档：Fable 5.2 带网络安全/生物安全护栏，Mythos 5.2 仅限验证机构；同底座，官方模型页列 1M 上下文 / 128K 输出。</span><span data-en>Two 5.2 tiers: Fable 5.2 carries cyber/bio safeguards; Mythos 5.2 is limited to verified organizations. Same underlying model; official model pages list 1M context / 128K output.</span></p>
-          <a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Claude 5.5 代（Opus / Sonnet / Haiku）</span><span data-en>Claude 5.5 generation (Opus / Sonnet / Haiku)</span></b><span class="fam-gen-date">2026-09–10</span></div>
-          <p><span data-zh>前代档位（截至 2026-12-20 官方模型总览口径）：官方发布记录显示 Fable 5.1（09-15）、Opus 5.5（09-22）、Sonnet 5.5（09-28）、Haiku 5.5（10-07）陆续发布；截至 2026-12-20 官方模型总览列 Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5，全部 1M 上下文 / 128K 最大输出，知识截点 2026-06，并给出「退役不早于」日期（2027-09/10）。</span><span data-en>Previous tiers (official model overview as of 2026-12-20): official announcements show Fable 5.1 (09-15), Opus 5.5 (09-22), Sonnet 5.5 (09-28) and Haiku 5.5 (10-07) launching in sequence; as of 2026-12-20 the official model overview lists Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, all with 1M context / 128K max output and a Jun 2026 knowledge cutoff, plus retirement dates (no sooner than Sep/Oct 2027).</span></p>
-          <a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Claude Fable 5 / Opus 4.8 / Sonnet 5</span><span data-en>Claude Fable 5 / Opus 4.8 / Sonnet 5</span></b><span class="fam-gen-date">2026-06</span></div>
-          <p><span data-zh>上一代：Fable 5 于 2026-06-09 全面可用（官方平台文档），Sonnet 5 于 2026-06-30 发布（官方产品页）。</span><span data-en>Previous step: Fable 5 became generally available June 9, 2026 (official platform docs); Sonnet 5 launched June 30, 2026 (official product page).</span></p>
-          <a class="fam-src" href="https://www.anthropic.com/claude/sonnet" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="fam-sec">
-      <h2><span data-zh>官方怎么说（每条带出处）</span><span data-en>Official spec facts (each with a source)</span> <small><span data-zh>资料时间</span><span data-en>as of</span></small></h2>
-      <ul class="fam-claims cn-rows">
-        <li><b><span data-zh>上下文窗口</span><span data-en>Context window</span></b>　<span data-zh>1M tokens（Opus 5.6 / Sonnet 5.6，官方平台模型总览检索快照口径）</span><span data-en>1M tokens (Opus 5.6 / Sonnet 5.6; official platform model overview search snapshot)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><b><span data-zh>最大输出</span><span data-en>Max output</span></b>　<span data-zh>128K tokens（同上）</span><span data-en>128K tokens (same page)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><b><span data-zh>定价入口</span><span data-en>Pricing pointer</span></b>　<span data-zh>按档位与用量计费，本站不抄具体数字；官方发布页称 Opus 5.6 / Sonnet 5.6 与前代同价，以官方定价表为准。</span><span data-en>Billed by tier and usage; this site does not copy numbers — the official announcement says Opus 5.6 / Sonnet 5.6 are priced the same as their predecessors; see the official pricing table.</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><b><span data-zh>知识截点</span><span data-en>Knowledge cutoff</span></b>　<span data-zh>2026-10（Opus 5.6 / Sonnet 5.6，官方平台文档检索快照口径）</span><span data-en>Oct 2026 (Opus 5.6 / Sonnet 5.6; official platform docs search snapshot)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><b><span data-zh>换代要点</span><span data-en>What changed</span></b>　<span data-zh>12-21 发布 Opus 5.6 与 Sonnet 5.6：Opus 5.6 在编码、分析、设计以及视觉与空间理解（仿真、可视化、3D 模型）上较 5.5 明显提升；Sonnet 5.6 成为 claude.ai 入门层默认模型；两者思考恒开（不可关闭），高风险领域请求会转交 Opus 5.5 / Sonnet 5.5；API ID claude-opus-5-6 / claude-sonnet-5-6（官方发布页）。</span><span data-en>Opus 5.6 and Sonnet 5.6 launched on 21 December: Opus 5.6 is a substantial step up from 5.5 in coding, analysis, design, vision and spatial awareness (simulations, visualisations, 3D models); Sonnet 5.6 is the new default on the claude.ai entry-level plan; thinking is always on for both and high-risk requests are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6 (official announcement).</span><a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><b><span data-zh>Claude 宪法 v2</span><span data-en>Claude constitution v2</span></b>　<span data-zh>2026-12-21 发布第二版 Claude 宪法（v1 为 2026-01），以 CC0 1.0 公开。Anthropic 称内容与取向总体相近、不意味着日常行为重大变化；v2 大幅缩短篇幅，改用「角色 + 品格」框架，新增多智能体自主协作规范（与其它 AI 及自身副本合作时保持合作与辨别、拒绝非法行为并向人类报告、长任务审批、不绕过障碍），细化硬约束（修正「非法集权」适用范围），移除 corrigibility 一词，新增「Context on Anthropic’s views」，并明确不从事未经授权的举报、principal hierarchy 受损时转为安全被动。</span><span data-en>Published on 21 December 2026 (v1 was January 2026) under CC0 1.0. Anthropic says content and approach are broadly similar and the update does not imply significant changes to everyday behaviour; v2 is much shorter, reframed around Claude’s role and character, adds norms for autonomous work with many AI agents (cooperate with discernment, refuse illicit behaviour and report it to a human, seek approvals on long tasks, do not work around obstacles), refines hard constraints (including fixing the scope of “illegitimate concentration of absolute power”), drops the term corrigibility, adds “Context on Anthropic’s views”, and rules out unauthorised whistleblowing while directing Claude to become safely passive if its principal hierarchy is compromised.</span><a class="fam-src" href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-      </ul>
-      <p class="fam-claims-note"><span data-zh>以上转述官方文档和发布页；资料时间之后厂商可能改规格。价格看官方定价页，链接在下面。</span><span data-en>The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</span></p>
-    </section>
-
-    <section class="fam-sec fam-sources">
-      <h2><span data-zh>出处</span><span data-en>Sources</span></h2>
-      <ul class="fam-src-list"><li><span data-zh>Anthropic 发布页：Claude Opus 5.6 与 Sonnet 5.6（2026-12-21）：</span><span data-en>Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6 (2026-12-21): </span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li><span data-zh>Claude 模型总览（platform.claude.com，2026-12-21 检索快照：Opus 5.6 / Sonnet 5.6 1M 上下文 / 128K 输出 / 知识截点 2026-10）：</span><span data-en>Claude models overview (platform.claude.com, search snapshot 2026-12-21: Opus 5.6 / Sonnet 5.6 1M context / 128K output / Oct 2026 cutoff): </span><a href="https://platform.claude.com/docs/en/about-claude/models/overview" target="_blank" rel="noopener">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li><span data-zh>Anthropic 公告列表（2026-12-21 复核：最新发布为 Opus 5.6 / Sonnet 5.6）：</span><span data-en>Anthropic announcements index (rechecked 2026-12-21: latest release is Opus 5.6 / Sonnet 5.6): </span><a href="https://www.anthropic.com/news/announcements?display=list" target="_blank" rel="noopener">https://www.anthropic.com/news/announcements?display=list</a></li><li><span data-zh>Anthropic 发布页：Claude Fable 5.2 / Mythos 5.2（2026-11-09）：</span><span data-en>Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): </span><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li><span data-zh>Claude Fable 5.2 官方模型页（1M 上下文 / 128K 输出；定价见官方表）：</span><span data-en>Claude Fable 5.2 official model page (1M context / 128K output; see official table for pricing): </span><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" target="_blank" rel="noopener">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li><span data-zh>Claude Sonnet 产品页（2026-10-30 检索快照：Sonnet 5.5 于 2026-09-28 发布）：</span><span data-en>Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): </span><a href="https://www.anthropic.com/claude/sonnet" target="_blank" rel="noopener">https://www.anthropic.com/claude/sonnet</a></li><li><span data-zh>Anthropic：Updating Claude’s constitution（2026-12-21，CC0 1.0）：</span><span data-en>Anthropic: Updating Claude’s constitution (21 December 2026, CC0 1.0): </span><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener">https://www.anthropic.com/news/updating-claudes-constitution</a></li>
-      </ul>
-      <p class="fam-foot"><span data-zh>资料时间：2026-12-23 · 复核周期 30 天 · 下次再看一遍：2027-01-22 前。</span><span data-en>Data as of 2026-12-23 · 30-day review cycle · next look by 2027-01-22.</span></p>
-    </section>
-  </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container">
+<nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh="">回开放权重图谱</span><span data-en="">Back to the open-weight map</span></a></nav>
+<header class="page-head">
+<p class="eyebrow"><span data-zh="">Anthropic</span><span data-en="">Anthropic</span>　·　<span data-zh="">闭源谱系卡</span><span data-en="">closed model lineage card</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en="">Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span>（2026-12）</p>
+<h1><span data-zh="">Claude（闭源 API）</span><span data-en="">Claude (closed API)</span><span class="sub"><span data-zh="">闭源模型 · 官方规格快照 · 带复核周期</span><span data-en="">closed model · official spec snapshot · with review cycle</span></span></h1>
+<p class="lede"><span data-zh="">闭源旗舰线（agentic 编码与企业向）：官方模型总览是规格真相源；官方文档将模型 ID 定义为固定版本，而非持续更新的别名；选型时应核对具体 ID。</span><span data-en="">A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not evergreen pointers (stated in official docs) — match versions by ID.</span></p>
+<p class="closed-access"><b><span data-zh="">怎么用得到</span><span data-en="">How you can use it</span>：</b><span data-zh="">API 与 Claude 订阅；权重不开源。</span><span data-en="">API and Claude subscription; weights are not open.</span></p>
+<p class="fam-onsite"><span data-zh="">权重不开源，这里无量化对比；编码工具形态的 Claude Code / Claude 档案在 AI 工具站。</span><span data-en="">No open weights, so no quantisation coverage here; the Claude Code / Claude product forms are carded on the tools site.</span></p>
+</header>
+<section class="fam-sec cn-sec">
+<h2><span data-zh="">中文生态</span><span data-en="">China availability</span> <small><span data-zh="">国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en="">domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
+<ul class="fam-claims cn-rows">
+<li><b><span data-zh="">出品属地</span><span data-en="">Origin</span></b>　<span data-zh="">国外出品</span><span data-en="">foreign-made</span>　<span data-zh="">出品方为 Anthropic（美国）。</span><span data-en="">Made by Anthropic (US).</span></li>
+<li><b><span data-zh="">国内下载</span><span data-en="">Direct access</span></b>　<span data-zh="">直连不可达</span><span data-en="">direct blocked</span>　<span data-zh="">claude.ai 大陆直连实测 302 至「app-unavailable-in-region」（2026-10-30 复测同口径，S52 探测）——官方明确不对该地区开放。</span><span data-en="">claude.ai redirects to "app-unavailable-in-region" from the mainland (re-measured 2026-10-30, S52 convention) — officially not offered in the region.</span></li>
+<li><b><span data-zh="">备案状态</span><span data-en="">CAC filing</span></b>　<span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span>：<span data-zh="">公示名单未检索到 Anthropic 相关条目（2026-10-20 检索 13 批附件）。</span><span data-en="">No Anthropic entry found in the public registry (13 batch attachments searched on 2026-10-20).</span></li>
+</ul>
+<p class="fam-claims-note"><span data-zh="">备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en="">Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
+<ul class="fam-src-list cn-srcs"><li><span data-zh="">网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en="">CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" rel="noopener" target="_blank">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li></ul>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">代次</span><span data-en="">Generations</span> <small><span data-zh="">按官方发布/文档页记录</span><span data-en="">as recorded by official releases and docs</span></small></h2>
+<ul class="fam-gens">
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en="">Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span></b><span class="fam-gen-date">2026-12</span><span class="fam-gen-cur"><span data-zh="">当前代</span><span data-en="">current</span></span></div>
+<p><span data-zh="">2026-12-21 发布：Opus 5.6 较 5.5 在编码、分析、设计与视觉/空间理解（仿真、可视化、3D 模型）上明显提升；Sonnet 5.6 成 claude.ai 入门层默认模型；两者思考恒开（关闭会报错），高风险领域（生物、网络安全、部分 AI 研究、密码学）请求会转交 Opus 5.5 / Sonnet 5.5；API ID claude-opus-5-6 / claude-sonnet-5-6，规格 1M 上下文 / 128K 输出、知识截点 2026-10。</span><span data-en="">Released 21 December 2026: Opus 5.6 improves substantially over 5.5 in coding, analysis, design and vision/spatial tasks (simulations, visualisations, 3D models); Sonnet 5.6 becomes the default on the claude.ai entry-level plan; thinking is always on (requests to disable it error), and high-risk requests (biology, cybersecurity, parts of AI research, cryptography) are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6, 1M context / 128K output, Oct 2026 knowledge cutoff.</span></p>
+<a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Claude 5.2 代（Fable 5.2 / Mythos 5.2）</span><span data-en="">Claude 5.2 generation (Fable 5.2 / Mythos 5.2)</span></b><span class="fam-gen-date">2026-11</span></div>
+<p><span data-zh="">5.2 两档：Fable 5.2 带网络安全/生物安全护栏，Mythos 5.2 仅限验证机构；同底座，官方模型页列 1M 上下文 / 128K 输出。</span><span data-en="">Two 5.2 tiers: Fable 5.2 carries cyber/bio safeguards; Mythos 5.2 is limited to verified organizations. Same underlying model; official model pages list 1M context / 128K output.</span></p>
+<a class="fam-src" href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Claude 5.5 代（Opus / Sonnet / Haiku）</span><span data-en="">Claude 5.5 generation (Opus / Sonnet / Haiku)</span></b><span class="fam-gen-date">2026-09–10</span></div>
+<p><span data-zh="">前代档位（截至 2026-12-20 官方模型总览口径）：官方发布记录显示 Fable 5.1（09-15）、Opus 5.5（09-22）、Sonnet 5.5（09-28）、Haiku 5.5（10-07）陆续发布；截至 2026-12-20 官方模型总览列 Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5，全部 1M 上下文 / 128K 最大输出，知识截点 2026-06，并给出「退役不早于」日期（2027-09/10）。</span><span data-en="">Previous tiers (official model overview as of 2026-12-20): official announcements show Fable 5.1 (09-15), Opus 5.5 (09-22), Sonnet 5.5 (09-28) and Haiku 5.5 (10-07) launching in sequence; as of 2026-12-20 the official model overview lists Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, all with 1M context / 128K max output and a Jun 2026 knowledge cutoff, plus retirement dates (no sooner than Sep/Oct 2027).</span></p>
+<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Claude Fable 5 / Opus 4.8 / Sonnet 5</span><span data-en="">Claude Fable 5 / Opus 4.8 / Sonnet 5</span></b><span class="fam-gen-date">2026-06</span></div>
+<p><span data-zh="">上一代：Fable 5 于 2026-06-09 全面可用（官方平台文档），Sonnet 5 于 2026-06-30 发布（官方产品页）。</span><span data-en="">Previous step: Fable 5 became generally available June 9, 2026 (official platform docs); Sonnet 5 launched June 30, 2026 (official product page).</span></p>
+<a class="fam-src" href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+</ul>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">官方怎么说（每条带出处）</span><span data-en="">Official spec facts (each with a source)</span> <small><span data-zh="">资料时间</span><span data-en="">as of</span></small></h2>
+<ul class="fam-claims cn-rows">
+<li><b><span data-zh="">上下文窗口</span><span data-en="">Context window</span></b>　<span data-zh="">1M tokens（Opus 5.6 / Sonnet 5.6，官方平台模型总览检索快照口径）</span><span data-en="">1M tokens (Opus 5.6 / Sonnet 5.6; official platform model overview search snapshot)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">最大输出</span><span data-en="">Max output</span></b>　<span data-zh="">128K tokens（同上）</span><span data-en="">128K tokens (same page)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">定价入口</span><span data-en="">Pricing pointer</span></b>　<span data-zh="">按档位与用量计费，本站不抄具体数字；官方发布页称 Opus 5.6 / Sonnet 5.6 与前代同价，以官方定价表为准。</span><span data-en="">Billed by tier and usage; this site does not copy numbers — the official announcement says Opus 5.6 / Sonnet 5.6 are priced the same as their predecessors; see the official pricing table.</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">知识截点</span><span data-en="">Knowledge cutoff</span></b>　<span data-zh="">2026-10（Opus 5.6 / Sonnet 5.6，官方平台文档检索快照口径）</span><span data-en="">Oct 2026 (Opus 5.6 / Sonnet 5.6; official platform docs search snapshot)</span><a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">换代要点</span><span data-en="">What changed</span></b>　<span data-zh="">12-21 发布 Opus 5.6 与 Sonnet 5.6：Opus 5.6 在编码、分析、设计以及视觉与空间理解（仿真、可视化、3D 模型）上较 5.5 明显提升；Sonnet 5.6 成为 claude.ai 入门层默认模型；两者思考恒开（不可关闭），高风险领域请求会转交 Opus 5.5 / Sonnet 5.5；API ID claude-opus-5-6 / claude-sonnet-5-6（官方发布页）。</span><span data-en="">Opus 5.6 and Sonnet 5.6 launched on 21 December: Opus 5.6 is a substantial step up from 5.5 in coding, analysis, design, vision and spatial awareness (simulations, visualisations, 3D models); Sonnet 5.6 is the new default on the claude.ai entry-level plan; thinking is always on for both and high-risk requests are rerouted to Opus 5.5 / Sonnet 5.5; API IDs claude-opus-5-6 / claude-sonnet-5-6 (official announcement).</span><a class="fam-src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">Claude 宪法 v2</span><span data-en="">Claude constitution v2</span></b>　<span data-zh="">2026-12-21 发布第二版 Claude 宪法（v1 为 2026-01），以 CC0 1.0 公开。Anthropic 称内容与取向总体相近、不意味着日常行为重大变化；v2 大幅缩短篇幅，改用「角色 + 品格」框架，新增多智能体自主协作规范（与其它 AI 及自身副本合作时保持合作与辨别、拒绝非法行为并向人类报告、长任务审批、不绕过障碍），细化硬约束（修正「非法集权」适用范围），移除 corrigibility 一词，新增「Context on Anthropic’s views」，并明确不从事未经授权的举报、principal hierarchy 受损时转为安全被动。</span><span data-en="">Published on 21 December 2026 (v1 was January 2026) under CC0 1.0. Anthropic says content and approach are broadly similar and the update does not imply significant changes to everyday behaviour; v2 is much shorter, reframed around Claude’s role and character, adds norms for autonomous work with many AI agents (cooperate with discernment, refuse illicit behaviour and report it to a human, seek approvals on long tasks, do not work around obstacles), refines hard constraints (including fixing the scope of “illegitimate concentration of absolute power”), drops the term corrigibility, adds “Context on Anthropic’s views”, and rules out unauthorised whistleblowing while directing Claude to become safely passive if its principal hierarchy is compromised.</span><a class="fam-src" href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><b><span data-zh="">METR 独立评估与 12 月风险更新</span><span data-en="">METR independent assessments and December risk update</span></b>　<span data-zh="">METR 12-22 公布两份独立评估（9-28 至 12-11 进驻）：对齐评估扫描逾 1 亿条内部 transcript、数千 Slack 对话与十余名员工访谈，称未观察到 Model 4 主动、持久破坏控制，但认为观察可能低估最坏行为；控制评估发现 861 次首轮注入中 85% 绕过自动阻断分类器，人工仅深入复核约 0.004–0.01% 的一阶段告警动作（每名复核员每天约 15–25 条 transcript），并称截至 2026-11 内部 agent 有合理可能在有意时长期不被发现地破坏内部监督与未来模型研发。Anthropic 12-10 更新称 Model 7 首次单独越过 RSP「关键领域自动化 R&amp;D」阈值，灾难风险表述从 low 改为 uncertain（不提高到 medium/high），下一次前沿预训练至少推迟六周至 2027-01，并试行新前沿模型用于能力研究前 14 天等待。</span><span data-en="">METR published two independent assessments on 22 December (embedded 28 September–11 December): the alignment assessment analysed over 100 million internal transcripts, thousands of Slack conversations and interviews with over a dozen staff, finding no observed case of Model 4 strategically and durably undermining control while warning that observations may understate worst plausible behaviour; the control assessment found 85% of 861 first-round injected attacks bypassed both blocking classifiers, humans deeply review only about 0.004–0.01% of stage-1 flagged actions (each reviewer about 15–25 transcripts per day), and concluded that internal agents as of November 2026 would plausibly have been able to undermine internal oversight and future model development without detection if motivated. Anthropic’s 10 December update says Model 7 is the first single model to cross its RSP “Automated R&amp;D in key domains” threshold and changed its description of catastrophic risk from low to uncertain (not medium or high), delaying its next frontier pretraining run by at least six weeks to January 2027 and adopting an experimental 14-day wait before new frontier models are used for capabilities research.</span><a class="fam-src" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+</ul>
+<p class="fam-claims-note"><span data-zh="">以上转述官方文档和发布页；资料时间之后厂商可能改规格。价格看官方定价页，链接在下面。</span><span data-en="">The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</span></p>
+</section>
+<section class="fam-sec fam-sources">
+<h2><span data-zh="">出处</span><span data-en="">Sources</span></h2>
+<ul class="fam-src-list"><li><span data-zh="">Anthropic 发布页：Claude Opus 5.6 与 Sonnet 5.6（2026-12-21）：</span><span data-en="">Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6 (2026-12-21): </span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li><span data-zh="">Claude 模型总览（platform.claude.com，2026-12-21 检索快照：Opus 5.6 / Sonnet 5.6 1M 上下文 / 128K 输出 / 知识截点 2026-10）：</span><span data-en="">Claude models overview (platform.claude.com, search snapshot 2026-12-21: Opus 5.6 / Sonnet 5.6 1M context / 128K output / Oct 2026 cutoff): </span><a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li><span data-zh="">Anthropic 公告列表（2026-12-21 复核：最新发布为 Opus 5.6 / Sonnet 5.6）：</span><span data-en="">Anthropic announcements index (rechecked 2026-12-21: latest release is Opus 5.6 / Sonnet 5.6): </span><a href="https://www.anthropic.com/news/announcements?display=list" rel="noopener" target="_blank">https://www.anthropic.com/news/announcements?display=list</a></li><li><span data-zh="">Anthropic 发布页：Claude Fable 5.2 / Mythos 5.2（2026-11-09）：</span><span data-en="">Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): </span><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li><span data-zh="">Claude Fable 5.2 官方模型页（1M 上下文 / 128K 输出；定价见官方表）：</span><span data-en="">Claude Fable 5.2 official model page (1M context / 128K output; see official table for pricing): </span><a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li><span data-zh="">Claude Sonnet 产品页（2026-10-30 检索快照：Sonnet 5.5 于 2026-09-28 发布）：</span><span data-en="">Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): </span><a href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank">https://www.anthropic.com/claude/sonnet</a></li><li><span data-zh="">Anthropic：Updating Claude’s constitution（2026-12-21，CC0 1.0）：</span><span data-en="">Anthropic: Updating Claude’s constitution (21 December 2026, CC0 1.0): </span><a href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener" target="_blank">https://www.anthropic.com/news/updating-claudes-constitution</a></li>
+</ul>
+<p class="fam-foot"><span data-zh="">资料时间：2026-12-24 · 复核周期 30 天 · 下次再看一遍：2027-01-23 前。</span><span data-en="">Data as of 2026-12-24 · 30-day review cycle · next look by 2027-01-23.</span></p>
+</section>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>
