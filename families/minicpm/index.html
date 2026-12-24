@@ -1,211 +1,225 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>MiniCPM 家族 · 开放权重谱系</title>
-<meta content="MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-10-30。" name="description"/>
-<link href="https://models.specul.com/families/minicpm/" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="MiniCPM 家族 · 开放权重谱系" property="og:site_name"/>
-<meta content="https://models.specul.com/families/minicpm/" property="og:url"/>
-<meta content="MiniCPM 家族 · 开放权重谱系" property="og:title"/>
-<meta content="MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-10-30。" property="og:description"/>
-<meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="../../brand.js?v=b5b4ab3c7f9b"></script>
-<link href="../../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
-<link href="../../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"MiniCPM 家族谱系卡","description":"MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-10-30。","url":"https://models.specul.com/families/minicpm/","dateModified":"2026-10-30"}</script>
-<link href="https://models.specul.com/families/minicpm/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/families/minicpm/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/families/minicpm/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MiniCPM 家族 · 开放权重谱系</title>
+  <meta name="description" content="MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" />
+  <link rel="canonical" href="https://models.specul.com/families/minicpm/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MiniCPM 家族 · 开放权重谱系" />
+  <meta property="og:url" content="https://models.specul.com/families/minicpm/" />
+  <meta property="og:title" content="MiniCPM 家族 · 开放权重谱系" />
+  <meta property="og:description" content="MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" />
+  <meta property="og:image" content="https://specul.com/home-shots/og-home.jpg?v=20261123d" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../../brand.js?v=b5b4ab3c7f9b"></script>
+  <link rel="stylesheet" href="../../brand.css?v=b5b4ab3c7f9b" />
+  <link rel="stylesheet" href="../../site.css?v=1fdafe53b8d3" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"MiniCPM 家族谱系卡","description":"MiniCPM（面壁智能 · OpenBMB）的家族谱系卡：当前代 MiniCPM5、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。","url":"https://models.specul.com/families/minicpm/","dateModified":"2026-12-24"}</script>
+<link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav aria-label="站点导航" class="nav-links">
-<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
-<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
-<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
-<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
-</nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/families/minicpm/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
-<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
-<div class="container">
-<nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh="">全部家族</span><span data-en="">All families</span></a></nav>
-<header class="page-head">
-<p class="eyebrow"><span data-zh="">面壁智能 · OpenBMB</span><span data-en="">OpenBMB (ModelBest)</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">MiniCPM5</span><span data-en="">MiniCPM5</span>（2026-08）</p>
-<h1><span data-zh="">MiniCPM</span><span data-en="">MiniCPM</span><span class="sub"><span data-zh="">模型家族谱系卡</span><span data-en="">model family lineage card</span></span></h1>
-<p class="lede"><span data-zh="">国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。</span><span data-en="">The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the "train one yourself" route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058).</span></p>
-<p class="fam-onsite"><span data-zh="">这里也有这个家族的量化对比：</span><span data-en="">This site covers this family's quantisations: </span><a href="../series/minicpm5/"><span data-zh="">MiniCPM 5</span><span data-en="">MiniCPM 5</span></a></p>
-</header>
-<section class="fam-sec cn-sec">
-<h2><span data-zh="">中文生态</span><span data-en="">China availability</span> <small><span data-zh="">国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en="">domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
-<ul class="fam-claims cn-rows">
-<li><b><span data-zh="">出品属地</span><span data-en="">Origin</span></b>　<span data-zh="">国产</span><span data-en="">domestic</span>　<span data-zh="">出品方为面壁智能 · OpenBMB（北京）。</span><span data-en="">Made by ModelBest · OpenBMB (Beijing).</span></li>
-<li><b><span data-zh="">国内下载</span><span data-en="">Direct access</span></b>　<span data-zh="">国内可直连</span><span data-en="">direct OK</span>　<span data-zh="">ModelScope 官方镜像直连可达（2026-10-20 实测 200）；Hugging Face 直连不可达。</span><span data-en="">Official ModelScope mirror reachable (measured 200); Hugging Face direct unreachable.</span>　·　<a href="https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B" rel="noopener" target="_blank"><span data-zh="">国内镜像入口</span><span data-en="">domestic mirror</span></a></li>
-<li><b><span data-zh="">备案状态</span><span data-en="">CAC filing</span></b>　<span data-zh="">已备案</span><span data-en="">Filed</span>：<code>Beijing-MiniCPM-202503180058</code>　<span data-zh="">公示名称</span><span data-en="">listed as</span><span data-source-name="" lang="zh-CN">「MiniCPM」</span>　·　<span data-zh="">备案时间</span><span data-en="">filed</span> 2025-04-10　·　<span data-zh="">2025-06 批次附件第 351 行；此前「面壁露卡 LUCA」也在首批（Beijing-LuKa-20231016）。</span><span data-en="">Row 351 of the 2025-06 batch attachment; ModelBest’s “LuCa” was also in the first batch (Beijing-LuKa-20231016).</span></li>
-</ul>
-<p class="fam-claims-note"><span data-zh="">备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en="">Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
-<ul class="fam-src-list cn-srcs"><li><span data-zh="">网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en="">CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" rel="noopener" target="_blank">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li><li><span data-zh="">ModelScope 官方镜像 OpenBMB/MiniCPM5-2B（2026-10-20 实测 200）：</span><span data-en="">ModelScope official mirror OpenBMB/MiniCPM5-2B (200 verified on 2026-10-20): </span><a href="https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B" rel="noopener" target="_blank">https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B</a></li></ul>
-</section>
-<section class="fam-sec fam-fit">
-<h2><span data-zh="">适合什么 / 不适合什么</span><span data-en="">What it fits / what it does not</span></h2>
-<div class="fam-fit-grid">
-<article>
-<h3><span data-zh="">适合先看</span><span data-en="">Start here if</span></h3>
-<p><span data-zh="">国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。</span><span data-en="">The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the "train one yourself" route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058).</span></p>
-</article>
-<article>
-<h3><span data-zh="">别先选</span><span data-en="">Rule it out first if</span></h3>
-<p>要跑最大档（上一代 4B–8B（MiniCPM3/4 系）），显存和预算先按这一档估；小机器别拿最小档的体验代替。</p>
-</article>
-</div>
-<p class="fam-fit-next"><span data-zh="">下一步：</span><span data-en="">Next: </span><a href="https://tools.specul.com/finder/"><span data-zh="">按任务筛 3 个候选</span><span data-en="">narrow to three candidates</span></a> · <a href="https://models.specul.com/license.html"><span data-zh="">查许可证</span><span data-en="">check the licence</span></a> · <a href="https://tools.specul.com/guides/"><span data-zh="">看任务手册</span><span data-en="">open task playbooks</span></a></p>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">代次</span><span data-en="">Generations</span></h2>
-<ul class="fam-gens">
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">MiniCPM5</span><span data-en="">MiniCPM5</span></b><span class="fam-gen-date">2026-08</span><span class="fam-gen-cur"><span data-zh="">当前代</span><span data-en="">current</span></span></div>
-<p><span data-zh="">当前代：2B / 1B 密集小杯（MiniCPM5-2B 2.5B 密集），官方称「2B-class open-source SOTA」（自评基准口径）；Base / SFT / DSpark 等中间档官方全部放出；配套开源 UltraData 系列训练数据。</span><span data-en="">Current generation: 2B / 1B dense small builds (MiniCPM5-2B is 2.5B dense), pitched as "2B-class open-source SOTA" (vendor-run benchmark wording); Base / SFT / DSpark intermediate checkpoints all released; the UltraData training-data family ships alongside.</span></p>
-<a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">MiniCPM-V / MiniCPM-o 支线</span><span data-en="">MiniCPM-V / MiniCPM-o side branch</span></b><span class="fam-gen-date">2024–2026</span></div>
-<p><span data-zh="">并行视觉与全模态支线（V-4.7 / o-4_5 等在册），与语言主线同 org。</span><span data-en="">Parallel vision and omni-modal branches (V-4.7 / o-4_5 etc.) in the same org.</span></p>
-<a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">MiniCPM4 / 4.1 · MiniCPM3</span><span data-en="">MiniCPM4 / 4.1 · MiniCPM3</span></b><span class="fam-gen-date">2024–2025</span></div>
-<p><span data-zh="">上一代语言主线（MiniCPM4-8B / 4.1-8B / MiniCPM3-4B 在册）。</span><span data-en="">Previous language line (MiniCPM4-8B / 4.1-8B / MiniCPM3-4B listed).</span></p>
-<a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM4.1-8B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-</ul>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">尺寸档</span><span data-en="">Size tiers</span></h2>
-<ul class="fam-tiers"><li><span data-zh="">端侧 1B / 2B（MiniCPM5-1B / 2B，密集）</span><span data-en="">On-device 1B / 2B (MiniCPM5-1B / 2B, dense)</span></li><li><span data-zh="">上一代 4B–8B（MiniCPM3/4 系）</span><span data-en="">Previous 4B–8B (MiniCPM3/4 line)</span></li></ul>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">许可</span><span data-en="">Licences</span></h2>
-<ul class="fam-lics"><li><a class="lic lic-loose" href="https://huggingface.co/search?license=apache-2.0" rel="noopener" target="_blank">apache-2.0</a><span class="fam-lic-txt"><span data-zh="">Apache-2.0（MiniCPM5-2B 模型卡 license: apache-2.0）</span><span data-en="">Apache-2.0 (MiniCPM5-2B model card: license apache-2.0)</span></span> <a class="fam-src" href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener" target="_blank"><span data-zh="">许可原文 ↗</span><span data-en="">licence text ↗</span></a></li></ul>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">官方能力声明（带出处）</span><span data-en="">Official capability claims (with sources)</span></h2>
-<ul class="fam-claims">
-<li><span data-zh="">官方 README：「compared with strong open-source models of similar size, MiniCPM5-2B achieves SOTA performance within this comparison set」（厂商自评基准口径）；官方放出 UltraX / UltraData-Code / UltraData-SFT-Agent / UltraData-RL 训练数据集。</span><span data-en="">Official README: "compared with strong open-source models of similar size, MiniCPM5-2B achieves SOTA performance within this comparison set" (vendor-run benchmark wording); the UltraX / UltraData-Code / UltraData-SFT-Agent / UltraData-RL datasets are released by the vendor.</span><a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-</ul>
-<p class="fam-claims-note"><span data-zh="">以上都来自厂商官方页面或官方自评基准的原文；厂商自己的横评，这里照原文转述，不当结论。</span><span data-en="">The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</span></p>
-</section>
-<section class="fam-sec fam-sources">
-<h2><span data-zh="">出处</span><span data-en="">Sources</span></h2>
-<ul class="fam-src-list"><li><span data-zh="">MiniCPM5-2B 模型页与 README（2026-10-20 直抓 200）：</span><span data-en="">MiniCPM5-2B model page &amp; README (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="noopener" target="_blank">https://huggingface.co/openbmb/MiniCPM5-2B</a></li><li><span data-zh="">openbmb 官方 org 模型清单（HF API 2026-10-20，100+ 仓在册）：</span><span data-en="">openbmb official org model list (HF API 2026-10-20, 100+ repos listed): </span><a href="https://huggingface.co/openbmb" rel="noopener" target="_blank">https://huggingface.co/openbmb</a></li>
-</ul>
-<p class="fam-foot"><span data-zh="">资料时间：2026-10-30 · 没实测的字段就留空，不猜。</span><span data-en="">Data as of 2026-10-30 — fields we did not measure are left blank.</span></p>
-</section>
-</div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span>
-<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
-</nav>
-<nav aria-label="Legal and corrections" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
-</nav>
-</div>
-</footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
+  <div class="container">
+    <nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh>全部家族</span><span data-en>All families</span></a></nav>
+    <header class="page-head">
+      <p class="eyebrow"><span data-zh>面壁智能 · OpenBMB</span><span data-en>OpenBMB (ModelBest)</span>　·　<span data-zh>当前代</span><span data-en>current generation</span> <span data-zh>MiniCPM5</span><span data-en>MiniCPM5</span>（2026-08）</p>
+      <h1><span data-zh>MiniCPM</span><span data-en>MiniCPM</span><span class="sub"><span data-zh>模型家族谱系卡</span><span data-en>model family lineage card</span></span></h1>
+      <p class="lede"><span data-zh>国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。 2026-12-23 新增全双工全模态支线 MiniCPM-o 5.5（35B-A3B MoE，发布会称后续开源，当时尚无权重）。</span><span data-en>The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the &quot;train one yourself&quot; route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058). On 23 December 2026 it added the full-duplex omni branch MiniCPM-o 5.5 (35B-A3B MoE), announced as a later open-weight release with no checkpoint yet.</span></p>
+      <p class="fam-onsite"><span data-zh>这里也有这个家族的量化对比：</span><span data-en>This site covers this family's quantisations: </span><a href="../series/minicpm5/"><span data-zh>MiniCPM 5</span><span data-en>MiniCPM 5</span></a></p>
+    </header>
+
+    <section class="fam-sec cn-sec">
+      <h2><span data-zh>中文生态</span><span data-en>China availability</span> <small><span data-zh>国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en>domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
+      <ul class="fam-claims cn-rows">
+        <li><b><span data-zh>出品属地</span><span data-en>Origin</span></b>　<span data-zh>国产</span><span data-en>domestic</span>　<span data-zh>出品方为面壁智能 · OpenBMB（北京）。</span><span data-en>Made by ModelBest · OpenBMB (Beijing).</span></li>
+        <li><b><span data-zh>国内下载</span><span data-en>Direct access</span></b>　<span data-zh>国内可直连</span><span data-en>direct OK</span>　<span data-zh>ModelScope 官方镜像直连可达（2026-10-20 实测 200）；Hugging Face 直连不可达。</span><span data-en>Official ModelScope mirror reachable (measured 200); Hugging Face direct unreachable.</span>　·　<a href="https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B" target="_blank" rel="noopener"><span data-zh>国内镜像入口</span><span data-en>domestic mirror</span></a></li>
+        <li><b><span data-zh>备案状态</span><span data-en>CAC filing</span></b>　<span data-zh>已备案</span><span data-en>Filed</span>：<code>Beijing-MiniCPM-202503180058</code>　<span data-zh>公示名称</span><span data-en>listed as</span><span lang="zh-CN" data-source-name>「MiniCPM」</span>　·　<span data-zh>备案时间</span><span data-en>filed</span> 2025-04-10　·　<span data-zh>2025-06 批次附件第 351 行；此前「面壁露卡 LUCA」也在首批（Beijing-LuKa-20231016）。</span><span data-en>Row 351 of the 2025-06 batch attachment; ModelBest’s “LuCa” was also in the first batch (Beijing-LuKa-20231016).</span></li>
+      </ul>
+      <p class="fam-claims-note"><span data-zh>备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en>Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
+      <ul class="fam-src-list cn-srcs"><li><span data-zh>网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en>CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" target="_blank" rel="noopener">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li><li><span data-zh>ModelScope 官方镜像 OpenBMB/MiniCPM5-2B（2026-10-20 实测 200）：</span><span data-en>ModelScope official mirror OpenBMB/MiniCPM5-2B (200 verified on 2026-10-20): </span><a href="https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B" target="_blank" rel="noopener">https://www.modelscope.cn/models/OpenBMB/MiniCPM5-2B</a></li></ul>
+    </section>
+
+    <section class="fam-sec fam-fit">
+      <h2><span data-zh>适合什么 / 不适合什么</span><span data-en>What it fits / what it does not</span></h2>
+      <div class="fam-fit-grid">
+        <article>
+          <h3><span data-zh>适合先看</span><span data-en>Start here if</span></h3>
+          <p><span data-zh>国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。 2026-12-23 新增全双工全模态支线 MiniCPM-o 5.5（35B-A3B MoE，发布会称后续开源，当时尚无权重）。</span><span data-en>The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the &quot;train one yourself&quot; route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058). On 23 December 2026 it added the full-duplex omni branch MiniCPM-o 5.5 (35B-A3B MoE), announced as a later open-weight release with no checkpoint yet.</span></p>
+        </article>
+        <article>
+          <h3><span data-zh>别先选</span><span data-en>Rule it out first if</span></h3>
+          <p>要跑最大档（全模态支线 35B 总参 / 约 3B 激活（MiniCPM-o 5.5，MoE，待开源）），显存和预算先按这一档估；小机器别拿最小档的体验代替。</p>
+        </article>
+      </div>
+      <p class="fam-fit-next"><span data-zh>下一步：</span><span data-en>Next: </span><a href="https://tools.specul.com/finder/"><span data-zh>按任务筛 3 个候选</span><span data-en>narrow to three candidates</span></a> · <a href="https://models.specul.com/license.html"><span data-zh>查许可证</span><span data-en>check the licence</span></a> · <a href="https://tools.specul.com/guides/"><span data-zh>看任务手册</span><span data-en>open task playbooks</span></a></p>
+    </section>
+
+    <section class="fam-sec">
+      <h2><span data-zh>代次</span><span data-en>Generations</span></h2>
+      <ul class="fam-gens">
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>MiniCPM-o 5.5</span><span data-en>MiniCPM-o 5.5</span></b><span class="fam-gen-date">2026-12</span></div>
+          <p><span data-zh>2026-12-23 OpenBMB TechDay 发布：MoE 总参 35B / 约 3B 激活，OmniAgent-Flow 把连续视听输入、语音输出、思考与工具调用统一到同一时间线；支持边听边看边说、边思考边行动与中途插话/改口，配 LES 2.0 移动端加速与 DuFlex 可定制交互。官方称 100B 以下最强全双工全模态模型并刷新开源 SOTA，但截至发布会未放出权重，计划后续开源；现场移动端原型尚未含完整工具调用。</span><span data-en>Announced at OpenBMB TechDay on 23 December 2026: MoE with 35B total / about 3B active parameters; OmniAgent-Flow unifies continuous audio-visual input, speech output, thinking and tool calls on one timeline, supporting listen-see-speak, think-while-acting and interruptions/corrections, with LES 2.0 mobile acceleration and DuFlex customisable interaction. ModelBest calls it the strongest full-duplex omni model under 100B and a new open-source SOTA, but no weights were released at launch and open-sourcing is planned later; the on-stage mobile prototype did not yet include full tool calling.</span></p>
+          <a class="fam-src" href="https://m.ithome.com/html/1046442.htm" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>MiniCPM5</span><span data-en>MiniCPM5</span></b><span class="fam-gen-date">2026-08</span><span class="fam-gen-cur"><span data-zh>当前代</span><span data-en>current</span></span></div>
+          <p><span data-zh>当前代：2B / 1B 密集小杯（MiniCPM5-2B 2.5B 密集），官方称「2B-class open-source SOTA」（自评基准口径）；Base / SFT / DSpark 等中间档官方全部放出；配套开源 UltraData 系列训练数据。</span><span data-en>Current generation: 2B / 1B dense small builds (MiniCPM5-2B is 2.5B dense), pitched as &quot;2B-class open-source SOTA&quot; (vendor-run benchmark wording); Base / SFT / DSpark intermediate checkpoints all released; the UltraData training-data family ships alongside.</span></p>
+          <a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM5-2B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>MiniCPM-V / MiniCPM-o 支线</span><span data-en>MiniCPM-V / MiniCPM-o side branch</span></b><span class="fam-gen-date">2024–2026</span></div>
+          <p><span data-zh>并行视觉与全模态支线（V-4.7 / o-4_5 等在册），与语言主线同 org。</span><span data-en>Parallel vision and omni-modal branches (V-4.7 / o-4_5 etc.) in the same org.</span></p>
+          <a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>MiniCPM4 / 4.1 · MiniCPM3</span><span data-en>MiniCPM4 / 4.1 · MiniCPM3</span></b><span class="fam-gen-date">2024–2025</span></div>
+          <p><span data-zh>上一代语言主线（MiniCPM4-8B / 4.1-8B / MiniCPM3-4B 在册）。</span><span data-en>Previous language line (MiniCPM4-8B / 4.1-8B / MiniCPM3-4B listed).</span></p>
+          <a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM4.1-8B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+      </ul>
+    </section>
+
+
+    <section class="fam-sec">
+      <h2><span data-zh>尺寸档</span><span data-en>Size tiers</span></h2>
+      <ul class="fam-tiers"><li><span data-zh>端侧 1B / 2B（MiniCPM5-1B / 2B，密集）</span><span data-en>On-device 1B / 2B (MiniCPM5-1B / 2B, dense)</span></li><li><span data-zh>上一代 4B–8B（MiniCPM3/4 系）</span><span data-en>Previous 4B–8B (MiniCPM3/4 line)</span></li><li><span data-zh>全模态支线 35B 总参 / 约 3B 激活（MiniCPM-o 5.5，MoE，待开源）</span><span data-en>Omni branch 35B total / about 3B active (MiniCPM-o 5.5, MoE, pending open weights)</span></li></ul>
+    </section>
+
+    <section class="fam-sec">
+      <h2><span data-zh>许可</span><span data-en>Licences</span></h2>
+      <ul class="fam-lics"><li><a class="lic lic-loose" href="https://huggingface.co/search?license=apache-2.0" target="_blank" rel="noopener">apache-2.0</a><span class="fam-lic-txt"><span data-zh>Apache-2.0（MiniCPM5-2B 模型卡 license: apache-2.0）</span><span data-en>Apache-2.0 (MiniCPM5-2B model card: license apache-2.0)</span></span> <a class="fam-src" href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener"><span data-zh>许可原文 ↗</span><span data-en>licence text ↗</span></a></li></ul>
+    </section>
+
+    <section class="fam-sec">
+      <h2><span data-zh>官方能力声明（带出处）</span><span data-en>Official capability claims (with sources)</span></h2>
+      <ul class="fam-claims">
+        <li><span data-zh>官方 README：「compared with strong open-source models of similar size, MiniCPM5-2B achieves SOTA performance within this comparison set」（厂商自评基准口径）；官方放出 UltraX / UltraData-Code / UltraData-SFT-Agent / UltraData-RL 训练数据集。</span><span data-en>Official README: &quot;compared with strong open-source models of similar size, MiniCPM5-2B achieves SOTA performance within this comparison set&quot; (vendor-run benchmark wording); the UltraX / UltraData-Code / UltraData-SFT-Agent / UltraData-RL datasets are released by the vendor.</span><a class="fam-src" href="https://huggingface.co/openbmb/MiniCPM5-2B" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><span data-zh>发布会报道口径（IT之家/36氪）：MiniCPM-o 5.5 为 35B 总参 / 约 3B 激活 MoE，支持原生全双工全模态与工具调用；官方称其为 100B 以下最强全双工全模态模型，并公布 Omni-StreamingEval 75.1、FDB v1.5 88.3、OmniLiveAct 37、τ-Voice 87.7 等厂商自测数字，未独立复现。</span><span data-en>Launch coverage (IT Home / 36Kr): MiniCPM-o 5.5 is a 35B-total / about 3B-active MoE supporting native full-duplex omni interaction and tool calling; ModelBest calls it the strongest full-duplex omni model under 100B and reports Omni-StreamingEval 75.1, FDB v1.5 88.3, OmniLiveAct 37 and τ-Voice 87.7—vendor-run figures not independently reproduced.</span><a class="fam-src" href="https://m.ithome.com/html/1046442.htm" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+      </ul>
+      <p class="fam-claims-note"><span data-zh>以上都来自厂商官方页面或官方自评基准的原文；厂商自己的横评，这里照原文转述，不当结论。</span><span data-en>The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</span></p>
+    </section>
+
+    <section class="fam-sec fam-sources">
+      <h2><span data-zh>出处</span><span data-en>Sources</span></h2>
+      <ul class="fam-src-list"><li><span data-zh>36 氪：MiniCPM-o 5.5 发布快讯（12-23）：</span><span data-en>36Kr: MiniCPM-o 5.5 launch flash (23 December): </span><a href="https://www.36kr.com/newsflashes/4124640472928258" target="_blank" rel="noopener">https://www.36kr.com/newsflashes/4124640472928258</a></li><li><span data-zh>IT之家：面壁智能 MiniCPM-o 5.5 发布报道（12-23）：</span><span data-en>IT Home: ModelBest MiniCPM-o 5.5 launch report (23 December): </span><a href="https://m.ithome.com/html/1046442.htm" target="_blank" rel="noopener">https://m.ithome.com/html/1046442.htm</a></li><li><span data-zh>MiniCPM5-2B 模型页与 README（2026-10-20 直抓 200）：</span><span data-en>MiniCPM5-2B model page &amp; README (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/openbmb/MiniCPM5-2B" target="_blank" rel="noopener">https://huggingface.co/openbmb/MiniCPM5-2B</a></li><li><span data-zh>openbmb 官方 org 模型清单（HF API 2026-10-20，100+ 仓在册）：</span><span data-en>openbmb official org model list (HF API 2026-10-20, 100+ repos listed): </span><a href="https://huggingface.co/openbmb" target="_blank" rel="noopener">https://huggingface.co/openbmb</a></li>
+      </ul>
+      <p class="fam-foot"><span data-zh>资料时间：2026-12-24 · 没实测的字段就留空，不猜。</span><span data-en>Data as of 2026-12-24 — fields we did not measure are left blank.</span></p>
+    </section>
+  </div>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
 </nav>
 </body>
 </html>
