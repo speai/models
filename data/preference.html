@@ -1,223 +1,223 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>偏好与 RLHF · 数据 · AI 模型</title>
-  <meta name="description" content="偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。" />
-  <link rel="canonical" href="https://models.specul.com/data/preference.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="偏好与 RLHF · 数据 · AI 模型" />
-  <meta property="og:url" content="https://models.specul.com/data/preference.html" />
-  <meta property="og:title" content="偏好与 RLHF · 数据 · AI 模型" />
-  <meta property="og:description" content="偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../site.css?v=1fdafe53b8d3" />
-  <link rel="stylesheet" href="../sections.css?v=12ec19223048" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"偏好与 RLHF · 数据 · AI 模型","description":"偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。","url":"https://models.specul.com/data/preference.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>偏好与 RLHF · 数据 · AI 模型</title>
+<meta content="偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。" name="description"/>
+<link href="https://models.specul.com/data/preference.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="偏好与 RLHF · 数据 · AI 模型" property="og:site_name"/>
+<meta content="https://models.specul.com/data/preference.html" property="og:url"/>
+<meta content="偏好与 RLHF · 数据 · AI 模型" property="og:title"/>
+<meta content="偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
+<link href="../sections.css?v=12ec19223048" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"偏好与 RLHF · 数据 · AI 模型","description":"偏好与 RLHF数据集索引：Anthropic HH-RLHF、UltraFeedback、Nectar、HelpSteer2、RewardBench、Stanford Human Preferences、PKU-SafeRLHF。每张卡写清许可、规模、获取方式与使用边界。","url":"https://models.specul.com/data/preference.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="https://models.specul.com/data/preference.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/data/preference.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/data/preference.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/data/preference.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
 <div class="container">
 <header class="sec-head">
-  <p class="eyebrow">Models · Data · <span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></p>
-  <h1><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></h1>
-  <p class="lede"><span data-zh>人类或模型对回答排序，用来做偏好对齐与 DPO。 这一页收 7 张卡；点进单卡看许可、规模、任务适配与使用边界。</span><span data-en>Humans or models rank answers; used for preference alignment and DPO. This page lists 7 dataset cards; open a card for licence, size, task fit and use boundaries.</span></p>
+<p class="eyebrow">Models · Data · <span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></p>
+<h1><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></h1>
+<p class="lede"><span data-zh="">人类或模型对回答排序，用来做偏好对齐与 DPO。 这一页收 7 张卡；点进单卡看许可、规模、任务适配与使用边界。</span><span data-en="">Humans or models rank answers; used for preference alignment and DPO. This page lists 7 dataset cards; open a card for licence, size, task fit and use boundaries.</span></p>
 </header>
 <div class="sec-nav"><a href="index.html">← 全部数据</a><a href="../index.html">模型站</a></div>
-<nav class="sec-nav" aria-label="数据分类" data-ui-aria-label-zh="数据分类" data-ui-aria-label-en="Dataset categories"><a href="pretrain.html"><span data-zh>预训练语料</span><span data-en>Pretraining corpora</span></a><a href="sft.html"><span data-zh>指令与 SFT</span><span data-en>Instruction &amp; SFT</span></a><a href="preference.html" aria-current="page"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></a><a href="eval.html"><span data-zh>评测集</span><span data-en>Evaluation sets</span></a><a href="rag.html"><span data-zh>RAG 文档</span><span data-en>RAG corpora</span></a><a href="multimodal.html"><span data-zh>多模态</span><span data-en>Multimodal</span></a><a href="code-domain.html"><span data-zh>代码与领域</span><span data-en>Code &amp; domain</span></a><a href="synthetic.html"><span data-zh>合成数据</span><span data-en>Synthetic data</span></a></nav>
-<h2 class="u-sr-only"><span data-zh>数据集</span><span data-en>Datasets</span></h2>
+<nav aria-label="数据分类" class="sec-nav" data-ui-aria-label-en="Dataset categories" data-ui-aria-label-zh="数据分类"><a href="pretrain.html"><span data-zh="">预训练语料</span><span data-en="">Pretraining corpora</span></a><a href="sft.html"><span data-zh="">指令与 SFT</span><span data-en="">Instruction &amp; SFT</span></a><a aria-current="page" href="preference.html"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></a><a href="eval.html"><span data-zh="">评测集</span><span data-en="">Evaluation sets</span></a><a href="rag.html"><span data-zh="">RAG 文档</span><span data-en="">RAG corpora</span></a><a href="multimodal.html"><span data-zh="">多模态</span><span data-en="">Multimodal</span></a><a href="code-domain.html"><span data-zh="">代码与领域</span><span data-en="">Code &amp; domain</span></a><a href="synthetic.html"><span data-zh="">合成数据</span><span data-en="">Synthetic data</span></a></nav>
+<h2 class="u-sr-only"><span data-zh="">数据集</span><span data-en="">Datasets</span></h2>
 <div class="sec-grid"><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="hh-rlhf.html"><span data-zh>Anthropic HH-RLHF</span><span data-en>Anthropic HH-RLHF</span></a></h3>
-  <p><span data-zh>有帮助性与无害性两组人类偏好数据，是 RLHF 早期常用的公开基线。</span><span data-en>Human preference data split into helpfulness and harmlessness; an early public baseline for RLHF.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 17 万组偏好对比</span><span data-en>About 170k preference pairs</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>MIT</span><span data-en>MIT</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>对话风格与现在的助手产品差异较大；直接拿旧偏好训新模型，可能学到过时的表达。</span><span data-en>Dialogue style differs from current assistants. Training a new model on old preferences can teach outdated phrasing.</span></p>
-  <a class="sec-link" href="hh-rlhf.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="hh-rlhf.html"><span data-zh="">Anthropic HH-RLHF</span><span data-en="">Anthropic HH-RLHF</span></a></h3>
+<p><span data-zh="">有帮助性与无害性两组人类偏好数据，是 RLHF 早期常用的公开基线。</span><span data-en="">Human preference data split into helpfulness and harmlessness; an early public baseline for RLHF.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 17 万组偏好对比</span><span data-en="">About 170k preference pairs</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT</span><span data-en="">MIT</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">对话风格与现在的助手产品差异较大；直接拿旧偏好训新模型，可能学到过时的表达。</span><span data-en="">Dialogue style differs from current assistants. Training a new model on old preferences can teach outdated phrasing.</span></p>
+<a class="sec-link" href="hh-rlhf.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="ultrafeedback.html"><span data-zh>UltraFeedback</span><span data-en>UltraFeedback</span></a></h3>
-  <p><span data-zh>用多个模型生成回答再做细粒度评分，适合做偏好对齐与 DPO 训练。</span><span data-en>Multiple models generate answers that are then fine-grained scored; useful for preference alignment and DPO.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 6.4 万条 prompt × 4 个回答</span><span data-en>About 64k prompts × 4 answers</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>MIT</span><span data-en>MIT</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>评分由模型产生，会带入评分模型的偏好；用于生产前要抽检偏差。</span><span data-en>Scores come from models and carry the scorer’s preferences. Sample for bias before production use.</span></p>
-  <a class="sec-link" href="ultrafeedback.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="ultrafeedback.html"><span data-zh="">UltraFeedback</span><span data-en="">UltraFeedback</span></a></h3>
+<p><span data-zh="">用多个模型生成回答再做细粒度评分，适合做偏好对齐与 DPO 训练。</span><span data-en="">Multiple models generate answers that are then fine-grained scored; useful for preference alignment and DPO.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 6.4 万条 prompt × 4 个回答</span><span data-en="">About 64k prompts × 4 answers</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT</span><span data-en="">MIT</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">评分由模型产生，会带入评分模型的偏好；用于生产前要抽检偏差。</span><span data-en="">Scores come from models and carry the scorer’s preferences. Sample for bias before production use.</span></p>
+<a class="sec-link" href="ultrafeedback.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="nectar.html"><span data-zh>Nectar</span><span data-en>Nectar</span></a></h3>
-  <p><span data-zh>GPT-4 对多个模型回答做 7 档排序，适合研究排序式偏好学习。</span><span data-en>GPT-4 ranks seven model answers on a seven-point scale; useful for studying ranked preference learning.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 18.3 万条 prompt，每组 7 个回答</span><span data-en>About 183k prompts, 7 answers each</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>MIT</span><span data-en>MIT</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>排序由单一模型完成，存在位置偏差与风格偏好；不要当作人类真值。</span><span data-en>Ranking is done by one model, with position and style bias. Do not treat it as human ground truth.</span></p>
-  <a class="sec-link" href="nectar.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="nectar.html"><span data-zh="">Nectar</span><span data-en="">Nectar</span></a></h3>
+<p><span data-zh="">GPT-4 对多个模型回答做 7 档排序，适合研究排序式偏好学习。</span><span data-en="">GPT-4 ranks seven model answers on a seven-point scale; useful for studying ranked preference learning.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 18.3 万条 prompt，每组 7 个回答</span><span data-en="">About 183k prompts, 7 answers each</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT</span><span data-en="">MIT</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">排序由单一模型完成，存在位置偏差与风格偏好；不要当作人类真值。</span><span data-en="">Ranking is done by one model, with position and style bias. Do not treat it as human ground truth.</span></p>
+<a class="sec-link" href="nectar.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="helpsteer2.html"><span data-zh>HelpSteer2</span><span data-en>HelpSteer2</span></a></h3>
-  <p><span data-zh>多维度人工标注（帮助性、正确性、连贯性、复杂度、冗长度），适合训练可解释的奖励模型。</span><span data-en>Multi-aspect human annotations (helpfulness, correctness, coherence, complexity, verbosity), useful for interpretable reward models.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 2.1 万条偏好样本</span><span data-en>About 21k preference samples</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC-BY-4.0</span><span data-en>CC-BY-4.0</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>Hugging Face 直接下载</span><span data-en>Hugging Face direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>标注者与提示分布偏英文、偏通用助手；不能直接代表中文或行业偏好。</span><span data-en>Annotators and prompts skew English and general-assistant use. It does not directly represent Chinese or industry preferences.</span></p>
-  <a class="sec-link" href="helpsteer2.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="helpsteer2.html"><span data-zh="">HelpSteer2</span><span data-en="">HelpSteer2</span></a></h3>
+<p><span data-zh="">多维度人工标注（帮助性、正确性、连贯性、复杂度、冗长度），适合训练可解释的奖励模型。</span><span data-en="">Multi-aspect human annotations (helpfulness, correctness, coherence, complexity, verbosity), useful for interpretable reward models.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 2.1 万条偏好样本</span><span data-en="">About 21k preference samples</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">CC-BY-4.0</span><span data-en="">CC-BY-4.0</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">Hugging Face 直接下载</span><span data-en="">Hugging Face direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">标注者与提示分布偏英文、偏通用助手；不能直接代表中文或行业偏好。</span><span data-en="">Annotators and prompts skew English and general-assistant use. It does not directly represent Chinese or industry preferences.</span></p>
+<a class="sec-link" href="helpsteer2.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="reward-bench.html"><span data-zh>RewardBench</span><span data-en>RewardBench</span></a></h3>
-  <p><span data-zh>覆盖聊天、推理、安全等子集的偏好对，专门用来测奖励模型而不是生成模型。</span><span data-en>Preference pairs across chat, reasoning and safety subsets, designed to evaluate reward models rather than generators.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>数千条偏好对</span><span data-en>Several thousand preference pairs</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>MIT</span><span data-en>MIT</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>Hugging Face 直接下载</span><span data-en>Hugging Face direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>题集规模不大，子集间难度差异明显；分数高不等于下游 DPO 一定好。</span><span data-en>The set is small and subset difficulty varies. A high score does not guarantee better downstream DPO.</span></p>
-  <a class="sec-link" href="reward-bench.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="reward-bench.html"><span data-zh="">RewardBench</span><span data-en="">RewardBench</span></a></h3>
+<p><span data-zh="">覆盖聊天、推理、安全等子集的偏好对，专门用来测奖励模型而不是生成模型。</span><span data-en="">Preference pairs across chat, reasoning and safety subsets, designed to evaluate reward models rather than generators.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">数千条偏好对</span><span data-en="">Several thousand preference pairs</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">MIT</span><span data-en="">MIT</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">Hugging Face 直接下载</span><span data-en="">Hugging Face direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">题集规模不大，子集间难度差异明显；分数高不等于下游 DPO 一定好。</span><span data-en="">The set is small and subset difficulty varies. A high score does not guarantee better downstream DPO.</span></p>
+<a class="sec-link" href="reward-bench.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="shp.html"><span data-zh>Stanford Human Preferences</span><span data-en>Stanford Human Preferences</span></a></h3>
-  <p><span data-zh>来自 18 个 Reddit 社区的真实人类投票，话题分布广，附子社区来源。</span><span data-en>Real human votes from 18 Reddit communities with broad topic coverage and per-subreddit provenance.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 38.5 万组偏好对</span><span data-en>About 385K preference pairs</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC BY-SA 4.0（数据卡）</span><span data-en>CC BY-SA 4.0 (card)</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>偏好反映 Reddit 社区口味，不等于通用质量；不同主题的评分噪声差异大。</span><span data-en>Preferences reflect Reddit tastes, not universal quality; scoring noise varies strongly by topic.</span></p>
-  <a class="sec-link" href="shp.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="shp.html"><span data-zh="">Stanford Human Preferences</span><span data-en="">Stanford Human Preferences</span></a></h3>
+<p><span data-zh="">来自 18 个 Reddit 社区的真实人类投票，话题分布广，附子社区来源。</span><span data-en="">Real human votes from 18 Reddit communities with broad topic coverage and per-subreddit provenance.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 38.5 万组偏好对</span><span data-en="">About 385K preference pairs</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">CC BY-SA 4.0（数据卡）</span><span data-en="">CC BY-SA 4.0 (card)</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">偏好反映 Reddit 社区口味，不等于通用质量；不同主题的评分噪声差异大。</span><span data-en="">Preferences reflect Reddit tastes, not universal quality; scoring noise varies strongly by topic.</span></p>
+<a class="sec-link" href="shp.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article><article class="sec-card">
-  <div class="sec-card-top"><span class="sec-tag"><span data-zh>偏好与 RLHF</span><span data-en>Preference &amp; RLHF</span></span></div>
-  <h3><a href="pku-safrlhf.html"><span data-zh>PKU-SafeRLHF</span><span data-en>PKU-SafeRLHF</span></a></h3>
-  <p><span data-zh>每条问答附有用性与无害性两类偏好标注，可用于安全奖励模型训练。</span><span data-en>Each exchange carries helpfulness and harmlessness preference labels usable for safety reward models.</span></p>
-  <dl class="sec-facts">
-    <div><dt><span data-zh>规模</span><span data-en>Size</span></dt><dd><span data-zh>约 33 万条安全偏好数据</span><span data-en>About 330K safety preference records</span></dd></div>
-    <div><dt><span data-zh>许可</span><span data-en>Licence</span></dt><dd><span data-zh>CC BY-NC 4.0（数据卡）</span><span data-en>CC BY-NC 4.0 (card)</span></dd></div>
-    <div><dt><span data-zh>获取</span><span data-en>Access</span></dt><dd><span data-zh>直接下载</span><span data-en>Direct download</span></dd></div>
-  </dl>
-  <p class="sec-caveat"><span data-zh>安全定义来自标注团队，覆盖的是特定恶意提示类型；不能替代你自己的红队测试。</span><span data-en>Its safety definition comes from one annotation team and specific harmful prompts; not a substitute for your own red teaming.</span></p>
-  <a class="sec-link" href="pku-safrlhf.html"><span data-zh>看数据卡 →</span><span data-en>Open dataset card →</span></a>
+<div class="sec-card-top"><span class="sec-tag"><span data-zh="">偏好与 RLHF</span><span data-en="">Preference &amp; RLHF</span></span></div>
+<h3><a href="pku-safrlhf.html"><span data-zh="">PKU-SafeRLHF</span><span data-en="">PKU-SafeRLHF</span></a></h3>
+<p><span data-zh="">每条问答附有用性与无害性两类偏好标注，可用于安全奖励模型训练。</span><span data-en="">Each exchange carries helpfulness and harmlessness preference labels usable for safety reward models.</span></p>
+<dl class="sec-facts">
+<div><dt><span data-zh="">规模</span><span data-en="">Size</span></dt><dd><span data-zh="">约 33 万条安全偏好数据</span><span data-en="">About 330K safety preference records</span></dd></div>
+<div><dt><span data-zh="">许可</span><span data-en="">Licence</span></dt><dd><span data-zh="">CC BY-NC 4.0（数据卡）</span><span data-en="">CC BY-NC 4.0 (card)</span></dd></div>
+<div><dt><span data-zh="">获取</span><span data-en="">Access</span></dt><dd><span data-zh="">直接下载</span><span data-en="">Direct download</span></dd></div>
+</dl>
+<p class="sec-caveat"><span data-zh="">安全定义来自标注团队，覆盖的是特定恶意提示类型；不能替代你自己的红队测试。</span><span data-en="">Its safety definition comes from one annotation team and specific harmful prompts; not a substitute for your own red teaming.</span></p>
+<a class="sec-link" href="pku-safrlhf.html"><span data-zh="">看数据卡 →</span><span data-en="">Open dataset card →</span></a>
 </article></div>
 </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>
