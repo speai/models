@@ -421,4 +421,18 @@
   <url><loc>https://models.specul.com/en/families/nanbeige/</loc></url>
   <url><loc>https://models.specul.com/en/families/sensenova/</loc></url>
   <url><loc>https://models.specul.com/en/families/zyphra/</loc></url>
+  <url><loc>https://models.specul.com/en/data/guides/license-commercial.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/data/guides/rag-corpus.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/data/guides/read-dataset-card.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/data/guides/sft-data-mix.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/data/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/evals/guides/agent-eval.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/evals/guides/eval-contamination.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/evals/guides/multimodal-eval.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/evals/guides/read-leaderboard.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/families/agent-venus/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/families/llm-jp/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/license.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/families/agent-venus/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/families/llm-jp/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
 </urlset>
