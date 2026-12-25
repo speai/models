@@ -124,7 +124,7 @@
 <section class="fam-sec" id="guide-section-4">
 <h2>Cost math: composition, not unit prices</h2>
 <p>Allocated hardware cost per token equals included hardware cost divided by actual tokens produced in the same period. Define input/output, caching, idle time, failed retries and service volume; theoretical peak throughput is not delivered output.</p>
-<p>A capacity budget estimates memory under assumptions, not hourly production. Observe throughput only in your own authorized fixed-task environment; this site ran no model benchmark and stores no prices. Record cost components with the <a href="https://tools.specul.com/en/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>.</p>
+<p>A capacity budget estimates memory under assumptions, not hourly production. Observe throughput only in your own authorized fixed-task environment; this site ran no model benchmark and stores no prices. Record cost components with the <a href="https://tools.specul.com/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>.</p>
 </section>
 <section class="fam-sec" id="guide-section-5">
 <h2>How this fits the rest of the site</h2>
@@ -141,7 +141,7 @@
 <p>Assume a 10 GiB available budget and 6 GiB of weights. With assumed cache use of 2 GiB and runtime use of 1 GiB, the estimate is 9 GiB, leaving 1 GiB headroom. Cache/runtime figures are exercise assumptions; actual use depends on model, precision, context and concurrency.</p>
 <p>Check file size, runtime support and available memory. Start with short input, record use, then increase context. If cache exceeds budget, assess shorter input, different concurrency or other tiers. Check runtime documentation for offload support.</p>
 <p>Capacity does not predict speed or establish quality. Compare equal tasks for latency, errors and usage. This example makes no performance guarantee or purchase recommendation.</p>
-<p>Continue to the <a href="https://tools.specul.com/en/mcp/guides/playbook-local-model.html" rel="noopener" target="_blank">local-model workflow</a>, or revisit <a href="https://learn.specul.com/en/term/%E9%87%8F%E5%8C%96/" rel="noopener" target="_blank">quantization</a> to separate bit width from quality.</p>
+<p>Continue to the <a href="https://tools.specul.com/mcp/guides/playbook-local-model.html" rel="noopener" target="_blank">local-model workflow</a>, or revisit <a href="https://learn.specul.com/en/term/%E9%87%8F%E5%8C%96/" rel="noopener" target="_blank">quantization</a> to separate bit width from quality.</p>
 </section>
 <section class="fam-sec capacity-workbench" id="capacity-workbench"><h2>Context and concurrency: capacity budget</h2><p>A simplified budget for standard full-attention MHA/GQA decoders. It does not inspect hardware, download models or predict speed. Inputs are assumptions to check; resident weights are not download-file size.</p>
 <label>Architecture scope<select id="capacity-architecture"><option value="unknown">Unconfirmed / MLA, hybrid, sliding-window or other</option><option value="standard">Checked: standard MHA/GQA, identical layers</option></select></label>
@@ -152,12 +152,12 @@
 <p aria-live="polite" id="capacity-result" role="status">Fill inputs and confirm the scope to calculate.</p><div class="capacity-actions"><button id="capacity-example" type="button">Load fictional example</button><button id="capacity-export" type="button">Download assumptions JSON</button><button id="capacity-reset" type="button">Clear</button></div>
 <details><summary>GB and GiB conversion (units only)</summary><label>File size / decimal GB<input id="capacity-file-gb" inputmode="decimal" min="0" step="any" type="number"/></label><p aria-live="polite" id="capacity-unit-result">1 GB = 1,000,000,000 bytes; 1 GiB = 1,073,741,824 bytes.</p><p>The conversion is not copied into resident weights: loaded layout, precision conversion and runtime allocation may differ.</p></details>
 <noscript><p>Without JavaScript, use the formula above. Fictional example: L=32, Hkv=8, D=128, B=2, C=4096, N=1 gives 0.5 GiB KV; N=4 gives 2 GiB. Weights 6 + KV 2 + reserve 1 = 9 GiB, leaving 1 GiB of a 10 GiB budget. This does not establish that it runs.</p></noscript>
-<p>Missing overhead, wrong residency estimates, multi-device allocation, prefix sharing, paging and multimodal encoders can change the result. This formula is not universal: MLA, hybrid state-space models and differing per-layer caches need separate calculations.</p><p><a href="https://huggingface.co/docs/transformers/cache_explanation">Transformers: cache tensors</a> · <a href="https://docs.vllm.ai/en/latest/configuration/conserving_memory/">vLLM: memory controls</a> · <a href="https://tools.specul.com/en/mcp/guides/failure-library.html#memory">Memory troubleshooting</a></p><script defer="" src="/capacity-calculator.js?v=4fe460bf9b9e"></script></section>
+<p>Missing overhead, wrong residency estimates, multi-device allocation, prefix sharing, paging and multimodal encoders can change the result. This formula is not universal: MLA, hybrid state-space models and differing per-layer caches need separate calculations.</p><p><a href="https://huggingface.co/docs/transformers/cache_explanation">Transformers: cache tensors</a> · <a href="https://docs.vllm.ai/en/latest/configuration/conserving_memory/">vLLM: memory controls</a> · <a href="https://tools.specul.com/mcp/guides/failure-library.html#memory">Memory troubleshooting</a></p><script defer="" src="/capacity-calculator.js?v=4fe460bf9b9e"></script></section>
 <nav aria-label="Next steps" class="fam-sec">
 <h2>What to do next</h2>
 <ul><li><a href="/en/guides/task-models.html">Distinguish task models by input and output</a></li>
 <li><a href="https://learn.specul.com/en/guide/%E6%80%8E%E4%B9%88%E9%AA%8C%E8%AF%81%20AI%20%E7%9A%84%E8%BE%93%E5%87%BA/">Verify evidence for the output</a></li>
-<li><a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
+<li><a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
 </nav>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>

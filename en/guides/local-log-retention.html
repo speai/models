@@ -168,7 +168,7 @@
 </section>
 <section class="fam-sec" id="guide-section-7">
 <h2>The capacity and cost side-effect</h2>
-<p>Logs consume disk, not the memory budget the capacity workbench calculates. Keep the two bills in separate columns.<br/>- Estimate growth yourself as daily writes times retention days; this site publishes no generic figure.<br/>- Task-memory assumptions, fields and units are entered in the workbench: <a href="https://models.specul.com/en/guides/gpu-cost-math.html#capacity-workbench" rel="noopener" target="_blank">context and concurrency budget</a>.<br/>- Record cost components with the <a href="https://tools.specul.com/en/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>; storage and backup are separate lines inside it.<br/>- The workbench's KV formula covers only standard full-attention MHA/GQA decoders with identical layers and has no derivation link to log retention. MLA, hybrid and sliding-window designs need separate arithmetic, and disk is not in that formula at all.</p>
+<p>Logs consume disk, not the memory budget the capacity workbench calculates. Keep the two bills in separate columns.<br/>- Estimate growth yourself as daily writes times retention days; this site publishes no generic figure.<br/>- Task-memory assumptions, fields and units are entered in the workbench: <a href="https://models.specul.com/en/guides/gpu-cost-math.html#capacity-workbench" rel="noopener" target="_blank">context and concurrency budget</a>.<br/>- Record cost components with the <a href="https://tools.specul.com/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>; storage and backup are separate lines inside it.<br/>- The workbench's KV formula covers only standard full-attention MHA/GQA decoders with identical layers and has no derivation link to log retention. MLA, hybrid and sliding-window designs need separate arithmetic, and disk is not in that formula at all.</p>
 </section>
 <section class="fam-sec" id="guide-section-8">
 <h2>What this does and does not establish</h2>
@@ -179,7 +179,7 @@
 <li>No ranking of "which deployment is more private", and no calling a particular runner safer.</li>
 <li>Fields not checked stay blank; local convention is not used to fill them in as facts.</li>
 </ul>
-<p>Result checks and troubleshooting entry points: the <a href="https://tools.specul.com/en/mcp/guides/selftest-20.html" rel="noopener" target="_blank">20-item self-test</a> and <a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom" rel="noopener" target="_blank">troubleshooting by symptom</a>.</p>
+<p>Result checks and troubleshooting entry points: the <a href="https://tools.specul.com/mcp/guides/selftest-20.html" rel="noopener" target="_blank">20-item self-test</a> and <a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom" rel="noopener" target="_blank">troubleshooting by symptom</a>.</p>
 </section>
 <section class="fam-sec" id="guide-section-9">
 <h2>How this differs from the Learn site</h2>
@@ -191,7 +191,7 @@
 <h2>What to do next</h2>
 <ul><li><a href="/en/guides/gpu-cost-math.html#capacity-workbench">Budget context and concurrency</a></li>
 <li><a href="https://learn.specul.com/en/guide/%E6%80%8E%E4%B9%88%E9%AA%8C%E8%AF%81%20AI%20%E7%9A%84%E8%BE%93%E5%87%BA/">Verify evidence for the output</a></li>
-<li><a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
+<li><a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
 </nav>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
