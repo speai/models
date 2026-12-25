@@ -1,235 +1,227 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>千问 Qwen 家族 · 开放权重谱系</title>
-  <meta name="description" content="千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" />
-  <link rel="canonical" href="https://models.specul.com/families/qwen/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="千问 Qwen 家族 · 开放权重谱系" />
-  <meta property="og:url" content="https://models.specul.com/families/qwen/" />
-  <meta property="og:title" content="千问 Qwen 家族 · 开放权重谱系" />
-  <meta property="og:description" content="千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" />
-  <meta property="og:image" content="https://specul.com/home-shots/og-home.jpg?v=20261123d" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../../site.css?v=1fdafe53b8d3" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"千问 Qwen 家族谱系卡","description":"千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。","url":"https://models.specul.com/families/qwen/","dateModified":"2026-12-24"}</script>
-<link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>千问 Qwen 家族 · 开放权重谱系</title>
+<meta content="千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" name="description"/>
+<link href="https://models.specul.com/families/qwen/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="千问 Qwen 家族 · 开放权重谱系" property="og:site_name"/>
+<meta content="https://models.specul.com/families/qwen/" property="og:url"/>
+<meta content="千问 Qwen 家族 · 开放权重谱系" property="og:title"/>
+<meta content="千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。" property="og:description"/>
+<meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"千问 Qwen 家族谱系卡","description":"千问 Qwen（阿里巴巴 · 通义千问）的家族谱系卡：当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）、代次沿革、尺寸档、许可与官方能力声明，全部带官方出处。资料更新到 2026-12-24。","url":"https://models.specul.com/families/qwen/","dateModified":"2026-12-24"}</script>
+<link href="https://models.specul.com/families/qwen/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/families/qwen/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/families/qwen/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/families/qwen/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
-  <div class="container">
-    <nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh>全部家族</span><span data-en>All families</span></a></nav>
-    <header class="page-head">
-      <p class="eyebrow"><span data-zh>阿里巴巴 · 通义千问</span><span data-en>Alibaba · Qwen</span>　·　<span data-zh>当前代</span><span data-en>current generation</span> <span data-zh>Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）</span><span data-en>Qwen4 (Max closed flagship + 35B-A3B open weights)</span>（2026-12）</p>
-      <h1><span data-zh>千问 Qwen</span><span data-en>Qwen</span><span class="sub"><span data-zh>模型家族谱系卡</span><span data-en>model family lineage card</span></span></h1>
-      <p class="lede"><span data-zh>中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。</span><span data-en>One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</span></p>
-      <p class="fam-onsite"><span data-zh>这里也有这个家族的量化对比：</span><span data-en>This site covers this family's quantisations: </span><a href="../series/qwen3-8/"><span data-zh>千问 3.8</span><span data-en>Qwen3.8</span></a></p>
-    </header>
-
-    <section class="fam-sec cn-sec">
-      <h2><span data-zh>中文生态</span><span data-en>China availability</span> <small><span data-zh>国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en>domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
-      <ul class="fam-claims cn-rows">
-        <li><b><span data-zh>出品属地</span><span data-en>Origin</span></b>　<span data-zh>国产</span><span data-en>domestic</span>　<span data-zh>出品方为阿里巴巴 · 通义千问（杭州）。</span><span data-en>Made by Alibaba Qwen (Hangzhou).</span></li>
-        <li><b><span data-zh>国内下载</span><span data-en>Direct access</span></b>　<span data-zh>国内可直连</span><span data-en>direct OK</span>　<span data-zh>ModelScope 有 Qwen 官方组织镜像（2026-10-20 实测 200）；Hugging Face 直连不可达。</span><span data-en>Official Qwen org mirror on ModelScope (measured 200 on 2026-10-20); Hugging Face direct unreachable.</span>　·　<a href="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>国内镜像入口</span><span data-en>domestic mirror</span></a></li>
-        <li><b><span data-zh>备案状态</span><span data-en>CAC filing</span></b>　<span data-zh>已备案</span><span data-en>Filed</span>：<code>ZheJiang-TongYiQianWen-20230901</code>　<span data-zh>公示名称</span><span data-en>listed as</span><span lang="zh-CN" data-source-name>「通义千问大模型」</span>　·　<span data-zh>备案时间</span><span data-en>filed</span> 2023-09-12　·　<span data-zh>首批第 11 行。</span><span data-en>Row 11 of the first batch.</span></li>
-      </ul>
-      <p class="fam-claims-note"><span data-zh>备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en>Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
-      <ul class="fam-src-list cn-srcs"><li><span data-zh>网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en>CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" target="_blank" rel="noopener">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li><li><span data-zh>ModelScope 官方组织镜像（2026-10-20 实测 200）：</span><span data-en>ModelScope official-org mirror (200 verified on 2026-10-20): </span><a href="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B" target="_blank" rel="noopener">https://www.modelscope.cn/models/Qwen/Qwen3.8-27B</a></li></ul>
-    </section>
-
-    <section class="fam-sec fam-fit">
-      <h2><span data-zh>适合什么 / 不适合什么</span><span data-en>What it fits / what it does not</span></h2>
-      <div class="fam-fit-grid">
-        <article>
-          <h3><span data-zh>适合先看</span><span data-en>Start here if</span></h3>
-          <p><span data-zh>中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。</span><span data-en>One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</span></p>
-        </article>
-        <article>
-          <h3><span data-zh>别先选</span><span data-en>Rule it out first if</span></h3>
-          <p>要跑最大档（大杯 180B–2.4T：MoE 巨杯，需服务器级显存），显存和预算先按这一档估；小机器别拿最小档的体验代替。 许可含“other（Flash-Next 规格的许可以发布页为准）”，商用或再分发前先读原文；本页不替你判断。</p>
-        </article>
-      </div>
-      <p class="fam-fit-next"><span data-zh>下一步：</span><span data-en>Next: </span><a href="https://tools.specul.com/finder/"><span data-zh>按任务筛 3 个候选</span><span data-en>narrow to three candidates</span></a> · <a href="https://models.specul.com/license.html"><span data-zh>查许可证</span><span data-en>check the licence</span></a> · <a href="https://tools.specul.com/guides/"><span data-zh>看任务手册</span><span data-en>open task playbooks</span></a></p>
-    </section>
-
-    <section class="fam-sec">
-      <h2><span data-zh>代次</span><span data-en>Generations</span></h2>
-      <ul class="fam-gens">
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Qwen4-35B-A3B</span><span data-en>Qwen4-35B-A3B</span></b><span class="fam-gen-date">2026-12</span></div>
-          <p><span data-zh>2026-12-04 开源：Qwen4 架构首款中小尺寸开放权重模型；35B 总参（激活 3B）+ 20B n-gram embedding + 2B MTP；256 专家（8 路由 + 1 共享）；混合线性注意力与稀疏注意力，原生 1,048,576 token 上下文；原生多模态（视觉编码器，支持长视频输入）；Apache-2.0。</span><span data-en>Open-sourced 4 December 2026: the first small-to-mid open-weight model on the Qwen4 architecture; 35B total (3B active) plus 20B n-gram embedding and 2B MTP; 256 experts (8 routed + 1 shared); hybrid linear and sparse attention with a native 1,048,576-token context; natively multimodal (vision encoder, long-video input); Apache-2.0.</span></p>
-          <a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Qwen4-Max</span><span data-en>Qwen4-Max</span></b><span class="fam-gen-date">2026-11</span></div>
-          <p><span data-zh>2026-11-16 发布：2.4T 总参、单 token 激活 71B、原生视觉、1M 上下文；闭源 API 旗舰，Qwen4 系列较小模型将陆续开放权重。</span><span data-en>Released 2026-11-16: 2.4T total parameters, 71B active per token, native vision and 1M context; the closed-API flagship, with smaller Qwen4 models promised as open weights.</span></p>
-          <a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Qwen3.8</span><span data-en>Qwen3.8</span></b><span class="fam-gen-date">2026-08</span></div>
-          <p><span data-zh>当前代。27B 密集 + 2.4T-A95B MoE + Flash-Next（180B MoE）三线；27B 密集版是本地部署圈热度最高的一档。</span><span data-en>Current generation. Three lines: 27B dense, 2.4T-A95B MoE, and Flash-Next (180B MoE). The 27B dense build is the most talked-about for local deployment.</span></p>
-          <a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Qwen3.5</span><span data-en>Qwen3.5</span></b><span class="fam-gen-date">2026</span></div>
-          <p><span data-zh>上一代的架构基础——官方 Qwen3.8 README 原文：「Built on the architectural foundation of Qwen3.5」。</span><span data-en>Architectural foundation of the previous generation — the official Qwen3.8 README states: &quot;Built on the architectural foundation of Qwen3.5&quot;.</span></p>
-          <a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-        <li class="fam-gen">
-          <div class="fam-gen-head"><b><span data-zh>Qwen3</span><span data-en>Qwen3</span></b><span class="fam-gen-date">2025-04</span></div>
-          <p><span data-zh>更早一代的主力，0.6B 到 235B-A22B 全尺寸覆盖，apache-2.0 与混合思考模式从这一代立住。</span><span data-en>Earlier flagship generation, spanning 0.6B to 235B-A22B; Apache-2.0 licensing and hybrid thinking modes were established here.</span></p>
-          <a class="fam-src" href="https://huggingface.co/Qwen/Qwen3-32B" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
-        </li>
-      </ul>
-    </section>
-
-
-    <section class="fam-sec">
-      <h2><span data-zh>尺寸档</span><span data-en>Size tiers</span></h2>
-      <ul class="fam-tiers"><li><span data-zh>闭源 Max 2.4T：Qwen4-Max，激活 71B，1M 上下文（API 旗舰）</span><span data-en>Closed Max 2.4T: Qwen4-Max, 71B active, 1M context (API flagship)</span></li><li><span data-zh>小杯 0.6B–9B：端侧、轻量、CPU 可跑</span><span data-en>Small 0.6B-9B: on-device, lightweight, CPU-capable</span></li><li><span data-zh>中杯 14B–35B：本地部署主力（Qwen4-35B-A3B 总参 35B / 激活 3B，另有 Qwen3.8-27B 密集）</span><span data-en>Medium 14B-35B: the local-deployment workhorse (Qwen4-35B-A3B at 35B total / 3B active, plus Qwen3.8-27B dense)</span></li><li><span data-zh>大杯 180B–2.4T：MoE 巨杯，需服务器级显存</span><span data-en>Large 180B-2.4T: MoE flagships needing server-class VRAM</span></li></ul>
-    </section>
-
-    <section class="fam-sec">
-      <h2><span data-zh>许可</span><span data-en>Licences</span></h2>
-      <ul class="fam-lics"><li><a class="lic lic-loose" href="https://huggingface.co/search?license=apache-2.0" target="_blank" rel="noopener">apache-2.0</a><span class="fam-lic-txt"><span data-zh>Apache-2.0（Qwen4-35B-A3B、Qwen3.8-27B 等主力规格）</span><span data-en>Apache-2.0 (Qwen4-35B-A3B, Qwen3.8-27B and other mainline builds)</span></span> <a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener"><span data-zh>许可原文 ↗</span><span data-en>licence text ↗</span></a></li><li><a class="lic lic-tight" href="https://huggingface.co/search?license=other" target="_blank" rel="noopener">other</a><span class="fam-lic-txt"><span data-zh>other（Flash-Next 规格的许可以发布页为准）</span><span data-en>other (Flash-Next builds: see the release page)</span></span> <a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" target="_blank" rel="noopener"><span data-zh>许可原文 ↗</span><span data-en>licence text ↗</span></a></li></ul>
-    </section>
-
-    <section class="fam-sec">
-      <h2><span data-zh>官方能力声明（带出处）</span><span data-en>Official capability claims (with sources)</span></h2>
-      <ul class="fam-claims">
-        <li><span data-zh>阿里巴巴集团新闻稿：Qwen4-Max 总参数 2.4 万亿，每个 token 仅激活 710 亿参数，较 Qwen3.8-Max 少 25%；支持 100 万 token 上下文与原生视觉。</span><span data-en>Alibaba Group release: Qwen4-Max has 2.4T total parameters and activates only 71B per token, 25% fewer than Qwen3.8-Max; it supports a 1M-token context and native vision.</span><a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>官方称 Qwen4-Max 在 Code Arena 位列第六，并在 Work360 上整体优于 Qwen3.8-Max；高强度推理模式下 token 用量减少 35%（均为厂商口径，未独立复现）。</span><span data-en>The vendor says Qwen4-Max ranks sixth on Code Arena and beats Qwen3.8-Max overall on Work360, using 35% fewer tokens in high-effort reasoning (vendor-reported, not independently reproduced).</span><a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>官方 README：Qwen3.8-27B 是原生视觉-语言模型（「a native vision-language model that understands images and videos」），支持从 STEM 图表到小时级视频的理解。</span><span data-en>Official README: Qwen3.8-27B is &quot;a native vision-language model that understands images and videos&quot;, covering STEM diagrams up to hour-long video.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>官方 README：思考模式默认开启、可按请求关闭，推理深度用 reasoning_effort 调节（主语是托管版；权重版字段以本页配置为准）。</span><span data-en>Official README: thinking mode is on by default and can be disabled per request, with reasoning depth tuned via reasoning_effort (stated for the hosted version).</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>官方 README 提到的托管版「1M context length by default」是云端服务声明，不直接等于权重版上限；权重版上下文以 config 字段为准。</span><span data-en>The README&#39;s &quot;1M context length by default&quot; is a statement about the hosted service, not automatically the weights build; check config for the weights.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>官方模型卡：Qwen4-35B-A3B 为 35B 总参（每 token 激活 3B），另含 20B n-gram embedding 与 2B MTP 模块；256 个专家（8 路由 + 1 共享）；混合线性注意力与稀疏注意力，原生 1,048,576 token 上下文；带视觉编码器的原生多模态模型，Apache-2.0 开放权重。</span><span data-en>Official model card: Qwen4-35B-A3B has 35B total parameters with 3B activated per token, plus a 20B n-gram embedding table and a 2B MTP module; 256 experts (8 routed + 1 shared); hybrid linear and sparse attention with a native 1,048,576-token context; natively multimodal with a vision encoder; Apache-2.0 open weights.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-        <li><span data-zh>Apple 新闻室（12-16）：Apple 智能首批功能面向中国大陆用户上线，阿里巴巴通义千问（Qwen）为 Apple 基础模型提供支持，驱动 Siri、写作工具、通知摘要与视觉智能；视觉智能的图像搜索由百度提供。</span><span data-en>Apple Newsroom (16 December): the first Apple Intelligence features launched for users in China mainland; Alibaba’s Qwen supports the Apple foundation models behind Siri, Writing Tools, notification summaries and Visual Intelligence, with Baidu providing Visual Intelligence image search.</span><a class="fam-src" href="https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
-      </ul>
-      <p class="fam-claims-note"><span data-zh>以上都来自厂商官方页面或官方自评基准的原文；厂商自己的横评，这里照原文转述，不当结论。</span><span data-en>The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</span></p>
-    </section>
-
-    <section class="fam-sec fam-sources">
-      <h2><span data-zh>出处</span><span data-en>Sources</span></h2>
-      <ul class="fam-src-list"><li><span data-zh>Apple 新闻室：Apple 智能首批功能在中国大陆上线（12-16）：</span><span data-en>Apple Newsroom: Apple Intelligence features available in China mainland (16 December): </span><a href="https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/" target="_blank" rel="noopener">https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/</a></li><li><span data-zh>Qwen4-35B-A3B 官方模型卡（HF，2026-12-22 直抓 200：35B / 3B 激活、1M 上下文、Apache-2.0）：</span><span data-en>Qwen4-35B-A3B official model card (HF, direct fetch 200 on 2026-12-22: 35B / 3B active, 1M context, Apache-2.0): </span><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li><li><span data-zh>Qwen3.8-27B 模型页（2026-10-20 直抓 200）：</span><span data-en>Qwen3.8-27B model page (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen3.8-27B</a></li><li><span data-zh>Qwen3.8-Flash-Next 模型页（2026-10-20 直抓 200）：</span><span data-en>Qwen3.8-Flash-Next model page (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen3.8-Flash-Next</a></li><li><span data-zh>Qwen3-32B 模型页（代次核验，2026-10-20 直抓 200）：</span><span data-en>Qwen3-32B model page (generation check, direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3-32B" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen3-32B</a></li><li><span data-zh>Alibaba Group · Alibaba Unveils Qwen4-Max（2026-11-16 官方新闻稿）：</span><span data-en>Alibaba Group · Alibaba Unveils Qwen4-Max (official release, 2026-11-16): </span><a href="https://www.alibabagroup.com/en-US/document-2060139246777270272" target="_blank" rel="noopener">https://www.alibabagroup.com/en-US/document-2060139246777270272</a></li><li><span data-zh>Qwen 官方博客 · Qwen4-Max: Your New Teammate Has Arrived（2026-11-16）：</span><span data-en>Qwen official blog · Qwen4-Max: Your New Teammate Has Arrived (2026-11-16): </span><a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">https://qwen.ai/blog?id=qwen4-max</a></li><li><span data-zh>QwenCloud · Qwen4-Max 模型页（2026-11-16 更新）：</span><span data-en>QwenCloud · Qwen4-Max model page (updated 2026-11-16): </span><a href="https://www.qwencloud.com/models/qwen4-max?region=ap-southeast-1" target="_blank" rel="noopener">https://www.qwencloud.com/models/qwen4-max?region=ap-southeast-1</a></li>
-      </ul>
-      <p class="fam-foot"><span data-zh>资料时间：2026-12-24 · 没实测的字段就留空，不猜。</span><span data-en>Data as of 2026-12-24 — fields we did not measure are left blank.</span></p>
-    </section>
-  </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container">
+<nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh="">全部家族</span><span data-en="">All families</span></a></nav>
+<header class="page-head">
+<p class="eyebrow"><span data-zh="">阿里巴巴 · 通义千问</span><span data-en="">Alibaba · Qwen</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）</span><span data-en="">Qwen4 (Max closed flagship + 35B-A3B open weights)</span>（2026-12）</p>
+<h1><span data-zh="">千问 Qwen</span><span data-en="">Qwen</span><span class="sub"><span data-zh="">模型家族谱系卡</span><span data-en="">model family lineage card</span></span></h1>
+<p class="lede"><span data-zh="">中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。</span><span data-en="">One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</span></p>
+<p class="fam-onsite"><span data-zh="">这里也有这个家族的量化对比：</span><span data-en="">This site covers this family's quantisations: </span><a href="../series/qwen3-8/"><span data-zh="">千问 3.8</span><span data-en="">Qwen3.8</span></a></p>
+</header>
+<section class="fam-sec cn-sec">
+<h2><span data-zh="">中文生态</span><span data-en="">China availability</span> <small><span data-zh="">国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en="">domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
+<ul class="fam-claims cn-rows">
+<li><b><span data-zh="">出品属地</span><span data-en="">Origin</span></b>　<span data-zh="">国产</span><span data-en="">domestic</span>　<span data-zh="">出品方为阿里巴巴 · 通义千问（杭州）。</span><span data-en="">Made by Alibaba Qwen (Hangzhou).</span></li>
+<li><b><span data-zh="">国内下载</span><span data-en="">Direct access</span></b>　<span data-zh="">国内可直连</span><span data-en="">direct OK</span>　<span data-zh="">ModelScope 有 Qwen 官方组织镜像（2026-10-20 实测 200）；Hugging Face 直连不可达。</span><span data-en="">Official Qwen org mirror on ModelScope (measured 200 on 2026-10-20); Hugging Face direct unreachable.</span>　·　<a href="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">国内镜像入口</span><span data-en="">domestic mirror</span></a></li>
+<li><b><span data-zh="">备案状态</span><span data-en="">CAC filing</span></b>　<span data-zh="">已备案</span><span data-en="">Filed</span>：<code>ZheJiang-TongYiQianWen-20230901</code>　<span data-zh="">公示名称</span><span data-en="">listed as</span><span data-source-name="" lang="zh-CN">「通义千问大模型」</span>　·　<span data-zh="">备案时间</span><span data-en="">filed</span> 2023-09-12　·　<span data-zh="">首批第 11 行。</span><span data-en="">Row 11 of the first batch.</span></li>
+</ul>
+<p class="fam-claims-note"><span data-zh="">备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en="">Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
+<ul class="fam-src-list cn-srcs"><li><span data-zh="">网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en="">CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" rel="noopener" target="_blank">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li><li><span data-zh="">ModelScope 官方组织镜像（2026-10-20 实测 200）：</span><span data-en="">ModelScope official-org mirror (200 verified on 2026-10-20): </span><a href="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B" rel="noopener" target="_blank">https://www.modelscope.cn/models/Qwen/Qwen3.8-27B</a></li></ul>
+</section>
+<section class="fam-sec fam-fit">
+<h2><span data-zh="">适合什么 / 不适合什么</span><span data-en="">What it fits / what it does not</span></h2>
+<div class="fam-fit-grid">
+<article>
+<h3><span data-zh="">适合先看</span><span data-en="">Start here if</span></h3>
+<p><span data-zh="">中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。</span><span data-en="">One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</span></p>
+</article>
+<article>
+<h3><span data-zh="">别先选</span><span data-en="">Rule it out first if</span></h3>
+<p>要跑最大档（大杯 180B–2.4T：MoE 巨杯，需服务器级显存），显存和预算先按这一档估；小机器别拿最小档的体验代替。 许可含“other（Flash-Next 规格的许可以发布页为准）”，商用或再分发前先读原文；本页不替你判断。</p>
+</article>
+</div>
+<p class="fam-fit-next"><span data-zh="">下一步：</span><span data-en="">Next: </span><a href="https://tools.specul.com/finder/"><span data-zh="">按任务筛 3 个候选</span><span data-en="">narrow to three candidates</span></a> · <a href="https://models.specul.com/license.html"><span data-zh="">查许可证</span><span data-en="">check the licence</span></a> · <a href="https://tools.specul.com/guides/"><span data-zh="">看任务手册</span><span data-en="">open task playbooks</span></a></p>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">代次</span><span data-en="">Generations</span></h2>
+<ul class="fam-gens">
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Qwen4-35B-A3B</span><span data-en="">Qwen4-35B-A3B</span></b><span class="fam-gen-date">2026-12</span></div>
+<p><span data-zh="">2026-12-04 开源：Qwen4 架构首款中小尺寸开放权重模型；35B 总参（激活 3B）+ 20B n-gram embedding + 2B MTP；256 专家（8 路由 + 1 共享）；混合线性注意力与稀疏注意力，原生 1,048,576 token 上下文；原生多模态（视觉编码器，支持长视频输入）；Apache-2.0。</span><span data-en="">Open-sourced 4 December 2026: the first small-to-mid open-weight model on the Qwen4 architecture; 35B total (3B active) plus 20B n-gram embedding and 2B MTP; 256 experts (8 routed + 1 shared); hybrid linear and sparse attention with a native 1,048,576-token context; natively multimodal (vision encoder, long-video input); Apache-2.0.</span></p>
+<a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Qwen4-Max</span><span data-en="">Qwen4-Max</span></b><span class="fam-gen-date">2026-11</span></div>
+<p><span data-zh="">2026-11-16 发布：2.4T 总参、单 token 激活 71B、原生视觉、1M 上下文；闭源 API 旗舰，Qwen4 系列较小模型将陆续开放权重。</span><span data-en="">Released 2026-11-16: 2.4T total parameters, 71B active per token, native vision and 1M context; the closed-API flagship, with smaller Qwen4 models promised as open weights.</span></p>
+<a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Qwen3.8</span><span data-en="">Qwen3.8</span></b><span class="fam-gen-date">2026-08</span></div>
+<p><span data-zh="">当前代。27B 密集 + 2.4T-A95B MoE + Flash-Next（180B MoE）三线；27B 密集版是本地部署圈热度最高的一档。</span><span data-en="">Current generation. Three lines: 27B dense, 2.4T-A95B MoE, and Flash-Next (180B MoE). The 27B dense build is the most talked-about for local deployment.</span></p>
+<a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Qwen3.5</span><span data-en="">Qwen3.5</span></b><span class="fam-gen-date">2026</span></div>
+<p><span data-zh="">上一代的架构基础——官方 Qwen3.8 README 原文：「Built on the architectural foundation of Qwen3.5」。</span><span data-en="">Architectural foundation of the previous generation — the official Qwen3.8 README states: "Built on the architectural foundation of Qwen3.5".</span></p>
+<a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+<li class="fam-gen">
+<div class="fam-gen-head"><b><span data-zh="">Qwen3</span><span data-en="">Qwen3</span></b><span class="fam-gen-date">2025-04</span></div>
+<p><span data-zh="">更早一代的主力，0.6B 到 235B-A22B 全尺寸覆盖，apache-2.0 与混合思考模式从这一代立住。</span><span data-en="">Earlier flagship generation, spanning 0.6B to 235B-A22B; Apache-2.0 licensing and hybrid thinking modes were established here.</span></p>
+<a class="fam-src" href="https://huggingface.co/Qwen/Qwen3-32B" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
+</li>
+</ul>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">尺寸档</span><span data-en="">Size tiers</span></h2>
+<ul class="fam-tiers"><li><span data-zh="">闭源 Max 2.4T：Qwen4-Max，激活 71B，1M 上下文（API 旗舰）</span><span data-en="">Closed Max 2.4T: Qwen4-Max, 71B active, 1M context (API flagship)</span></li><li><span data-zh="">小杯 0.6B–9B：端侧、轻量、CPU 可跑</span><span data-en="">Small 0.6B-9B: on-device, lightweight, CPU-capable</span></li><li><span data-zh="">中杯 14B–35B：本地部署主力（Qwen4-35B-A3B 总参 35B / 激活 3B，另有 Qwen3.8-27B 密集）</span><span data-en="">Medium 14B-35B: the local-deployment workhorse (Qwen4-35B-A3B at 35B total / 3B active, plus Qwen3.8-27B dense)</span></li><li><span data-zh="">大杯 180B–2.4T：MoE 巨杯，需服务器级显存</span><span data-en="">Large 180B-2.4T: MoE flagships needing server-class VRAM</span></li></ul>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">许可</span><span data-en="">Licences</span></h2>
+<ul class="fam-lics"><li><a class="lic lic-loose" href="https://huggingface.co/search?license=apache-2.0" rel="noopener" target="_blank">apache-2.0</a><span class="fam-lic-txt"><span data-zh="">Apache-2.0（Qwen4-35B-A3B、Qwen3.8-27B 等主力规格）</span><span data-en="">Apache-2.0 (Qwen4-35B-A3B, Qwen3.8-27B and other mainline builds)</span></span> <a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank"><span data-zh="">许可原文 ↗</span><span data-en="">licence text ↗</span></a></li><li><a class="lic lic-tight" href="https://huggingface.co/search?license=other" rel="noopener" target="_blank">other</a><span class="fam-lic-txt"><span data-zh="">other（Flash-Next 规格的许可以发布页为准）</span><span data-en="">other (Flash-Next builds: see the release page)</span></span> <a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" rel="noopener" target="_blank"><span data-zh="">许可原文 ↗</span><span data-en="">licence text ↗</span></a></li></ul>
+</section>
+<section class="fam-sec">
+<h2><span data-zh="">官方能力声明（带出处）</span><span data-en="">Official capability claims (with sources)</span></h2>
+<ul class="fam-claims">
+<li><span data-zh="">阿里巴巴集团新闻稿：Qwen4-Max 总参数 2.4 万亿，每个 token 仅激活 710 亿参数，较 Qwen3.8-Max 少 25%；支持 100 万 token 上下文与原生视觉。</span><span data-en="">Alibaba Group release: Qwen4-Max has 2.4T total parameters and activates only 71B per token, 25% fewer than Qwen3.8-Max; it supports a 1M-token context and native vision.</span><a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">官方称 Qwen4-Max 在 Code Arena 位列第六，并在 Work360 上整体优于 Qwen3.8-Max；高强度推理模式下 token 用量减少 35%（均为厂商口径，未独立复现）。</span><span data-en="">The vendor says Qwen4-Max ranks sixth on Code Arena and beats Qwen3.8-Max overall on Work360, using 35% fewer tokens in high-effort reasoning (vendor-reported, not independently reproduced).</span><a class="fam-src" href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">官方 README：Qwen3.8-27B 是原生视觉-语言模型（「a native vision-language model that understands images and videos」），支持从 STEM 图表到小时级视频的理解。</span><span data-en="">Official README: Qwen3.8-27B is "a native vision-language model that understands images and videos", covering STEM diagrams up to hour-long video.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">官方 README：思考模式默认开启、可按请求关闭，推理深度用 reasoning_effort 调节（主语是托管版；权重版字段以本页配置为准）。</span><span data-en="">Official README: thinking mode is on by default and can be disabled per request, with reasoning depth tuned via reasoning_effort (stated for the hosted version).</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">官方 README 提到的托管版「1M context length by default」是云端服务声明，不直接等于权重版上限；权重版上下文以 config 字段为准。</span><span data-en="">The README's "1M context length by default" is a statement about the hosted service, not automatically the weights build; check config for the weights.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">官方模型卡：Qwen4-35B-A3B 为 35B 总参（每 token 激活 3B），另含 20B n-gram embedding 与 2B MTP 模块；256 个专家（8 路由 + 1 共享）；混合线性注意力与稀疏注意力，原生 1,048,576 token 上下文；带视觉编码器的原生多模态模型，Apache-2.0 开放权重。</span><span data-en="">Official model card: Qwen4-35B-A3B has 35B total parameters with 3B activated per token, plus a 20B n-gram embedding table and a 2B MTP module; 256 experts (8 routed + 1 shared); hybrid linear and sparse attention with a native 1,048,576-token context; natively multimodal with a vision encoder; Apache-2.0 open weights.</span><a class="fam-src" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+<li><span data-zh="">Apple 新闻室（12-16）：Apple 智能首批功能面向中国大陆用户上线，阿里巴巴通义千问（Qwen）为 Apple 基础模型提供支持，驱动 Siri、写作工具、通知摘要与视觉智能；视觉智能的图像搜索由百度提供。</span><span data-en="">Apple Newsroom (16 December): the first Apple Intelligence features launched for users in China mainland; Alibaba’s Qwen supports the Apple foundation models behind Siri, Writing Tools, notification summaries and Visual Intelligence, with Baidu providing Visual Intelligence image search.</span><a class="fam-src" href="https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
+</ul>
+<p class="fam-claims-note"><span data-zh="">以上都来自厂商官方页面或官方自评基准的原文；厂商自己的横评，这里照原文转述，不当结论。</span><span data-en="">The above are quotations of official pages or transcriptions of vendor-run benchmarks; this site does not endorse cross-model conclusions.</span></p>
+</section>
+<section class="fam-sec fam-sources">
+<h2><span data-zh="">出处</span><span data-en="">Sources</span></h2>
+<ul class="fam-src-list"><li><span data-zh="">Apple 新闻室：Apple 智能首批功能在中国大陆上线（12-16）：</span><span data-en="">Apple Newsroom: Apple Intelligence features available in China mainland (16 December): </span><a href="https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/" rel="noopener" target="_blank">https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/</a></li><li><span data-zh="">Qwen4-35B-A3B 官方模型卡（HF，2026-12-22 直抓 200：35B / 3B 激活、1M 上下文、Apache-2.0）：</span><span data-en="">Qwen4-35B-A3B official model card (HF, direct fetch 200 on 2026-12-22: 35B / 3B active, 1M context, Apache-2.0): </span><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li><li><span data-zh="">Qwen3.8-27B 模型页（2026-10-20 直抓 200）：</span><span data-en="">Qwen3.8-27B model page (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3.8-27B" rel="noopener" target="_blank">https://huggingface.co/Qwen/Qwen3.8-27B</a></li><li><span data-zh="">Qwen3.8-Flash-Next 模型页（2026-10-20 直抓 200）：</span><span data-en="">Qwen3.8-Flash-Next model page (direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" rel="noopener" target="_blank">https://huggingface.co/Qwen/Qwen3.8-Flash-Next</a></li><li><span data-zh="">Qwen3-32B 模型页（代次核验，2026-10-20 直抓 200）：</span><span data-en="">Qwen3-32B model page (generation check, direct fetch 200 on 2026-10-20): </span><a href="https://huggingface.co/Qwen/Qwen3-32B" rel="noopener" target="_blank">https://huggingface.co/Qwen/Qwen3-32B</a></li><li><span data-zh="">Alibaba Group · Alibaba Unveils Qwen4-Max（2026-11-16 官方新闻稿）：</span><span data-en="">Alibaba Group · Alibaba Unveils Qwen4-Max (official release, 2026-11-16): </span><a href="https://www.alibabagroup.com/en-US/document-2060139246777270272" rel="noopener" target="_blank">https://www.alibabagroup.com/en-US/document-2060139246777270272</a></li><li><span data-zh="">Qwen 官方博客 · Qwen4-Max: Your New Teammate Has Arrived（2026-11-16）：</span><span data-en="">Qwen official blog · Qwen4-Max: Your New Teammate Has Arrived (2026-11-16): </span><a href="https://qwen.ai/blog?id=qwen4-max" rel="noopener" target="_blank">https://qwen.ai/blog?id=qwen4-max</a></li><li><span data-zh="">QwenCloud · Qwen4-Max 模型页（2026-11-16 更新）：</span><span data-en="">QwenCloud · Qwen4-Max model page (updated 2026-11-16): </span><a href="https://www.qwencloud.com/models/qwen4-max?region=ap-southeast-1" rel="noopener" target="_blank">https://www.qwencloud.com/models/qwen4-max?region=ap-southeast-1</a></li>
+</ul>
+<p class="fam-foot"><span data-zh="">资料时间：2026-12-24 · 没实测的字段就留空，不猜。</span><span data-en="">Data as of 2026-12-24 — fields we did not measure are left blank.</span></p>
+</section>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>

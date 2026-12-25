@@ -24,7 +24,8 @@
 <link href="brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="site.css?v=1fdafe53b8d3" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"开放权重该怎么选 · AI 模型","url":"https://models.specul.com/","description":"想在本地跑大模型？两步都有出处：先看家族谱系卡选家族/代次/尺寸/许可，再看系列页选量化版（11 个系列、16 个模型仓、129 个量化仓、1262 个量化档、54 位量化者、1337 个 GGUF 文件）。不托管权重。"}</script>
-<link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
+<link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><style>.m-famcard-go::before{content:attr(data-lzh)}html[data-lang="en"] .m-famcard-go::before{content:attr(data-len)}.m-famcard-cur[data-lzh]::before{content:attr(data-lzh) " "}html[data-lang="en"] .m-famcard-cur[data-lzh]::before{content:attr(data-len) " "}</style>
+<link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
@@ -49,19 +50,13 @@
 <a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
 <a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
 </nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
-           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
-           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
-           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+
 <span class="nav-tools">
 <a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
 <button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
 <a aria-label="Switch to English" class="icon-btn" href="/en/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
 </span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
-           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
-           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
-           「导航被藏进一个点了没反应的按钮」。 -->
+
 <button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
@@ -95,7 +90,7 @@
 <div class="container">
 <header class="site-hero">
 <h1><span data-zh="">开放权重模型</span><span data-en="">Open-weight models</span></h1>
-<p class="site-hero-deck"><span data-zh="">25 个家族，按尺寸、量化档和许可挑。</span><span data-en="">25 families, chosen by size, quantisation and licence.</span></p>
+<p class="site-hero-deck"><span data-zh="">27 个家族，按尺寸、量化档和许可挑。</span><span data-en="">27 families, chosen by size, quantisation and licence.</span></p>
 </header>
 <section aria-labelledby="bench-spot-title" class="bench-spot quant-spot" data-scope="inner">
 <style>
@@ -124,7 +119,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 @media(max-width:860px){.bench-spot .qs-inner{grid-template-columns:1fr;gap:16px}.bench-spot .qs-copy h2{font-size:clamp(20px,5vw,26px)}}
 </style>
 <div class="qs-inner">
-<a aria-label="&lt;span data-zh&gt;打开量化选型矩阵，查看交互大图&lt;/span&gt;&lt;span data-en&gt;Open the quant selection matrix and view the interactive chart&lt;/span&gt;" class="qs-figure" href="https://quant.specul.com/"><img alt="&lt;span data-zh&gt;五模型体积 × 综合估算分散点图&lt;/span&gt;&lt;span data-en&gt;Five models: size vs estimated composite scatter chart&lt;/span&gt;" class="qs-img-zh" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-dark.png" width="1320"/><img alt="Five models: size vs estimated composite scatter chart" class="qs-img-en" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-en-dark.png" width="1320"/><span class="qs-zoom"><span data-zh="">点击查看交互大图 →</span><span data-en="">Click for interactive chart →</span></span></a>
+<a aria-label="打开量化选型矩阵，查看交互大图" class="qs-figure" href="https://quant.specul.com/"><img alt="&lt;span data-zh&gt;五模型体积 × 综合估算分散点图&lt;/span&gt;&lt;span data-en&gt;Five models: size vs estimated composite scatter chart&lt;/span&gt;" class="qs-img-zh" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-dark.png" width="1320"/><img alt="Five models: size vs estimated composite scatter chart" class="qs-img-en" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-en-dark.png" width="1320"/><span class="qs-zoom"><span data-zh="">点击查看交互大图 →</span><span data-en="">Click for interactive chart →</span></span></a>
 <div class="qs-copy">
 <span class="bs-kicker"><span data-zh="">本地部署 · 量化选型 · quant.specul.com</span><span data-en="">Local deployment · quant selection · quant.specul.com</span></span>
 <h2 id="bench-spot-title"><span data-zh="">本地部署量化模型，该下哪一档？</span><span data-en="">Which quantisation should you run locally?</span></h2>
@@ -142,32 +137,32 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 </div>
 <div class="vz-grid"><figure class="vz-card vz-span-6">
 <figcaption class="vz-cap"><span class="vz-no">01</span><span><b><span data-zh="">家族当前代次的时间分布</span><span data-en="">When each family's current generation landed</span></b><small><span data-zh="">按当前代发布日期</span><span data-en="">by current generation date</span></small></span></figcaption>
-<div class="vz-plot"><svg aria-label="纵向柱状图" class="vz-svg" data-ui-aria-label-en="Vertical bar chart" data-ui-aria-label-zh="纵向柱状图" role="img" viewbox="0 0 620 260" xmlns="http://www.w3.org/2000/svg"><line class="vz-gridline" x1="42" x2="602" y1="202" y2="202"></line><text class="vz-t-dim" text-anchor="end" x="32" y="207">0</text><line class="vz-gridline" x1="42" x2="602" y1="116" y2="116"></line><text class="vz-t-dim" text-anchor="end" x="32" y="121">5</text><line class="vz-gridline" x1="42" x2="602" y1="30" y2="30"></line><text class="vz-t-dim" text-anchor="end" x="32" y="35">10</text>
-<text class="vz-t-strong" text-anchor="middle" x="73.11111111111111" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--ink-faint)" width="34.84444444444445" x="55.68888888888888" y="184.8"></rect>
+<div class="vz-plot"><svg aria-label="纵向柱状图" class="vz-svg" data-ui-aria-label-en="Vertical bar chart" data-ui-aria-label-zh="纵向柱状图" role="img" viewbox="0 0 620 260" xmlns="http://www.w3.org/2000/svg"><line class="vz-gridline" x1="42" x2="602" y1="202" y2="202"></line><text class="vz-t-dim" text-anchor="end" x="32" y="207">0</text><line class="vz-gridline" x1="42" x2="602" y1="116" y2="116"></line><text class="vz-t-dim" text-anchor="end" x="32" y="121">6</text><line class="vz-gridline" x1="42" x2="602" y1="30" y2="30"></line><text class="vz-t-dim" text-anchor="end" x="32" y="35">12</text>
+<text class="vz-t-strong" text-anchor="middle" x="73.11111111111111" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--ink-faint)" width="34.84444444444445" x="55.68888888888888" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="73.11111111111111" y="232">25-04</text>
-<text class="vz-t-strong" text-anchor="middle" x="135.33333333333334" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--ink-faint)" width="34.84444444444445" x="117.91111111111111" y="184.8"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="135.33333333333334" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--ink-faint)" width="34.84444444444445" x="117.91111111111111" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="135.33333333333334" y="232">25-08</text>
-<text class="vz-t-strong" text-anchor="middle" x="197.55555555555557" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="180.13333333333335" y="184.8"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="197.55555555555557" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="180.13333333333335" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="197.55555555555557" y="232">26-01</text>
-<text class="vz-t-strong" text-anchor="middle" x="259.77777777777777" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="242.35555555555555" y="184.8"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="259.77777777777777" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="242.35555555555555" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="259.77777777777777" y="232">26-03</text>
-<text class="vz-t-strong" text-anchor="middle" x="322" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="304.5777777777778" y="184.8"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="322" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="304.5777777777778" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="322" y="232">26-05</text>
-<text class="vz-t-strong" text-anchor="middle" x="384.2222222222222" y="175.8">1</text>
-<rect class="vz-bar" height="17.2" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="366.79999999999995" y="184.8"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="384.2222222222222" y="178.66666666666666">1</text>
+<rect class="vz-bar" height="14.333333333333332" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="366.79999999999995" y="187.66666666666666"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="384.2222222222222" y="232">26-07</text>
-<text class="vz-t-strong" text-anchor="middle" x="446.4444444444444" y="124.19999999999999">4</text>
-<rect class="vz-bar" height="68.8" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="429.0222222222222" y="133.2"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="446.4444444444444" y="135.66666666666669">4</text>
+<rect class="vz-bar" height="57.33333333333333" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="429.0222222222222" y="144.66666666666669"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="446.4444444444444" y="232">26-08</text>
-<text class="vz-t-strong" text-anchor="middle" x="508.66666666666663" y="107">5</text>
-<rect class="vz-bar" height="86" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="491.2444444444444" y="116"></rect>
+<text class="vz-t-strong" text-anchor="middle" x="508.66666666666663" y="121.33333333333331">5</text>
+<rect class="vz-bar" height="71.66666666666667" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="491.2444444444444" y="130.33333333333331"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="508.66666666666663" y="232">26-11</text>
-<text class="vz-t-strong" text-anchor="middle" x="570.8888888888889" y="21">10</text>
+<text class="vz-t-strong" text-anchor="middle" x="570.8888888888889" y="21">12</text>
 <rect class="vz-bar" height="172" rx="8" style="fill:var(--brand)" width="34.84444444444445" x="553.4666666666667" y="30"></rect>
 <text class="vz-t-dim" text-anchor="middle" x="570.8888888888889" y="232">26-12</text></svg></div>
 <p class="vz-foot"><span data-zh="">2026-08 是发布密集月，8 个家族在那个月换代；2025 仍有两个家族停留在旧代。</span><span data-en="">August 2026 was busy: eight families moved generation that month. Two families still sit on 2025 generations.</span></p>
@@ -221,382 +216,412 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <section class="family-list">
 <h2><span data-zh="">家族谱系</span><span data-en="">Model families</span> <small><span data-zh="">先选家族和尺寸</span><span data-en="">family and size first</span></small></h2>
 <p class="sec-desc"><span data-zh="">每个开放权重家族一张卡：它是什么来头、现在哪一代、有哪些尺寸档、许可能不能商用、官方说过什么能力。家族内哪一代有量化对比，卡上直接给入口。</span><span data-en="">One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and what the vendor officially claims. Where a generation has quantisation coverage, the card links straight to it.</span></p>
-<p class="sec-desc"><a href="matrix.html"><b><span data-zh="">不想一张张点？看 25 个家族的横向选型矩阵 →</span><span data-en="">Do not want to open 25 cards? See the 25-family comparison matrix →</span></b></a> <span data-zh="">参数、上下文、许可、本站量化覆盖与参考显存放一张表里。</span><span data-en="">Parameters, context, licence, on-site quantisation coverage and reference VRAM in one table.</span></p>
+<p class="sec-desc"><a href="matrix.html"><b><span data-zh="">不想一张张点？看 27 个家族的横向选型矩阵 →</span><span data-en="">Do not want to open 27 cards? See the 27-family comparison matrix →</span></b></a> <span data-zh="">参数、上下文、许可、本站量化覆盖与参考显存放一张表里。</span><span data-en="">Parameters, context, licence, on-site quantisation coverage and reference VRAM in one table.</span></p>
 <div class="famcards">
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0 other" href="families/agent-venus/">
+<div class="m-famcard-h">
+<h3>Agent-Venus</h3>
+<span class="m-famcard-vendor"><span data-zh="">蚂蚁集团 inclusionAI</span><span data-en="">Ant Group inclusionAI</span></span>
+</div>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Agent-Venus-125BA6B / 35BA3B</b> · 2026-12</p>
+<p class="m-famcard-sum"><span data-zh="">蚂蚁 inclusionAI 的开源安全智能体模型线：以 Qwen 不同代际为基座做多模态后训练，强调在完成工具/文件/浏览器/桌面任务时尊重用户请求边界；两档参数覆盖单卡与多卡部署，但安全分数与越狱/误拒指标并不一致，应按具体维度核对。</span><span data-en="">Ant inclusionAI’s open safety-oriented agent line: multimodal post-training on different Qwen bases, emphasising respect for the user’s request boundary while completing tool, file, browser and desktop tasks; the two sizes cover single-GPU and multi-GPU deployment, but safety scores and jailbreak/over-refusal metrics do not move together and need dimension-by-dimension checking.</span></p>
+<div class="m-famcard-meta">
+<span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
+<span><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-tight">other</span></span>
+</div>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
+</a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/command/">
 <div class="m-famcard-h">
 <h3>Command A</h3>
 <span class="m-famcard-vendor">Cohere</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Command A+</b> · 2026-05</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Command A+</b> · 2026-05</p>
 <p class="m-famcard-sum"><span data-zh="">Cohere 的企业向 agentic 家族：A+ 放开了 Apache-2.0（上一代还是门控），主打企业场景与多语言。尺寸在 218B 级，本地部署门槛高。这里没有它的量化对比（GGUF 生态太薄，见下）。</span><span data-en="">Cohere's enterprise agentic line: A+ opened up under Apache-2.0 (the previous generation was gated), pitched at enterprise and multilingual work. At 218B scale the local-deployment bar is high. This site carries no quantisation comparison (GGUF ecosystem too thin — see below).</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="mit" href="families/deepseek/">
 <div class="m-famcard-h">
 <h3>DeepSeek</h3>
 <span class="m-famcard-vendor"><span data-zh="">深度求索 DeepSeek</span><span data-en="">DeepSeek</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">V4.1-Flash（1214 API）</span><span data-en="">V4.1-Flash (1214 API)</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">V4.1-Flash（1214 API）</span><span data-en="">V4.1-Flash (1214 API)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">MIT 许可 + KV cache 压缩路线鲜明；量化生态活跃（Redis 作者、llama.cpp 生态参与者 antirez 维护过其量化版，这里系列页有记录）。适合追新、能接受大模型的部署者。</span><span data-en="">MIT-licensed with a distinctive KV-cache-compression roadmap; an active quantisation ecosystem (antirez, author of Redis and a llama.cpp ecosystem participant, maintains a quantised build; recorded on the series page). For deployers who track the frontier and can host large models.</span></p>
 <div class="m-famcard-meta">
 <span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">mit</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（DeepSeek V4）→</span><span data-en="">Quantisation coverage (DeepSeek V4) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（DeepSeek V4）→" data-len="Quantisation coverage (DeepSeek V4) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="falcon-tii-license" href="families/falcon/">
 <div class="m-famcard-h">
 <h3>Falcon</h3>
 <span class="m-famcard-vendor"><span data-zh="">TII（阿联酋技术创新研究院）</span><span data-en="">TII (Technology Innovation Institute, UAE)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Falcon H1R 7B</b> · 2026-01</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Falcon H1R 7B</b> · 2026-01</p>
 <p class="m-famcard-sum"><span data-zh="">TII 的混合架构家族：H1R 7B 用 Transformer-Mamba 混合结构把 7B 做到单卡可跑，适合做长序列与低显存实验。许可不是 OSI，商用前要逐条读；生态规模也小于 Llama/Qwen。</span><span data-en="">TII’s hybrid-architecture family: H1R 7B uses a Transformer-Mamba mix to keep 7B runnable on one GPU, suited to long-sequence and low-VRAM experiments. The licence is not OSI, so read it before commercial use; the ecosystem is smaller than Llama or Qwen.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">falcon-tii-license</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/gemma/">
 <div class="m-famcard-h">
 <h3>Gemma</h3>
 <span class="m-famcard-vendor">Google DeepMind</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Gemma 4</b> · 2026-03</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Gemma 4</b> · 2026-03</p>
 <p class="m-famcard-sum"><span data-zh="">尺寸档最全的家族（E2B 到 31B），端侧到服务器一条线；许可是 Apache-2.0 + 使用政策组合，下载前读政策原文。这里的 gemma-4 系列覆盖其中三档。</span><span data-en="">The family with the widest size spread (E2B to 31B), one line from edge to server. Licensing is Apache-2.0 plus a use policy — read the policy text before download. This site's gemma-4 series covers three of the tiers.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（Gemma 4）→</span><span data-en="">Quantisation coverage (Gemma 4) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（Gemma 4）→" data-len="Quantisation coverage (Gemma 4) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other mit other" href="families/glm/">
 <div class="m-famcard-h">
 <h3><span data-zh="">GLM 智谱</span><span data-en="">GLM (Z.ai)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">智谱 AI · Z.ai</span><span data-en="">Z.ai (Zhipu AI)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">GLM-5.4（750B 基座 Loop Transformer）</span><span data-en="">GLM-5.4 (750B-base Loop Transformer)</span></b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">GLM-5.4（750B 基座 Loop Transformer）</span><span data-en="">GLM-5.4 (750B-base Loop Transformer)</span></b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">智谱的闭源旗舰路线：GLM-5.3 是开放权重编码强档；GLM-5.4 改用 Loop Transformer（750B 基座循环两遍）主打长程智能体与泛 Coding，发布时 API 与权重均未开放，12-02 起上线火山方舟并获得多模态输入，12-23 正式开放 Open weights（自定义许可、MaaS 收入门槛）。选型时要把「Coding Plan 可用」与「公开 API/权重未放出」分开核对；厂商 2–3T 级智能为主观对标，缺第三方复现。</span><span data-en="">Zhipu’s closed flagship path: GLM-5.3 is the strong open-weight coding tier; GLM-5.4 uses a Loop Transformer (750B base looped twice) for long-horizon agents and general coding, with neither API nor weights open at launch, Volcano Ark rollout plus multimodal input arriving on 2 December, and open weights arriving on 23 December under a custom licence with a MaaS revenue threshold. Check “available in Coding Plan” separately from public API/weights; the 2–3T-class claim is a vendor comparison without independent reproduction.</span></p>
 <div class="m-famcard-meta">
 <span><b>5</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">other</span> <span class="lic lic-loose">mit</span> <span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（GLM 5）→</span><span data-en="">Quantisation coverage (GLM 5) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（GLM 5）→" data-len="Quantisation coverage (GLM 5) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/gpt-oss/">
 <div class="m-famcard-h">
 <h3>gpt-oss</h3>
 <span class="m-famcard-vendor">OpenAI</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>gpt-oss</b> · 2025-08</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>gpt-oss</b> · 2025-08</p>
 <p class="m-famcard-sum"><span data-zh="">OpenAI 首次放出的开放权重 MoE：Apache-2.0、官方就按「量化后交付」设计（MXFP4），单卡可跑是它的主打场景。这里有 gpt-oss 系列的量化对比。</span><span data-en="">OpenAI's first open-weight MoE line: Apache-2.0, designed to ship quantized (MXFP4) from the start, single-GPU operation is its headline scenario. This site covers the gpt-oss quantisation comparison.</span></p>
 <div class="m-famcard-meta">
 <span><b>1</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（gpt-oss）→</span><span data-en="">Quantisation coverage (gpt-oss) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（gpt-oss）→" data-len="Quantisation coverage (gpt-oss) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="families/granite/">
 <div class="m-famcard-h">
 <h3>Granite</h3>
 <span class="m-famcard-vendor">IBM</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Granite 4.2</b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Granite 4.2</b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">IBM 的企业向开放权重家族：尺寸克制、许可干净、强调工作流与编码，适合在合规要求高的企业里做私有部署。它不是“跑分最强”路线，优势在许可、可审计与企业集成。</span><span data-en="">IBM’s enterprise-oriented open-weight family: restrained sizes, clean licensing, and an emphasis on workflows and coding, suited to private deployment in compliance-heavy enterprises. It is not a benchmark-maximalist line; its advantage is licensing, auditability and enterprise integration.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="domestic" data-lic="apache-2.0" href="families/kat/">
 <div class="m-famcard-h">
 <h3>KAT Coder</h3>
 <span class="m-famcard-vendor"><span data-zh="">Kwaipilot（快手）</span><span data-en="">Kwaipilot (Kuaishou)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>KAT-Coder-V2.5</b> · 2026-07　<span class="t-tag" data-zh="">派生自 Qwen3.6-35B-A3B</span><span class="t-tag" data-en="">derived from Qwen3.6-35B-A3B</span></p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>KAT-Coder-V2.5</b> · 2026-07　<span class="t-tag"><span data-zh="">派生自 Qwen3.6-35B-A3B</span><span data-en="">derived from Qwen3.6-35B-A3B</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">快手 Kwaipilot 的代码家族：API 版闭源、Dev 版开放权重。它是这里的「派生模型」代表——官方自己声明基座是 Qwen3.6-35B-A3B，选它等于选 Qwen 谱系 + 快手代码后训练。</span><span data-en="">Kuaishou Kwaipilot's coding line: the API build stays closed, the Dev build is open-weight. It is this site's representative "derived model" — the vendor itself declares Qwen3.6-35B-A3B as its base, so choosing it means choosing the Qwen lineage plus Kuaishou's code post-training.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（KAT Coder V2.5）→</span><span data-en="">Quantisation coverage (KAT Coder V2.5) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（KAT Coder V2.5）→" data-len="Quantisation coverage (KAT Coder V2.5) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other other" href="families/kimi/">
 <div class="m-famcard-h">
 <h3>Kimi</h3>
 <span class="m-famcard-vendor"><span data-zh="">月之暗面（Moonshot AI）</span><span data-en="">Moonshot AI</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Kimi K3.2 Flash / K3.1 Pro</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Kimi K3.2 Flash / K3.1 Pro</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">月之暗面开放权重旗舰家族：K3.1 Pro（2.8T-A104B、1M 上下文、原生多模态）负责高难任务，K3.2 Flash 补上速度/成本档并首次原生支持视频输入，同时适配国产昇腾与真武芯片。选型时应按任务难度分派，而不是把 Flash 当旗舰平替；K3.2 Flash 的权重与 API 截至 12-22 仍是「未来几周」计划。</span><span data-en="">Moonshot’s open-weight flagship family: K3.1 Pro (2.8T-A104B, 1M context, native multimodality) handles harder tasks, while K3.2 Flash adds a speed/cost tier with first-time native video input and domestic Ascend/Zhenwu adaptation. Route by task difficulty rather than treating Flash as a flagship replacement; as of 22 December its API and weights are still promised “in the coming weeks”.</span></p>
 <div class="m-famcard-meta">
 <span><b>5</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>4</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">other</span> <span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（Kimi K3）→</span><span data-en="">Quantisation coverage (Kimi K3) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（Kimi K3）→" data-len="Quantisation coverage (Kimi K3) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="openmdw-1.1" href="families/laguna/">
 <div class="m-famcard-h">
 <h3>Laguna</h3>
 <span class="m-famcard-vendor">Poolside</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Laguna 2.1 / XS.2</b> · 2026-08</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Laguna 2.1 / XS.2</b> · 2026-08</p>
 <p class="m-famcard-sum"><span data-zh="">代码专用家族里许可最宽的一族（OpenMDW-1.1 完全宽松）；主打「本地机器跑 agentic coding」，激活 3B 是它的本地性来源。这里有 Laguna XS-2.1 的量化对比。</span><span data-en="">The most permissively licensed coding line (OpenMDW-1.1, fully permissive); its pitch is agentic coding on a local machine, with 3B active parameters as the source of that locality. This site covers Laguna XS-2.1 quantisations.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">openmdw-1.1</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（Laguna 2.1）→</span><span data-en="">Quantisation coverage (Laguna 2.1) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（Laguna 2.1）→" data-len="Quantisation coverage (Laguna 2.1) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="other" href="families/llama/">
 <div class="m-famcard-h">
 <h3>Llama</h3>
 <span class="m-famcard-vendor">Meta</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Llama 4</b> · 2025-04</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Llama 4</b> · 2025-04</p>
 <p class="m-famcard-sum"><span data-zh="">全球生态最大的开放权重家族：微调、量化、工具链覆盖最全，但许可是带归属条款（Built with Llama）与规模条款（7 亿 MAU）的社区许可，商用前读全文。</span><span data-en="">The largest open-weight ecosystem by far — fine-tunes, quantisations and tooling are everywhere — but the licence is a community licence with attribution ("Built with Llama") and scale (700M MAU) clauses. Read it fully before commercial use.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="families/llm-jp/">
+<div class="m-famcard-h">
+<h3>LLM-jp</h3>
+<span class="m-famcard-vendor"><span data-zh="">日本国立情报学研究所 LLM-jp</span><span data-en="">LLM-jp, National Institute of Informatics (Japan)</span></span>
+</div>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>LLM-jp-Moshi-v1.1</b> · 2026-12</p>
+<p class="m-famcard-sum"><span data-zh="">日本 LLM-jp 的日语语音对话开源线：用 8B 参数与合成对话数据把全双工语音做成可本地复现的基线，适合日语语音交互研究与低资源语言 agent 实验；目前是单语、研究原型，不能等同于商用实时语音助手。</span><span data-en="">Japan’s LLM-jp open Japanese speech-dialogue line: an 8B model and synthetic-dialogue recipe that make full-duplex speech a locally reproducible baseline for Japanese interaction research and low-resource-language agent experiments; it is monolingual and a research prototype, not a commercial real-time assistant.</span></p>
+<div class="m-famcard-meta">
+<span><b>1</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
+<span><span class="lic lic-loose">apache-2.0</span></span>
+</div>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="mit" href="families/longcat/">
 <div class="m-famcard-h">
 <h3><span data-zh="">美团 LongCat</span><span data-en="">Meituan LongCat</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">美团（北京）</span><span data-en="">Meituan (Beijing)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>LongCat-2.5</b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>LongCat-2.5</b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">美团面向长程智能体与 Visual Coding 的原生多模态开放权重旗舰：1.6T-A48B、1M 上下文、MIT 商用友好，并围绕国产算力做了 W4A4 部署优化。适合需要开放权重、整项目构建与视觉-代码联合任务的团队；模型体积大（HF 权重页显示约 1.8T 参数 / BF16），本地部署门槛高，应先核对官方推理与量化文档。</span><span data-en="">Meituan’s open-weight native multimodal flagship for long-horizon agents and visual coding: 1.6T-A48B, 1M context, commercial-friendly MIT and W4A4 deployment work for domestic accelerators. Suited to teams needing open weights for full-project builds and joint vision-code tasks; the checkpoint is large (HF page shows about 1.8T params / BF16), so check official inference and quantisation docs before attempting local deployment.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">mit</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0" href="families/minicpm/">
 <div class="m-famcard-h">
 <h3>MiniCPM</h3>
 <span class="m-famcard-vendor"><span data-zh="">面壁智能 · OpenBMB</span><span data-en="">OpenBMB (ModelBest)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>MiniCPM5</b> · 2026-08</p>
-<p class="m-famcard-sum"><span data-zh="">国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。</span><span data-en="">The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the "train one yourself" route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058).</span></p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>MiniCPM5</b> · 2026-08</p>
+<p class="m-famcard-sum"><span data-zh="">国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。 2026-12-23 新增全双工全模态支线 MiniCPM-o 5.5（35B-A3B MoE，发布会称后续开源，当时尚无权重）。</span><span data-en="">The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the "train one yourself" route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058). On 23 December 2026 it added the full-duplex omni branch MiniCPM-o 5.5 (35B-A3B MoE), announced as a later open-weight release with no checkpoint yet.</span></p>
 <div class="m-famcard-meta">
-<span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
+<span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（MiniCPM 5）→</span><span data-en="">Quantisation coverage (MiniCPM 5) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（MiniCPM 5）→" data-len="Quantisation coverage (MiniCPM 5) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mistral-ecosystem-open-weight-5 mistral-ecosystem-open-weight apache-2.0 other" href="families/mistral/">
 <div class="m-famcard-h">
 <h3>Mistral</h3>
 <span class="m-famcard-vendor"><span data-zh="">Mistral AI（法国）</span><span data-en="">Mistral AI (France)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Mistral 5 Nano / Flash（预览）</span><span data-en="">Mistral 5 Nano / Flash (preview)</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Mistral 5 Nano / Flash（预览）</span><span data-en="">Mistral 5 Nano / Flash (preview)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">欧洲开放权重旗舰家族：Mistral 5 预览把旗舰级 MoE 压到 95B/422B 两档并保留 1M 上下文与视觉输入、修改版 MIT 许可；Mistral Large 4（1T 级）仍是上一代最大开放权重。12-22 成立的 Mistral Discovery 把科研团队与开放方法/数据打包，强化「科学主权」叙事。部署前需核对修改版 MIT 的托管与大企业条款，本地运行门槛依档位差异极大。</span><span data-en="">A European open-weight flagship family: the Mistral 5 preview compresses flagship-class MoE into 95B and 422B tiers while keeping 1M context, vision input and a modified MIT licence; Mistral Large 4 (1T-class) remains the largest previous open-weight model. Mistral Discovery, launched on 22 December, bundles a science team with open methods and data under a “scientific sovereignty” story. Check the modified MIT terms for hosting and large companies before deployment; local hardware needs vary widely by tier.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>4</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">mistral-ecosystem-open-weight-5</span> <span class="lic lic-tight">mistral-ecosystem-open-weight</span> <span class="lic lic-loose">apache-2.0</span> <span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/muse/">
 <div class="m-famcard-h">
 <h3>Muse</h3>
 <span class="m-famcard-vendor">Meta</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Muse Glimmer 1.5</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Muse Glimmer 1.5</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">Meta 在 Llama 之外的新开放权重线（meta-models org）。Glimmer 1.5 起以 Apache-2.0 在 HF 与 dev.meta.ai 公开，提供全精度与 INT4/NVFP4 权重及 muse-inference；本站仍只收 Muse Glimmer 30B 的量化对比，1.5 的代次与规格记在家族卡。</span><span data-en="">Meta’s newer open-weight line beside Llama (the meta-models org). From Glimmer 1.5 the weights are public on HF and dev.meta.ai under Apache-2.0, with full-precision plus INT4/NVFP4 checkpoints and muse-inference; this site still covers only Muse Glimmer 30B quantisations, while 1.5’s generation and specs are recorded on the family card.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（Muse Glimmer）→</span><span data-en="">Quantisation coverage (Muse Glimmer) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（Muse Glimmer）→" data-len="Quantisation coverage (Muse Glimmer) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="families/nanbeige/">
 <div class="m-famcard-h">
 <h3><span data-zh="">南北阁 Nanbeige</span><span data-en="">Nanbeige</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">南北阁实验室（BOSS 直聘，北京）</span><span data-en="">Nanbeige Lab (Kanzhun / BOSS Zhipin, Beijing)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Nanbeige4.3-3B</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Nanbeige4.3-3B</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">BOSS 直聘旗下南北阁实验室的轻量开放权重 Agent 模型：3B 非嵌入参数、Looped Transformer、512K 上下文、Apache-2.0，靠 33B 教师的 OPD 蒸馏把本地 Agent 能力压到可跑 2.8GB 量化权重的体积。厂商榜单很亮，但独立 AA 指数 15 分温和得多；长上下文与本地内存占用仍需按实际量化版本核对。此前本站漏录，12-24 补档。</span><span data-en="">The lightweight open-weight agent model from Kanzhun/BOSS Zhipin’s Nanbeige Lab: 3B non-embedding parameters, Looped Transformer, 512K context and Apache-2.0, using OPD distillation from a 33B teacher to bring local agent capability down to a 2.8GB quantised checkpoint. Vendor benchmarks are strong, while the independent AA index is a much more modest 15; long-context and local memory use should be checked against the actual quantisation. Missed earlier and backfilled on 24 December.</span></p>
 <div class="m-famcard-meta">
 <span><b>1</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="nvidia-open-model-license" href="families/nemotron/">
 <div class="m-famcard-h">
 <h3>Nemotron</h3>
 <span class="m-famcard-vendor">NVIDIA</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Nemotron 3.5 / Cascade-3</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Nemotron 3.5 / Cascade-3</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">NVIDIA 的开放权重 agent 家族：三档 MoE 覆盖单机到集群，主打长上下文、推理与本地 agent。它的价值不在“又一个开源模型”，而在把 NVIDIA 的推理栈、NIM 与硬件适配绑在一起；如果你不用 NVIDIA 硬件，收益会打折。</span><span data-en="">NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is not “another open model” but the coupling with NVIDIA’s inference stack, NIM and hardware; without NVIDIA hardware the benefit is smaller.</span></p>
 <div class="m-famcard-meta">
 <span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>4</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">nvidia-open-model-license</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="families/olmo/">
 <div class="m-famcard-h">
 <h3>OLMo</h3>
 <span class="m-famcard-vendor">Allen Institute for AI (Ai2)</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>OLMo 3.1</b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>OLMo 3.1</b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">Ai2 的全开放研究家族：真正把数据、代码、检查点和训练配方一起放出，适合做可复现实验与教学。它的优势不是榜单分数，而是“你能从头查到尾”；代价是训练与评测成本要自己承担。</span><span data-en="">Ai2’s fully open research family: it releases data, code, checkpoints and the training recipe together, suited to reproducible experiments and teaching. Its advantage is not a leaderboard score but end-to-end inspectability; the cost is that you bear the training and evaluation burden.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="families/ornith/">
 <div class="m-famcard-h">
 <h3>Ornith</h3>
 <span class="m-famcard-vendor"><span data-zh="">Ornith AI（DeepReinforce）</span><span data-en="">Ornith AI (DeepReinforce)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Ornith 1.5</b> · 2026-08</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Ornith 1.5</b> · 2026-08</p>
 <p class="m-famcard-sum"><span data-zh="">新晋家族（2026 年才出现两代）：MIT 许可 + 三档尺寸覆盖单卡到旗舰。出品主体 DeepReinforce 的注册辖区官方未声明，这里按「国外出品」处理并在属地依据里写明（S52 口径）。</span><span data-en="">A newcomer (only two generations so far, both 2026): MIT licence plus three tiers from single-card to flagship. The publisher DeepReinforce's jurisdiction of registration is not officially stated; this site treats it as foreign-made and says so in the origin note (S52 convention).</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>3</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">mit</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（Ornith 1.5）→</span><span data-en="">Quantisation coverage (Ornith 1.5) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（Ornith 1.5）→" data-len="Quantisation coverage (Ornith 1.5) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="families/phi/">
 <div class="m-famcard-h">
 <h3>Phi</h3>
 <span class="m-famcard-vendor"><span data-zh="">微软（Microsoft）</span><span data-en="">Microsoft</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Phi-4-reasoning 系</span><span data-en="">Phi-4-reasoning line</span></b> · 2026-08　<span class="t-tag" data-zh="">派生自 microsoft/Phi-4-reasoning</span><span class="t-tag" data-en="">derived from microsoft/Phi-4-reasoning</span></p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Phi-4-reasoning 系</span><span data-en="">Phi-4-reasoning line</span></b> · 2026-08　<span class="t-tag"><span data-zh="">派生自 microsoft/Phi-4-reasoning</span><span data-en="">derived from microsoft/Phi-4-reasoning</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">微软的小尺寸高质量路线：MIT、尺寸集中在 4B–15B、官方主打「合成数据教小模型」。当前代是 reasoning-vision 线（谱系上仍是 phi-4 后训练）。这里没有它的量化对比——当前代 GGUF 生态太薄（见下）。</span><span data-en="">Microsoft's small-but-high-quality line: MIT, sizes concentrated at 4B–15B, and the vendor's pitch is "teach small models with synthetic data". The current line is reasoning-vision (still a phi-4 post-train on the weight lineage). This site carries no quantisation comparison — the current generation's GGUF ecosystem is too thin (see below).</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">mit</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0 other" href="families/qwen/">
 <div class="m-famcard-h">
 <h3><span data-zh="">千问 Qwen</span><span data-en="">Qwen</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">阿里巴巴 · 通义千问</span><span data-en="">Alibaba · Qwen</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）</span><span data-en="">Qwen4 (Max closed flagship + 35B-A3B open weights)</span></b> · 2026-12</p>
-<p class="m-famcard-sum"><span data-zh="">中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。</span><span data-en="">One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately.</span></p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）</span><span data-en="">Qwen4 (Max closed flagship + 35B-A3B open weights)</span></b> · 2026-12</p>
+<p class="m-famcard-sum"><span data-zh="">中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。</span><span data-en="">One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</span></p>
 <div class="m-famcard-meta">
 <span><b>5</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>4</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看量化对比（千问 3.8）→</span><span data-en="">Quantisation coverage (Qwen3.8) →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看量化对比（千问 3.8）→" data-len="Quantisation coverage (Qwen3.8) →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="families/sensenova/">
 <div class="m-famcard-h">
 <h3><span data-zh="">商汤 SenseNova</span><span data-en="">SenseTime SenseNova</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">商汤科技（上海）</span><span data-en="">SenseTime (Shanghai)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>SenseNova-Decision-4B</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>SenseNova-Decision-4B</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">商汤面向「判别与定位」的 4B 轻量多模态模型：把候选排序、真假判断、期望分数、检测框与视频时间段统一为概率输出，适合本地做验证、筛选与定位子模块；不是通用对话 VLM，也不自带 ReAct 工具循环。选型时先确认任务是否能被表达为选项/框/时间段，并接受其厂商自评基准与人工复核边界。</span><span data-en="">SenseTime’s 4B lightweight multimodal model built for judgement and grounding: it turns candidate ranking, true/false decisions, expected scores, boxes and video spans into probabilistic outputs, suited as a local verification, screening or grounding submodule; it is not a general chat VLM and does not run ReAct tool loops. Match it to tasks expressible as options, boxes or spans and treat benchmarks as vendor-reported with human review still required.</span></p>
 <div class="m-famcard-meta">
 <span><b>1</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="other" href="families/tencent/">
 <div class="m-famcard-h">
 <h3><span data-zh="">腾讯混元</span><span data-en="">Tencent Hunyuan</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">腾讯</span><span data-en="">Tencent</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Hy4.1 flash（公测）/ Hy4</span><span data-en="">Hy4.1 flash (beta) / Hy4</span></b> · 2026-12</p>
-<p class="m-famcard-sum"><span data-zh="">腾讯混元开放权重家族：Hy4（770B-A49B、1M 上下文、含视觉理解、Tencent Hy License）与 Hy4 flash（224B 总参/12B 激活、开源）覆盖主力与轻量档；12-21 的 Hy4.1 flash 是办公向新轻量模型，但仅开放限额白名单公测，未公开参数、上下文、基准或开源/API 时间，不能按已开源或全量上线对待。</span><span data-en="">Tencent Hunyuan’s open-weight family: Hy4 (770B-A49B, 1M context, visual understanding, Tencent Hy Licence) and Hy4 flash (224B total / 12B active, open-source) cover flagship and lightweight tiers; Hy4.1 flash announced on 21 December targets office work but is only a limited whitelist beta with no disclosed parameter count, context, benchmarks or open-source/API date, so it is not yet generally available or open-source.</span></p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Hy4.1 flash / Hy4</b> · 2026-12</p>
+<p class="m-famcard-sum"><span data-zh="">腾讯混元开放权重家族：Hy4（770B-A49B、1M 上下文、含视觉理解）与 Hy4.1 flash（约 220B 总参 / 11B 激活、1M 上下文、视觉输入、原生 INT4）覆盖旗舰与轻量档；12-24 的 Hy4.1 flash 已正式开源，不再是 12-21 的限额公测，但沿用 Tencent Hy License，商用需按许可原文核对；OSWorld 等基准为厂商自报。</span><span data-en="">Tencent Hunyuan’s open-weight family: Hy4 (770B-A49B, 1M context, visual understanding) and Hy4.1 flash (about 220B total / 11B active, 1M context, vision input, native INT4) cover flagship and lightweight tiers; the 24 December Hy4.1 flash is formally open-sourced rather than the 21 December limited beta, still under the Tencent Hy Licence whose commercial scope must be checked, with vendor-reported OSWorld and other benchmarks.</span></p>
 <div class="m-famcard-meta">
-<span><b>5</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>4</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
+<span><b>6</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>5</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-tight">other</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/thinkingmachines/">
 <div class="m-famcard-h">
 <h3>Thinking Machines · Inkling</h3>
 <span class="m-famcard-vendor">Thinking Machines Lab</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Inkling 2 Small</b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Inkling 2 Small</b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">同一代的两条线：Small 是 594B 级旗舰，用来打前沿 Agent / 多模态任务；Mini 是 26B 级本地节点，用循环层换容量。两者都是 Apache-2.0、1M 上下文，但硬件门槛相差一个数量级，不能互相替代。</span><span data-en="">Two lines in the same generation: Small is the 594B-class flagship for frontier agent and multimodal work; Mini is the 26B-class local node that trades repeated layers for capacity. Both are Apache-2.0 with 1M context, but their hardware floors differ by an order of magnitude and they do not replace each other.</span></p>
 <div class="m-famcard-meta">
 <span><b>2</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>2</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="families/zyphra/">
 <div class="m-famcard-h">
 <h3>Zyphra</h3>
 <span class="m-famcard-vendor"><span data-zh="">Zyphra（美国）</span><span data-en="">Zyphra (US)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>ZONOS3-Small</b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>ZONOS3-Small</b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">Zyphra 的开放权重音频-语言模型家族，ZONOS3-Small 以 61B-A3.9B MoE 把语音生成、识别、翻译和音频理解放进一个模型，Apache-2.0 且附权重、数据集与推理代码。它明确是服务器级（H100 级显存），端侧应转向 ZONOS3-Mini；音频质量、延迟与鲁棒性尚未由本站独立复测。</span><span data-en="">Zyphra’s open-weight audio-language family: ZONOS3-Small puts speech generation, recognition, translation and audio understanding into one 61B-A3.9B MoE under Apache-2.0 with weights, dataset and inference code. It is explicitly server-class (H100-class VRAM); edge use should move to ZONOS3-Mini; audio quality, latency and robustness were not independently reproduced here.</span></p>
 <div class="m-famcard-meta">
 <span><b>1</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>1</b> <span data-zh="">个尺寸档</span><span data-en="">size tiers</span></span>
 <span><span class="lic lic-loose">apache-2.0</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连未资料</span><span class="t-tag" data-en="">direct unknown</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="未收量化对比，卡内说明原因 →" data-len="No quantisation coverage — see the card →"></p>
 </a>
 </div>
 </section>
@@ -609,120 +634,120 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <h3><span data-zh="">Claude（闭源 API）</span><span data-en="">Claude (closed API)</span></h3>
 <span class="m-famcard-vendor">Anthropic</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en="">Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Claude 5.6 代（Opus 5.6 / Sonnet 5.6）</span><span data-en="">Claude 5.6 generation (Opus 5.6 / Sonnet 5.6)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">闭源旗舰线（agentic 编码与企业向）：官方模型总览是规格真相源；官方文档将模型 ID 定义为固定版本，而非持续更新的别名；选型时应核对具体 ID。</span><span data-en="">A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not evergreen pointers (stated in official docs) — match versions by ID.</span></p>
 <div class="m-famcard-meta">
 <span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>7</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-24</span><span class="t-state is-ok" data-en="">data as of 2026-12-24</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-24</span><span data-en="">data as of 2026-12-24</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" href="closed/doubao/">
 <div class="m-famcard-h">
 <h3><span data-zh="">豆包（闭源 API）</span><span data-en="">Doubao (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">字节跳动 · 火山引擎</span><span data-en="">ByteDance · Volcengine</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Doubao-Seed 2.2 系（Turbo 261215 / Seed-Evolving）+ SeedRealtime 1.0</span><span data-en="">Doubao-Seed 2.2 line (Turbo 261215 / Seed-Evolving) + SeedRealtime 1.0</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Doubao-Seed 2.2 系（Turbo 261215 / Seed-Evolving）+ SeedRealtime 1.0</span><span data-en="">Doubao-Seed 2.2 line (Turbo 261215 / Seed-Evolving) + SeedRealtime 1.0</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">国产闭源主力：对话产品「豆包」与 API「Doubao-Seed」同族两条线；服务在网信办备案（Beijing-YunQue-20230821，豆包大模型=云雀更名，官方备案公示页确认）。代次更替快，卡片上标了资料时间和复核周期。</span><span data-en="">The domestic closed flagship: the Doubao consumer app and the Doubao-Seed API are two lines of one family; the service is CAC-filed (Beijing-YunQue-20230821 — Doubao LLM is the renamed YunQue, confirmed on the official filing-disclosure page). Generations churn fast, so the card carries a check date and review interval.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>7</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-22</span><span class="t-state is-ok" data-en="">data as of 2026-12-22</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-22</span><span data-en="">data as of 2026-12-22</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" href="closed/gemini/">
 <div class="m-famcard-h">
 <h3><span data-zh="">Gemini（闭源 API）</span><span data-en="">Gemini (closed API)</span></h3>
 <span class="m-famcard-vendor">Google DeepMind</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Gemini 4 系 + 音频/决策/音乐线</span><span data-en="">Gemini 4 family + audio/decision/music lines</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Gemini 4 系 + 音频/决策/音乐线</span><span data-en="">Gemini 4 family + audio/decision/music lines</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">Google 的闭源旗舰线；与开放权重的 Gemma 是两条线，别混。选型注意官方「预览版」标注——预览意味着规格与价格都可能变，这里只抄快照。</span><span data-en="">Google's closed flagship line; distinct from the open-weight Gemma line — do not conflate them. Note the official "preview" labels: preview means specs and prices may change; this site only snapshots.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>13</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-22</span><span class="t-state is-ok" data-en="">data as of 2026-12-22</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-22</span><span data-en="">data as of 2026-12-22</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" href="closed/glm/">
 <div class="m-famcard-h">
 <h3><span data-zh="">GLM（闭源 API）</span><span data-en="">GLM (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">智谱 AI · Z.ai</span><span data-en="">Z.ai (Zhipu AI)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">GLM-5.4（750B 基座，官方称 2–3T 级智能）</span><span data-en="">GLM-5.4 (750B base, vendor-claimed 2–3T-class intelligence)</span></b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">GLM-5.4（750B 基座，官方称 2–3T 级智能）</span><span data-en="">GLM-5.4 (750B base, vendor-claimed 2–3T-class intelligence)</span></b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">GLM-5.4 是闭源首发、开放权重待定的过渡代。Coding Plan 用户现在能在工具里用上，公开 API 与权重还要等；要本地跑仍看 5.3 与 MIT 的 Flash 杯。</span><span data-en="">GLM-5.4 is a closed-first release with open weights pending. Coding Plan users can use it in supported tools now, while the public API and weights are still pending; for local deployment, still use 5.3 and the MIT-licensed Flash tier.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-24</span><span class="t-state is-ok" data-en="">data as of 2026-12-24</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-24</span><span data-en="">data as of 2026-12-24</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" href="closed/gpt/">
 <div class="m-famcard-h">
 <h3><span data-zh="">GPT（闭源 API）</span><span data-en="">GPT (closed API)</span></h3>
 <span class="m-famcard-vendor">OpenAI</span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">GPT-6.3 / GPT-Ada（Voyager 预览）</span><span data-en="">GPT-6.3 / GPT-Ada (Voyager preview)</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">GPT-6.3 / GPT-Ada（Voyager 预览）</span><span data-en="">GPT-6.3 / GPT-Ada (Voyager preview)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">闭源旗舰线：能力声明以官方发布页为准，这里只抄规格不背书横评。注意 OpenAI 另有一条开放权重线（gpt-oss），与这条 API 线是两回事——这里两边都有卡。</span><span data-en="">The closed flagship line: capability claims follow the official release pages; this site copies specs without endorsing comparisons. Note OpenAI also runs an open-weight line (gpt-oss) — a different thing from this API line; this site cards both.</span></p>
 <div class="m-famcard-meta">
 <span><b>5</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>35</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-23</span><span class="t-state is-ok" data-en="">data as of 2026-12-23</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-23</span><span data-en="">data as of 2026-12-23</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" href="closed/grok/">
 <div class="m-famcard-h">
 <h3><span data-zh="">Grok（闭源 API）</span><span data-en="">Grok (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">xAI（官方文档页 2026-10 自称 SpaceXSI）</span><span data-en="">xAI (official docs self-brand as SpaceXSI, Oct 2026)</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b>Grok 4.7</b> · 2026-09</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b>Grok 4.7</b> · 2026-09</p>
 <p class="m-famcard-sum"><span data-zh="">闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自称 SpaceXSI（Memphis 数据中心口径），品牌归属变化这里不推测、只记录页面原文。</span><span data-en="">A closed flagship line (code and agentic focus): specs copied from official docs. Honest note: in the 2026-10-20 snapshot the official docs self-brand as SpaceXSI (Memphis data-center wording); this site records the page text without speculating on brand changes.</span></p>
 <div class="m-famcard-meta">
-<span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
-<span><b>5</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-20</span><span class="t-state is-ok" data-en="">data as of 2026-12-20</span>
+<span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
+<span><b>6</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-25</span><span data-en="">data as of 2026-12-25</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" href="closed/kimi/">
 <div class="m-famcard-h">
 <h3><span data-zh="">Kimi（闭源 API）</span><span data-en="">Kimi (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">月之暗面（Moonshot AI）</span><span data-en="">Moonshot AI</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Kimi K3.1 Pro（旗舰）+ K3.2 Flash（首款 Flash 档）</span><span data-en="">Kimi K3.1 Pro (flagship) + K3.2 Flash (first Flash tier)</span></b> · 2026-12</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Kimi K3.1 Pro（旗舰）+ K3.2 Flash（首款 Flash 档）</span><span data-en="">Kimi K3.1 Pro (flagship) + K3.2 Flash (first Flash tier)</span></b> · 2026-12</p>
 <p class="m-famcard-sum"><span data-zh="">国产「API 与开放权重双轨」的家族：K3.1 Pro 与 K3 权重在 Hugging Face / ModelScope 开放（Kimi K3.1 Pro / Kimi K3 自定义许可），API 走 platform.kimi.com。选型时两条路径的许可与数据条款不同，分开读。</span><span data-en="">A domestic family with dual tracks — API and open weights: K3.1 Pro and K3 weights are open on Hugging Face / ModelScope (custom Kimi K3.1 Pro and Kimi K3 licences), while the API runs on platform.kimi.com. Licences and data terms differ between the two paths — read them separately.</span></p>
 <div class="m-famcard-meta">
 <span><b>4</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>6</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-22</span><span class="t-state is-ok" data-en="">data as of 2026-12-22</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-22</span><span data-en="">data as of 2026-12-22</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 <a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" href="closed/qwen/">
 <div class="m-famcard-h">
 <h3><span data-zh="">Qwen（闭源 API）</span><span data-en="">Qwen (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">阿里云 / 阿里巴巴</span><span data-en="">Alibaba Cloud / Alibaba</span></span>
 </div>
-<p class="m-famcard-cur"><span data-zh="">当前代</span><span data-en="">current</span> <b><span data-zh="">Qwen4-Max（2.4T，1M 上下文，原生视觉）</span><span data-en="">Qwen4-Max (2.4T, 1M context, native vision)</span></b> · 2026-11</p>
+<p class="m-famcard-cur" data-lzh="当前代" data-len="current"><b><span data-zh="">Qwen4-Max（2.4T，1M 上下文，原生视觉）</span><span data-en="">Qwen4-Max (2.4T, 1M context, native vision)</span></b> · 2026-11</p>
 <p class="m-famcard-sum"><span data-zh="">国产闭源旗舰里参数规模最大的一档，且与开放权重线并行：Max 走 API，Qwen4 小模型已开始开源（Qwen4-35B-A3B，2026-12，Apache-2.0）。选型时把「API 条款」与「开放权重许可」分开读，不要把两者混成一个模型。</span><span data-en="">The largest domestic closed flagship by parameter count, running in parallel with an open-weight line: Max stays on the API while smaller Qwen4 models have begun opening (Qwen4-35B-A3B, December 2026, Apache-2.0). Read API terms and the open-weight licence separately; they are not one model.</span></p>
 <div class="m-famcard-meta">
 <span><b>3</b> <span data-zh="">代</span><span data-en="">generations</span></span>
 <span><b>7</b> <span data-zh="">条官方事实</span><span data-en="">official facts</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-12-20</span><span class="t-state is-ok" data-en="">data as of 2026-12-20</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-12-20</span><span data-en="">data as of 2026-12-20</span></span>
 </div>
-<div class="m-famcard-cn"><span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-warn" data-zh="">备案未资料</span><span class="t-state is-warn" data-en="">filing unknown</span></div>
-<p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
+<div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
+<p class="m-famcard-go" data-lzh="看官方规格快照 →" data-len="Official spec snapshot →"></p>
 </a>
 </div>
 </section>
@@ -735,182 +760,182 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <h3><span data-zh="">预训练：模型怎么做到「什么都知道一点」</span><span data-en="">Pre-training: how a model comes to know a bit of everything</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 1 站</span><span class="t-tag" data-en="">pipeline · stage 1</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 1 站</span><span data-en="">pipeline · stage 1</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">预训练在优化什么、数据怎么攒到几万亿 token、算力与数据怎么配比、缩放律改过几次口径。从业者视角的深版；使用者视角的一页科普在学 AI 站，两站互链不重复。</span><span data-en="">What pre-training optimises, how corpora reach trillions of tokens, how compute and data are budgeted, and how the scaling-law story changed. The practitioner-depth version; the one-page explainer lives on the Learn site — cross-linked, not duplicated.</span></p>
 <div class="m-famcard-meta">
 <span><b>8</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>11</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-20</span><span class="t-state is-ok" data-en="">data as of 2026-10-20</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-20</span><span data-en="">data as of 2026-10-20</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/sft.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">SFT：让续写机器学会「好好回答」</span><span data-en="">SFT: teaching a completion machine to answer well</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 2 站</span><span class="t-tag" data-en="">pipeline · stage 2</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 2 站</span><span data-en="">pipeline · stage 2</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">监督微调在预训练之后做什么——指令数据从哪来、质量为什么压过数量、LoRA 这类省显存做法的边界。从业者视角深版；一页科普在学 AI 站。</span><span data-en="">What supervised fine-tuning adds after pre-training — where instruction data comes from, why quality beats quantity, and the limits of memory-savers like LoRA. Practitioner depth; the one-page explainer lives on the Learn site.</span></p>
 <div class="m-famcard-meta">
 <span><b>7</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>7</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-20</span><span class="t-state is-ok" data-en="">data as of 2026-10-20</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-20</span><span data-en="">data as of 2026-10-20</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/alignment.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">偏好对齐：RLHF 与 DPO 在解决什么问题</span><span data-en="">Preference alignment: what RLHF and DPO actually solve</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 3 站</span><span class="t-tag" data-en="">pipeline · stage 3</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 3 站</span><span data-en="">pipeline · stage 3</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">奖励模型怎么从人排序里炼出来、PPO 那一步贵在哪、DPO 为什么能免掉强化学习、以及「对齐税」与谄媚这些代价。从业者视角深版；一页科普在学 AI 站。</span><span data-en="">How reward models are distilled from human rankings, why the PPO step is expensive, why DPO skips reinforcement learning, and the costs — alignment tax and sycophancy. Practitioner depth; the one-page explainer lives on the Learn site.</span></p>
 <div class="m-famcard-meta">
 <span><b>8</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>6</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-20</span><span class="t-state is-ok" data-en="">data as of 2026-10-20</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-20</span><span data-en="">data as of 2026-10-20</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/distillation.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">蒸馏：小模型怎么从大模型身上学</span><span data-en="">Distillation: how small models learn from big ones</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 4 站</span><span class="t-tag" data-en="">pipeline · stage 4</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 4 站</span><span data-en="">pipeline · stage 4</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">logit 蒸馏与数据蒸馏两条路、为什么开放权重家族几乎人人蒸馏、以及「蒸馏来的」这个标签在选型里意味着什么。从业者视角深版；一页科普在学 AI 站。</span><span data-en="">Logit distillation versus data distillation, why nearly every open-weight family distils, and what the "distilled" label means when choosing a model. Practitioner depth; the one-page explainer lives on the Learn site.</span></p>
 <div class="m-famcard-meta">
 <span><b>7</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>8</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-20</span><span class="t-state is-ok" data-en="">data as of 2026-10-20</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-20</span><span data-en="">data as of 2026-10-20</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/data-compute.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">数据与算力：做模型的两大开销</span><span data-en="">Data and compute: the two big bills of making a model</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 5 站</span><span class="t-tag" data-en="">pipeline · stage 5</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 5 站</span><span data-en="">pipeline · stage 5</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">语料从哪来、怎么洗到万亿 token；算力怎么用 GPU-hours 与 MFU 记账；成本量级怎么估——只讲构成方法，不存任何单价。从业者视角；词条版在学 AI 站，互链不重复。</span><span data-en="">Where corpora come from and how they get washed down to trillions of tokens; how compute is booked in GPU-hours and MFU; how to estimate cost magnitude — method only, no unit prices stored. Practitioner view; the term pages live on the Learn site, cross-linked, not duplicated.</span></p>
 <div class="m-famcard-meta">
 <span><b>8</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>9</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-21</span><span class="t-state is-ok" data-en="">data as of 2026-10-21</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-21</span><span data-en="">data as of 2026-10-21</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/long-context.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">长上下文：窗口、有效利用与成本</span><span data-en="">Long context: window size, effective use and cost</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 6 站</span><span class="t-tag" data-en="">pipeline · stage 6</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 6 站</span><span data-en="">pipeline · stage 6</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">「支持 128K」只是上限，不等于能在中间找到信息。长上下文选型要同时看位置鲁棒性、注意力成本、KV cache 显存和任务验收。</span><span data-en="">“Supports 128K” is an upper bound, not a guarantee that information in the middle will be found. Long-context selection must consider position robustness, attention cost, KV-cache memory and task-level acceptance.</span></p>
 <div class="m-famcard-meta">
 <span><b>7</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>3</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-17</span><span class="t-state is-ok" data-en="">data as of 2026-11-17</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-17</span><span data-en="">data as of 2026-11-17</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/moe-selection.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">MoE 选型：总参数、激活参数与真实成本</span><span data-en="">Choosing an MoE model: total parameters, active parameters and real cost</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 6 站</span><span class="t-tag" data-en="">pipeline · stage 6</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 6 站</span><span data-en="">pipeline · stage 6</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">MoE 把「参数量」拆成总参数与激活参数两个数字。选型时要同时算显存、带宽、通信和批量，而不是只看总参数或榜单。</span><span data-en="">An MoE splits “parameter count” into total and active parameters. Selection must budget memory, bandwidth, communication and batch size together, not just total parameters or leaderboard scores.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>3</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-17</span><span class="t-state is-ok" data-en="">data as of 2026-11-17</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-17</span><span data-en="">data as of 2026-11-17</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/training-stack.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">开源训练栈：多卡训练的工具链</span><span data-en="">The open training stack: the toolchain behind multi-GPU training</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 6 站</span><span class="t-tag" data-en="">pipeline · stage 6</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 6 站</span><span data-en="">pipeline · stage 6</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">一张卡装不下大模型之后，数据并行、ZeRO、张量并行、流水线并行怎么组合；DeepSpeed、Megatron-LM、torchtitan、nanotron、TRL 各站在哪一层。从业者视角的选型地图；词条版在学 AI 站，互链不重复。</span><span data-en="">Once a model stops fitting on one GPU: how data parallelism, ZeRO, tensor and pipeline parallelism compose, and which layer DeepSpeed, Megatron-LM, torchtitan, nanotron and TRL each sit at. A practitioner's selection map; term pages live on the Learn site, cross-linked, not duplicated.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>8</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-21</span><span class="t-state is-ok" data-en="">data as of 2026-10-21</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-21</span><span data-en="">data as of 2026-10-21</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/serving-deep-dive.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">跑起来深水：KV 缓存、批处理与推理引擎</span><span data-en="">Serving deep dive: KV cache, batching, and inference engines</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 7 站</span><span class="t-tag" data-en="">pipeline · stage 7</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 7 站</span><span data-en="">pipeline · stage 7</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">推理吞吐的瓶颈为什么在 KV 缓存显存；PagedAttention、连续批处理、RadixAttention 各解决什么；vLLM 与 SGLang 站在哪。从业者视角；一页科普在学 AI 站，互链不重复。</span><span data-en="">Why serving throughput is bottlenecked by KV-cache memory; what PagedAttention, continuous batching and RadixAttention each solve; where vLLM and SGLang sit. Practitioner view; the one-page explainers live on the Learn site, cross-linked, not duplicated.</span></p>
 <div class="m-famcard-meta">
 <span><b>7</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>8</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-21</span><span class="t-state is-ok" data-en="">data as of 2026-10-21</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-21</span><span data-en="">data as of 2026-10-21</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/edge-deployment.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">端侧部署：带宽、量化与功耗的三重约束</span><span data-en="">Edge deployment: bandwidth, quantisation and power</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 8 站</span><span class="t-tag" data-en="">pipeline · stage 8</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 8 站</span><span data-en="">pipeline · stage 8</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗验收。</span><span data-en="">An edge device is not a small server: memory bandwidth, power and cooling become the ceiling before compute does. Accept on tokens per second, peak memory and sustained power.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>3</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-17</span><span class="t-state is-ok" data-en="">data as of 2026-11-17</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-17</span><span data-en="">data as of 2026-11-17</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/gpu-cost-math.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">GPU 事实与成本数学：跑模型的硬件账</span><span data-en="">GPU facts and cost math: the hardware bill for running a model</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 8 站</span><span class="t-tag" data-en="">pipeline · stage 8</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 8 站</span><span data-en="">pipeline · stage 8</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">从可用内存拆解驻留权重、上下文缓存、并发与运行时。区分理想化带宽算式和实际吞吐，附可填写预算，不存单价或购卡建议。</span><span data-en="">Separate resident weights, context cache, concurrency and runtime; distinguish idealized bandwidth arithmetic from actual throughput, with an editable budget and no stored prices or purchase advice.</span></p>
 <div class="m-famcard-meta">
 <span><b>8</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>8</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-10-21</span><span class="t-state is-ok" data-en="">data as of 2026-10-21</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-10-21</span><span data-en="">data as of 2026-10-21</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/task-models.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">任务模型：嵌入、重排、OCR 与语音识别</span><span data-en="">Task models: embedding, reranking, OCR and ASR</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 9 站</span><span class="t-tag" data-en="">pipeline · stage 9</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 9 站</span><span data-en="">pipeline · stage 9</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">从输入输出、运行库和验收方法区分四类任务。逐层记录平台与格式兼容性，未安装验证的组合保留未知，附练习与排查入口。</span><span data-en="">Distinguish four task contracts by input, output, runtime and acceptance; record platform/format compatibility by layer, retain untested combinations as unknown, and follow practice and troubleshooting links.</span></p>
 <div class="m-famcard-meta">
 <span><b>8</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>6</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-04</span><span class="t-state is-ok" data-en="">data as of 2026-11-04</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-04</span><span data-en="">data as of 2026-11-04</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/vision-language-selection.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">视觉语言模型选型：分辨率、定位与读字</span><span data-en="">Choosing a vision-language model: resolution, grounding and text reading</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
 </div>
-<p class="m-famcard-cur"><span class="t-tag" data-zh="">训练管线 · 第 9 站</span><span class="t-tag" data-en="">pipeline · stage 9</span></p>
+<p class="m-famcard-cur"><span class="t-tag"><span data-zh="">训练管线 · 第 9 站</span><span data-en="">pipeline · stage 9</span></span></p>
 <p class="m-famcard-sum"><span data-zh="">VLM 的能力被三类任务拉开差距：描述、定位、读字。选型要按任务拆开测，并把图像 token 的成本算进去。</span><span data-en="">VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image tokens.</span></p>
 <div class="m-famcard-meta">
 <span><b>6</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>3</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-17</span><span class="t-state is-ok" data-en="">data as of 2026-11-17</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-17</span><span data-en="">data as of 2026-11-17</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/local-log-retention.html">
 <div class="m-famcard-h">
@@ -922,9 +947,9 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-meta">
 <span><b>10</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>5</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-06</span><span class="t-state is-ok" data-en="">data as of 2026-11-06</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-06</span><span data-en="">data as of 2026-11-06</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/multimodal-memory.html">
 <div class="m-famcard-h">
@@ -936,9 +961,9 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-meta">
 <span><b>9</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>5</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-06</span><span class="t-state is-ok" data-en="">data as of 2026-11-06</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-06</span><span data-en="">data as of 2026-11-06</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/pre-flight-checks.html">
 <div class="m-famcard-h">
@@ -950,9 +975,9 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-meta">
 <span><b>9</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>4</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-06</span><span class="t-state is-ok" data-en="">data as of 2026-11-06</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-06</span><span data-en="">data as of 2026-11-06</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/quant-tier-precision.html">
 <div class="m-famcard-h">
@@ -964,9 +989,9 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-meta">
 <span><b>9</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>5</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-06</span><span class="t-state is-ok" data-en="">data as of 2026-11-06</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-06</span><span data-en="">data as of 2026-11-06</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 <a class="m-famcard" href="guides/read-official-evals.html">
 <div class="m-famcard-h">
@@ -978,9 +1003,9 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-meta">
 <span><b>9</b> <span data-zh="">节</span><span data-en="">sections</span></span>
 <span><b>4</b> <span data-zh="">条官方出处</span><span data-en="">official sources</span></span>
-<span class="t-state is-ok" data-zh="">资料 2026-11-06</span><span class="t-state is-ok" data-en="">data as of 2026-11-06</span>
+<span class="t-state is-ok"><span data-zh="">资料 2026-11-06</span><span data-en="">data as of 2026-11-06</span></span>
 </div>
-<p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
+<p class="m-famcard-go" data-lzh="读这一篇 →" data-len="Read this guide →"></p>
 </a>
 </div>
 </section>
@@ -996,7 +1021,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 </section>
 <section class="series-list">
 <h2><span data-zh="">已收录系列</span><span data-en="">Series covered</span> <small><span data-zh="">第二层：同一模型该下哪个量化版</span><span data-en="">layer two: which quantisation of the same model</span> · <span data-zh="">按 GGUF 量化实际下载量排序</span><span data-en="">ranked by measured GGUF download volume</span></small></h2>
-<!-- B2：系列筛选（搜索 + 许可）。选项来自数据，许可用全站并集。 -->
+
 <div class="sfilter" role="search">
 <label class="vf-f"><span class="vh"><span data-zh="">筛选系列</span><span data-en="">Filter series</span></span>
 <input autocomplete="off" class="sq" placeholder="Qwen · gemma · GLM · DeepSeek" type="search"/></label>
@@ -1020,7 +1045,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>13</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>5</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">mit</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
+<div class="scard-lic"><span class="lic lic-loose">mit</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="gemma 4 gemma 4 google google google 开放权重系列，三种规格各自都有量化覆盖。 通用对话 moe 稀疏 小尺寸可跑" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="series/gemma-4/">
@@ -1036,7 +1061,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>340</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>11</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-loose">apache-2.0</span> <span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-loose">apache-2.0</span> <span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard" data-blob="glm 5 glm 5 智谱 ai zhipu ai 智谱开放权重系列；不同规格的许可分别标注，部署前核对对应版本与容量需求。 通用对话 工具调用 mit 许可" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other mit" href="series/glm-5/">
@@ -1052,7 +1077,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>79</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>11</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-tight">other</span> <span class="lic lic-loose">mit</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
+<div class="scard-lic"><span class="lic lic-tight">other</span> <span class="lic lic-loose">mit</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="gpt-oss gpt-oss openai openai openai 开放权重系列，这里有 20b 规格的量化信息；能不能单卡跑，取决于可用内存、量化和上下文配置。 推理 moe 稀疏 apache-2.0" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="series/gpt-oss/">
@@ -1068,7 +1093,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>57</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>6</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag" data-zh="">直连不可达</span><span class="t-tag" data-en="">direct blocked</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="kat coder v2.5 kat coder v2.5 kwaipilot kwaipilot 面向代码的开放权重系列，apache-2.0，34 个第三方量化仓。 工具调用 长上下文 apache-2.0" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="domestic" data-lic="apache-2.0" href="series/kat-coder/">
@@ -1084,7 +1109,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>57</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>6</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard" data-blob="kimi k3 kimi k3 月之暗面 moonshot ai 月之暗面开放权重系列，快照收录 41 家量化仓；数量不代表模型质量或运行兼容性。 通用对话 长上下文" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other" href="series/kimi-k3/">
@@ -1100,7 +1125,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>31</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>10</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-tight">other</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
+<div class="scard-lic"><span class="lic lic-tight">other</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard" data-blob="laguna 2.1 laguna 2.1 poolside poolside 代码方向的开放权重系列，许可为 openmdw-1.1（使用前须读原文）。 工具调用 长上下文" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="openmdw-1.1" href="series/laguna/">
@@ -1116,7 +1141,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>50</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>6</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-tight">openmdw-1.1</span> <span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-tight">openmdw-1.1</span> <span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="minicpm 5 minicpm 5 面壁智能 · openbmb openbmb 国产小尺寸代表，2b 规模适合低显存与端侧。 端侧 小尺寸 中文强项" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0" href="series/minicpm5/">
@@ -1132,7 +1157,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>139</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>10</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="muse glimmer muse glimmer meta meta meta 的开放权重系列，apache-2.0，量化覆盖横跨多家主力量化者。 通用对话 apache-2.0" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="series/muse-glimmer/">
@@ -1148,7 +1173,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>116</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>10</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard scard-loose" data-blob="ornith 1.5 ornith 1.5 ornith ai ornith ai 模型卡标注 mit 许可，两个规格都有 gguf 量化覆盖；具体文件与版本见下表。 通用对话 mit 许可 moe 稀疏" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="series/ornith-1-5/">
@@ -1164,7 +1189,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>208</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>14</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">mit</span> <span class="lic lic-loose">mit</span> <span class="t-tag is-cyan" data-zh="">国外出品</span><span class="t-tag is-cyan" data-en="">foreign-made</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state" data-zh="">未见于备案名单</span><span class="t-state" data-en="">not in filing list</span></div>
+<div class="scard-lic"><span class="lic lic-loose">mit</span> <span class="lic lic-loose">mit</span> <span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 <a class="scard" data-blob="千问 3.8 qwen3.8 阿里 · 通义千问 alibaba qwen 阿里千问系列，这里有 27b 密集模型与 flash-next 的量化信息；有覆盖不代表性能排名。 通用对话 工具调用 长上下文 中文强项" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0 other" href="series/qwen3-8/">
@@ -1180,7 +1205,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <span><b>172</b> <span data-zh="">档位</span><span data-en="">tiers</span></span>
 <span><b>12</b> <span data-zh="">量化者</span><span data-en="">quantisers</span></span>
 </div>
-<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-tight">other</span> <span class="t-tag" data-zh="">国产</span><span class="t-tag" data-en="">domestic</span> <span class="t-tag is-cyan" data-zh="">国内可直连</span><span class="t-tag is-cyan" data-en="">direct OK</span> <span class="t-state is-ok" data-zh="">已备案</span><span class="t-state is-ok" data-en="">filed</span></div>
+<div class="scard-lic"><span class="lic lic-loose">apache-2.0</span> <span class="lic lic-tight">other</span> <span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="scard-go"><span data-zh="">看该选哪一档 →</span><span data-en="">Which tier to pick →</span></p>
 </a>
 </div>
@@ -1251,7 +1276,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <p><span data-zh="">本站不实测、不排名、不裁决路线之争：只整理官方规格与可核查出处，拿不准的地方直接写出来。</span><span data-en="">This site runs no benchmarks, makes no ranking and settles no debates: it only compiles official specs and verifiable sources, and states plainly what is unclear.</span></p>
 </section>
 </div>
-<!-- B2：系列筛选（脚本在 site-filter.js，读 .sfilter 作用域） -->
+
 <script src="/series.js?v=fbed89e081ce"></script>
 </main>
 <footer class="site-footer foot-single">
