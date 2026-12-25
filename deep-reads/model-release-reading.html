@@ -1,153 +1,152 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul</title>
-  <meta name="description" content="面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <link rel="canonical" href="https://models.specul.com/deep-reads/model-release-reading.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="如何读懂一个模型发布页：十个字段与三个陷阱 · 深读" />
-  <meta property="og:url" content="https://models.specul.com/deep-reads/model-release-reading.html" />
-  <meta property="og:title" content="如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul" />
-  <meta property="og:description" content="面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../brand.js?v=b5b4ab3c7f9b"></script>
-  <link rel="stylesheet" href="../brand.css?v=b5b4ab3c7f9b" />
-  <link rel="stylesheet" href="../site.css?v=1fdafe53b8d3" />
-  <link rel="alternate" hreflang="zh-CN" href="https://models.specul.com/deep-reads/model-release-reading.html" /><link rel="alternate" hreflang="en" href="https://models.specul.com/en/deep-reads/model-release-reading.html" /><link rel="alternate" hreflang="x-default" href="https://models.specul.com/deep-reads/model-release-reading.html" /><link rel="stylesheet" href="../hub.css?v=5d747705c301" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul","description":"面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://models.specul.com/deep-reads/model-release-reading.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul</title>
+<meta content="面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" name="description"/>
+<link href="https://models.specul.com/deep-reads/model-release-reading.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="如何读懂一个模型发布页：十个字段与三个陷阱 · 深读" property="og:site_name"/>
+<meta content="https://models.specul.com/deep-reads/model-release-reading.html" property="og:url"/>
+<meta content="如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul" property="og:title"/>
+<meta content="面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../brand.js?v=b5b4ab3c7f9b"></script>
+<link href="../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
+<link href="../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
+<link href="../hub.css?v=5d747705c301" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"如何读懂一个模型发布页：十个字段与三个陷阱 · 深读 — Specul","description":"面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://models.specul.com/deep-reads/model-release-reading.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<link href="https://models.specul.com/deep-reads/model-release-reading.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/deep-reads/model-release-reading.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/deep-reads/model-release-reading.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="站点导航" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/deep-reads/model-release-reading.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
 <div class="hub-page">
 <header class="hub-hero">
-  <p class="hub-eyebrow"><span data-zh>出版级深读 · 模型 · 发布解读</span><span data-en>Deep read · Models · release reading</span></p>
-  <h1 class="hub-title"><span data-zh>如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en>How to read a model release page: ten fields and three traps</span></h1>
-  <p class="hub-lede"><span data-zh>面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。</span><span data-en>Extract information from a model card or launch blog with a fixed set of fields and avoid marketing traps.</span></p>
-  <p class="hub-meta"><span data-zh>适合谁：需要跟踪模型动态的研究与产品人员、写模型条目与选型文档的编辑；读完能做：能在十五分钟内把一份发布页整理成可比较的结构化条目，并标注来源与日期。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en>Best for: Researchers and PMs tracking releases, Editors writing model entries and selection notes; after reading you can: Turn a release page into a comparable structured entry with sources and dates in fifteen minutes.; about 14 minutes. Last checked: 2026-12-19.</span></p>
+<p class="hub-eyebrow"><span data-zh="">出版级深读 · 模型 · 发布解读</span><span data-en="">Deep read · Models · release reading</span></p>
+<h1 class="hub-title"><span data-zh="">如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en="">How to read a model release page: ten fields and three traps</span></h1>
+<p class="hub-lede"><span data-zh="">面对一份模型卡或发布博客，按固定字段提取信息，避免被营销词牵着走。</span><span data-en="">Extract information from a model card or launch blog with a fixed set of fields and avoid marketing traps.</span></p>
+<p class="hub-meta"><span data-zh="">适合谁：需要跟踪模型动态的研究与产品人员、写模型条目与选型文档的编辑；读完能做：能在十五分钟内把一份发布页整理成可比较的结构化条目，并标注来源与日期。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en="">Best for: Researchers and PMs tracking releases, Editors writing model entries and selection notes; after reading you can: Turn a release page into a comparable structured entry with sources and dates in fifteen minutes.; about 14 minutes. Last checked: 2026-12-19.</span></p>
 </header>
-<nav class="hub-toc" aria-label="On this page"><a href="#answer"><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></a><a href="#s1"><span data-zh>为什么要按字段读</span><span data-en>Why read by fields</span></a><a href="#s2"><span data-zh>发布页十问</span><span data-en>Ten questions for any release</span></a><a href="#s3"><span data-zh>三个常见陷阱</span><span data-en>Three common traps</span></a><a href="#s4"><span data-zh>发布后跟踪什么</span><span data-en>What to track after release</span></a><a href="#fail"><span data-zh>失败边界</span><span data-en>Failure boundaries</span></a><a href="#next"><span data-zh>下一步</span><span data-en>Next steps</span></a><a href="#sources"><span data-zh>来源</span><span data-en>Sources</span></a></nav>
-<section class="hub-answer" id="answer"><h2><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></h2><ul><li><span data-zh>发布页只取可核查字段：版本、参数、上下文、模态、许可、权重、评测条件。</span><span data-en>Extract verifiable fields: version, parameters, context, modality, licence, weights, evaluation conditions.</span></li><li><span data-zh>区分“官方声明”与“第三方验证”，分别标注。</span><span data-en>Separate official claims from third-party verification.</span></li><li><span data-zh>发布日期与核验日期都要记，模型迭代很快。</span><span data-en>Record release and checked dates; models iterate quickly.</span></li></ul></section>
-<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh>为什么要按字段读</span><span data-en>Why read by fields</span></h2><p class="lede"><span data-zh>模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放在最显眼处。按固定字段提取，可以让你在多个模型之间做出可比条目，也方便日后复核。</span><span data-en>Release pages aim to attract attention; key specs hide in tables or footnotes while superlatives dominate. A fixed field list produces comparable entries and later verification.</span></p><p class="lede"><span data-zh>本站的模型条目就是按这种思路整理的：只写能从官方模型卡、技术报告或仓库核对的内容，并标注日期与来源。</span><span data-en>Our model entries follow this approach: only content verifiable from official cards, reports or repos, with dates and sources.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh>发布页十问</span><span data-en>Ten questions for any release</span></h2><p class="lede"><span data-zh>按顺序把这十项抄进表格，大多数发布页十分钟内就能读完重点。</span><span data-en>Copy these ten into a table; most release pages yield their key facts within ten minutes.</span></p><ol class="hub-steps"><li><span data-zh>发布方与模型版本名（精确到版本号与日期）</span><span data-en>Publisher and exact model version and date</span></li><li><span data-zh>开放权重还是仅 API，权重在哪托管、是否门控</span><span data-en>Open weights or API-only; where hosted; gated?</span></li><li><span data-zh>总参数、激活参数、架构类型（密集/MoE）</span><span data-en>Total and active parameters; dense or MoE</span></li><li><span data-zh>上下文长度与最大输出长度</span><span data-en>Context length and max output length</span></li><li><span data-zh>输入输出模态（文本/图像/音频/视频）</span><span data-en>Input and output modalities</span></li><li><span data-zh>训练数据说明（规模、截止时间、是否披露）</span><span data-en>Training data notes: scale, cut-off, disclosure</span></li><li><span data-zh>许可名称与关键条款</span><span data-en>Licence name and key clauses</span></li><li><span data-zh>官方基准及评测条件（少样本、工具、思维链）</span><span data-en>Official benchmarks and conditions (few-shot, tools, reasoning)</span></li><li><span data-zh>宣称的部署条件（显存、硬件、量化格式）</span><span data-en>Stated deployment needs (memory, hardware, quantisation)</span></li><li><span data-zh>官方可验证链接：模型卡、技术报告、仓库、博客</span><span data-en>Official verifiable links: model card, report, repo, blog</span></li></ol></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh>三个常见陷阱</span><span data-en>Three common traps</span></h2><p class="lede"><span data-zh>陷阱一：把特定条件下的最高分当通用能力。发布页常标注“在 X 基准上超越”，但不告诉你用的是 best-of-N、带工具、还是专门调过的提示。</span><span data-en>Trap one: treating a best-case score as general ability. Pages say “beats X on benchmark Y” without noting best-of-N, tools or tuned prompts.</span></p><p class="lede"><span data-zh>陷阱二：把预览版或实验版的规格当正式版。模型名里的 preview、exp、flash、lite 等后缀差异很大，别把不同档位混成一个条目。</span><span data-en>Trap two: mixing preview or experimental builds with GA. Suffixes like preview, exp, flash or lite differ substantially.</span></p><p class="lede"><span data-zh>陷阱三：用旧版本条目描述新发布。家族名不变但许可、上下文、架构可能全换。每次发布都应新建或更新版本记录，保留旧版本信息。</span><span data-en>Trap three: updating old entries loosely. Family names stay but licences, context and architecture change; record each version separately.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh>发布后跟踪什么</span><span data-en>What to track after release</span></h2><p class="lede"><span data-zh>发布只是开始。接下来值得跟踪的有：模型卡勘误与许可变更、官方对已知问题的说明、独立复现与第三方评测、社区发现的量化与推理引擎支持进度，以及是否有版本被弃用（deprecation）。</span><span data-en>Release is only the start: track card errata, licence changes, official notes on known issues, independent replications, quantisation and engine support, and deprecations.</span></p><p class="lede"><span data-zh>对采用该模型的团队，建议把模型版本登记进依赖清单，和代码依赖一样管理：谁在用、用什么版本、升级要看什么、过期谁负责。</span><span data-en>Teams adopting a model should treat its version like a code dependency: who uses it, which version, what upgrades require and who owns expiry.</span></p></section>
-
-<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh>失败边界与常见误读</span><span data-en>Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh>这些情况会失效</span><span data-en>Where this breaks</span></h2><ul><li><span data-zh>用“最强模型”标题做选型依据，不看条件与许可。</span><span data-en>Selecting on “most powerful” headlines without conditions or licence.</span></li><li><span data-zh>把 preview 版规格写进正式产品文档。</span><span data-en>Putting preview specs into production docs.</span></li><li><span data-zh>只保存发布页链接不存快照，页面改后无法自证。</span><span data-en>Keeping only links without snapshots when pages change.</span></li></ul></section></section>
-<aside class="hub-boundary"><h2><span data-zh>边界与不适用</span><span data-en>Boundaries and non-goals</span></h2><p><span data-zh>本页只给阅读方法，不评价任何具体模型；所有模型数字与声明以官方发布页为准。</span><span data-en>Reading method only, no model ratings; official pages govern all figures.</span></p></aside>
-<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh>下一步</span><span data-en>Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://models.specul.com/deep-reads/model-release-reading.html"><b><span data-zh>如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en>How to read a model release page: ten fields and three traps</span></b><span><span data-zh>模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en>Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://models.specul.com/deep-reads/open-weights-licence-guide.html"><b><span data-zh>开放权重不等于开源：一份许可阅读指南</span><span data-en>Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh>模型 · “开放权重”指发布方公开了模型参数，但训练数据、训练代码和评估细节可能没有开放；使用条件由发布方的许可决定。“…</span><span data-en>Models · Open weights means parameters are published; training data, code and …</span></span></a><a class="hub-card" href="https://models.specul.com/en/deep-reads/model-release-reading.html"><b><span data-zh>如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en>How to read a model release page: ten fields and three traps</span></b><span><span data-zh>模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en>Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://specul.com/en/hubs/open-weights-licensing.html"><b><span data-zh>开放权重与开源许可</span><span data-en>Open weights and open-source licensing</span></b><span><span data-zh>主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en>Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/hubs/open-weights-licensing.html"><b><span data-zh>开放权重与开源许可</span><span data-en>Open weights and open-source licensing</span></b><span><span data-zh>主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en>Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/comparisons/coding-models.html"><b><span data-zh>编程用开放权重模型：稳定维度对照</span><span data-en>Open-weight coding models on stable dimensions</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a></div></section>
-<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh>同主题延伸</span><span data-en>Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://models.specul.com/deep-reads/model-release-reading.html"><b><span data-zh>如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en>How to read a model release page: ten fields and three traps</span></b><span><span data-zh>模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en>Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://models.specul.com/deep-reads/open-weights-licence-guide.html"><b><span data-zh>开放权重不等于开源：一份许可阅读指南</span><span data-en>Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh>模型 · “开放权重”指发布方公开了模型参数，但训练数据、训练代码和评估细节可能没有开放；使用条件由发布方的许可决定。“…</span><span data-en>Models · Open weights means parameters are published; training data, code and …</span></span></a><a class="hub-card" href="https://models.specul.com/en/deep-reads/model-release-reading.html"><b><span data-zh>如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en>How to read a model release page: ten fields and three traps</span></b><span><span data-zh>模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en>Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://specul.com/en/hubs/open-weights-licensing.html"><b><span data-zh>开放权重与开源许可</span><span data-en>Open weights and open-source licensing</span></b><span><span data-zh>主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en>Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/hubs/open-weights-licensing.html"><b><span data-zh>开放权重与开源许可</span><span data-en>Open weights and open-source licensing</span></b><span><span data-zh>主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en>Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/comparisons/coding-models.html"><b><span data-zh>编程用开放权重模型：稳定维度对照</span><span data-en>Open-weight coding models on stable dimensions</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a></div></section>
-<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh>本站更多深读</span><span data-en>More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh>本站全部出版级深读</span><span data-en>All deep reads on this site</span></b><span><span data-zh>按主题查看本站所有深读长文</span><span data-en>Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="distillation-and-small-models.html"><b><span data-zh>蒸馏与小模型：为什么小尺寸模型值得认真看</span><span data-en>Distillation and small models: why small models deserve serious attention</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a><a class="hub-card" href="moe-architecture-tradeoffs.html"><b><span data-zh>混合专家（MoE）为什么成了主流：总参数、激活参数与部署取舍</span><span data-en>Why mixture-of-experts became mainstream: total parameters, active parameters and deployment trade-offs</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a><a class="hub-card" href="open-weights-licence-guide.html"><b><span data-zh>开放权重不等于开源：一份许可阅读指南</span><span data-en>Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a></div></section>
-<section class="hub-sources" id="sources" aria-label="Sources"><h2><span data-zh>来源与核验</span><span data-en>Sources and verification</span></h2><p class="hub-meta"><span data-zh>来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en>Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://huggingface.co/docs/hub/model-cards" rel="noopener" target="_blank">Hugging Face 模型卡规范</a></li><li><a href="https://arxiv.org/abs/1810.03993" rel="noopener" target="_blank">Model Cards for Model Reporting 论文</a></li><li><a href="https://platform.openai.com/docs/deprecations" rel="noopener" target="_blank">OpenAI 发布与弃用说明</a></li></ul></section>
+<nav aria-label="On this page" class="hub-toc"><a href="#answer"><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></a><a href="#s1"><span data-zh="">为什么要按字段读</span><span data-en="">Why read by fields</span></a><a href="#s2"><span data-zh="">发布页十问</span><span data-en="">Ten questions for any release</span></a><a href="#s3"><span data-zh="">三个常见陷阱</span><span data-en="">Three common traps</span></a><a href="#s4"><span data-zh="">发布后跟踪什么</span><span data-en="">What to track after release</span></a><a href="#fail"><span data-zh="">失败边界</span><span data-en="">Failure boundaries</span></a><a href="#next"><span data-zh="">下一步</span><span data-en="">Next steps</span></a><a href="#sources"><span data-zh="">来源</span><span data-en="">Sources</span></a></nav>
+<section class="hub-answer" id="answer"><h2><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></h2><ul><li><span data-zh="">发布页只取可核查字段：版本、参数、上下文、模态、许可、权重、评测条件。</span><span data-en="">Extract verifiable fields: version, parameters, context, modality, licence, weights, evaluation conditions.</span></li><li><span data-zh="">区分“官方声明”与“第三方验证”，分别标注。</span><span data-en="">Separate official claims from third-party verification.</span></li><li><span data-zh="">发布日期与核验日期都要记，模型迭代很快。</span><span data-en="">Record release and checked dates; models iterate quickly.</span></li></ul></section>
+<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh="">为什么要按字段读</span><span data-en="">Why read by fields</span></h2><p class="lede"><span data-zh="">模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放在最显眼处。按固定字段提取，可以让你在多个模型之间做出可比条目，也方便日后复核。</span><span data-en="">Release pages aim to attract attention; key specs hide in tables or footnotes while superlatives dominate. A fixed field list produces comparable entries and later verification.</span></p><p class="lede"><span data-zh="">本站的模型条目就是按这种思路整理的：只写能从官方模型卡、技术报告或仓库核对的内容，并标注日期与来源。</span><span data-en="">Our model entries follow this approach: only content verifiable from official cards, reports or repos, with dates and sources.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh="">发布页十问</span><span data-en="">Ten questions for any release</span></h2><p class="lede"><span data-zh="">按顺序把这十项抄进表格，大多数发布页十分钟内就能读完重点。</span><span data-en="">Copy these ten into a table; most release pages yield their key facts within ten minutes.</span></p><ol class="hub-steps"><li><span data-zh="">发布方与模型版本名（精确到版本号与日期）</span><span data-en="">Publisher and exact model version and date</span></li><li><span data-zh="">开放权重还是仅 API，权重在哪托管、是否门控</span><span data-en="">Open weights or API-only; where hosted; gated?</span></li><li><span data-zh="">总参数、激活参数、架构类型（密集/MoE）</span><span data-en="">Total and active parameters; dense or MoE</span></li><li><span data-zh="">上下文长度与最大输出长度</span><span data-en="">Context length and max output length</span></li><li><span data-zh="">输入输出模态（文本/图像/音频/视频）</span><span data-en="">Input and output modalities</span></li><li><span data-zh="">训练数据说明（规模、截止时间、是否披露）</span><span data-en="">Training data notes: scale, cut-off, disclosure</span></li><li><span data-zh="">许可名称与关键条款</span><span data-en="">Licence name and key clauses</span></li><li><span data-zh="">官方基准及评测条件（少样本、工具、思维链）</span><span data-en="">Official benchmarks and conditions (few-shot, tools, reasoning)</span></li><li><span data-zh="">宣称的部署条件（显存、硬件、量化格式）</span><span data-en="">Stated deployment needs (memory, hardware, quantisation)</span></li><li><span data-zh="">官方可验证链接：模型卡、技术报告、仓库、博客</span><span data-en="">Official verifiable links: model card, report, repo, blog</span></li></ol></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh="">三个常见陷阱</span><span data-en="">Three common traps</span></h2><p class="lede"><span data-zh="">陷阱一：把特定条件下的最高分当通用能力。发布页常标注“在 X 基准上超越”，但不告诉你用的是 best-of-N、带工具、还是专门调过的提示。</span><span data-en="">Trap one: treating a best-case score as general ability. Pages say “beats X on benchmark Y” without noting best-of-N, tools or tuned prompts.</span></p><p class="lede"><span data-zh="">陷阱二：把预览版或实验版的规格当正式版。模型名里的 preview、exp、flash、lite 等后缀差异很大，别把不同档位混成一个条目。</span><span data-en="">Trap two: mixing preview or experimental builds with GA. Suffixes like preview, exp, flash or lite differ substantially.</span></p><p class="lede"><span data-zh="">陷阱三：用旧版本条目描述新发布。家族名不变但许可、上下文、架构可能全换。每次发布都应新建或更新版本记录，保留旧版本信息。</span><span data-en="">Trap three: updating old entries loosely. Family names stay but licences, context and architecture change; record each version separately.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh="">发布后跟踪什么</span><span data-en="">What to track after release</span></h2><p class="lede"><span data-zh="">发布只是开始。接下来值得跟踪的有：模型卡勘误与许可变更、官方对已知问题的说明、独立复现与第三方评测、社区发现的量化与推理引擎支持进度，以及是否有版本被弃用（deprecation）。</span><span data-en="">Release is only the start: track card errata, licence changes, official notes on known issues, independent replications, quantisation and engine support, and deprecations.</span></p><p class="lede"><span data-zh="">对采用该模型的团队，建议把模型版本登记进依赖清单，和代码依赖一样管理：谁在用、用什么版本、升级要看什么、过期谁负责。</span><span data-en="">Teams adopting a model should treat its version like a code dependency: who uses it, which version, what upgrades require and who owns expiry.</span></p></section>
+<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh="">失败边界与常见误读</span><span data-en="">Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh="">这些情况会失效</span><span data-en="">Where this breaks</span></h2><ul><li><span data-zh="">用“最强模型”标题做选型依据，不看条件与许可。</span><span data-en="">Selecting on “most powerful” headlines without conditions or licence.</span></li><li><span data-zh="">把 preview 版规格写进正式产品文档。</span><span data-en="">Putting preview specs into production docs.</span></li><li><span data-zh="">只保存发布页链接不存快照，页面改后无法自证。</span><span data-en="">Keeping only links without snapshots when pages change.</span></li></ul></section></section>
+<aside class="hub-boundary"><h2><span data-zh="">边界与不适用</span><span data-en="">Boundaries and non-goals</span></h2><p><span data-zh="">本页只给阅读方法，不评价任何具体模型；所有模型数字与声明以官方发布页为准。</span><span data-en="">Reading method only, no model ratings; official pages govern all figures.</span></p></aside>
+<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh="">下一步</span><span data-en="">Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://models.specul.com/deep-reads/model-release-reading.html"><b><span data-zh="">如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en="">How to read a model release page: ten fields and three traps</span></b><span><span data-zh="">模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en="">Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://models.specul.com/deep-reads/open-weights-licence-guide.html"><b><span data-zh="">开放权重不等于开源：一份许可阅读指南</span><span data-en="">Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh="">模型 · “开放权重”指发布方公开了模型参数，但训练数据、训练代码和评估细节可能没有开放；使用条件由发布方的许可决定。“…</span><span data-en="">Models · Open weights means parameters are published; training data, code and …</span></span></a><a class="hub-card" href="https://models.specul.com/en/deep-reads/model-release-reading.html"><b><span data-zh="">如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en="">How to read a model release page: ten fields and three traps</span></b><span><span data-zh="">模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en="">Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://specul.com/en/hubs/open-weights-licensing.html"><b><span data-zh="">开放权重与开源许可</span><span data-en="">Open weights and open-source licensing</span></b><span><span data-zh="">主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en="">Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/hubs/open-weights-licensing.html"><b><span data-zh="">开放权重与开源许可</span><span data-en="">Open weights and open-source licensing</span></b><span><span data-zh="">主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en="">Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/comparisons/coding-models.html"><b><span data-zh="">编程用开放权重模型：稳定维度对照</span><span data-en="">Open-weight coding models on stable dimensions</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a></div></section>
+<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh="">同主题延伸</span><span data-en="">Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://models.specul.com/deep-reads/model-release-reading.html"><b><span data-zh="">如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en="">How to read a model release page: ten fields and three traps</span></b><span><span data-zh="">模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en="">Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://models.specul.com/deep-reads/open-weights-licence-guide.html"><b><span data-zh="">开放权重不等于开源：一份许可阅读指南</span><span data-en="">Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh="">模型 · “开放权重”指发布方公开了模型参数，但训练数据、训练代码和评估细节可能没有开放；使用条件由发布方的许可决定。“…</span><span data-en="">Models · Open weights means parameters are published; training data, code and …</span></span></a><a class="hub-card" href="https://models.specul.com/en/deep-reads/model-release-reading.html"><b><span data-zh="">如何读懂一个模型发布页：十个字段与三个陷阱</span><span data-en="">How to read a model release page: ten fields and three traps</span></b><span><span data-zh="">模型 · 模型发布页的写作目的通常是吸引关注，信息密度不均：关键规格有时藏在表格或脚注里，“最强”“颠覆”之类形容词却放…</span><span data-en="">Models · Release pages aim to attract attention; key specs hide in tables or f…</span></span></a><a class="hub-card" href="https://specul.com/en/hubs/open-weights-licensing.html"><b><span data-zh="">开放权重与开源许可</span><span data-en="">Open weights and open-source licensing</span></b><span><span data-zh="">主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en="">Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/hubs/open-weights-licensing.html"><b><span data-zh="">开放权重与开源许可</span><span data-en="">Open weights and open-source licensing</span></b><span><span data-zh="">主站 · “开放权重”只说明权重可获取；许可决定你能怎么用。常见类型包括 Apache-2.0、MIT 等宽松许可，Ll…</span><span data-en="">Home · “Open weights” only says weights are available; the licence determine…</span></span></a><a class="hub-card" href="https://specul.com/comparisons/coding-models.html"><b><span data-zh="">编程用开放权重模型：稳定维度对照</span><span data-en="">Open-weight coding models on stable dimensions</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a></div></section>
+<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh="">本站更多深读</span><span data-en="">More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh="">本站全部出版级深读</span><span data-en="">All deep reads on this site</span></b><span><span data-zh="">按主题查看本站所有深读长文</span><span data-en="">Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="distillation-and-small-models.html"><b><span data-zh="">蒸馏与小模型：为什么小尺寸模型值得认真看</span><span data-en="">Distillation and small models: why small models deserve serious attention</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a><a class="hub-card" href="moe-architecture-tradeoffs.html"><b><span data-zh="">混合专家（MoE）为什么成了主流：总参数、激活参数与部署取舍</span><span data-en="">Why mixture-of-experts became mainstream: total parameters, active parameters and deployment trade-offs</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a><a class="hub-card" href="open-weights-licence-guide.html"><b><span data-zh="">开放权重不等于开源：一份许可阅读指南</span><span data-en="">Open weights is not open source: a guide to reading model licences</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a></div></section>
+<section aria-label="Sources" class="hub-sources" id="sources"><h2><span data-zh="">来源与核验</span><span data-en="">Sources and verification</span></h2><p class="hub-meta"><span data-zh="">来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en="">Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://huggingface.co/docs/hub/model-cards" rel="noopener" target="_blank">Hugging Face 模型卡规范</a></li><li><a href="https://arxiv.org/abs/1810.03993" rel="noopener" target="_blank">Model Cards for Model Reporting 论文</a></li><li><a href="https://platform.openai.com/docs/deprecations" rel="noopener" target="_blank">OpenAI 发布与弃用说明</a></li></ul></section>
 </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>
