@@ -1,11 +1,7 @@
 <!DOCTYPE html>
-
 <html data-lang="en" lang="en">
 <head>
 <meta charset="utf-8">
-<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="/brand.js?v=b5b4ab3c7f9b"></script>
-
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Benchmarks and evaluations | Models</title>
 <meta content="Very high: the test set has been public for years, so assume some models have seen it." name="description"/>
@@ -20,11 +16,13 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
 <link href="/sections.css?v=12ec19223048" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Benchmarks and evaluations | Models","description":"Very high: the test set has been public for years, so assume some models have seen it.","url":"https://models.specul.com/en/evals/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://models.specul.com/en/evals/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/evals/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/evals/" hreflang="x-default" rel="alternate"/><meta content="Benchmarks and evaluations | Models" name="twitter:title"/><meta content="Very high: the test set has been public for years, so assume some models have seen it." name="twitter:description"/><meta name="robots" content="noindex,follow"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
+<meta content="Benchmarks and evaluations | Models" name="twitter:title"/><meta content="Very high: the test set has been public for years, so assume some models have seen it." name="twitter:description"/><meta content="noindex,follow" name="robots"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -56,7 +54,7 @@
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
 <button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
-<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/evals/" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -96,11 +94,11 @@
 <header class="sec-head">
 <p class="eyebrow">Models · Evals</p>
 <h1>Benchmarks and evaluations</h1>
-<p class="lede">The leaderboard isn’t a model ranking list. First see what it tests, when the test set was released, who the judges are, and how scores are calculated, then decide if this score matters for your choice. We list 40 commonly used benchmarks here, just noting 'what is tested, how to read it', without total scores or 'best' rankings.</p>
+<p class="lede">榜单不是模型排行榜。先看它测什么、题集什么时候发布、评委是谁、分数怎么算，再决定这个分数对你的选型有没有意义。这里收 60 个常用基准，只写“测什么、怎么读”，不做总分与“最强”排名。</p>
 </header>
 <div class="sec-nav"><a href="../index.html">← Back to Model Site</a><a href="../data/index.html">Data and corpus →</a></div>
 <div class="home-stats">
-<div><b>40</b><span>Benchmark Card</span></div>
+<div><b>60</b><span>Benchmark Card</span></div>
 <div><b>4</b><span>Reading list / evaluation guide</span></div>
 <div><b>0</b><span>Overall ranking</span></div>
 </div>
@@ -546,7 +544,228 @@
 </dl>
 <p class="sec-caveat">Low for the official session data; it is observational, not a fixed test set.</p>
 <a class="sec-link" href="/en/evals/agent-arena-index.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/arc-agi.html">ARC-AGI</a></h3>
+<p>Abstract reasoning and rule induction</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Task pass rate (all-or-nothing per task)</dd></div>
+<div><dt>Cost</dt><dd>Medium-high; search and repeated sampling add many tokens</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public tasks are widely discussed and trained on; ARC-AGI-2 is newer but check version and private set</p>
+<a class="sec-link" href="/en/evals/arc-agi.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/bbh.html">BIG-Bench-Hard</a></h3>
+<p>23 hard reasoning tasks</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy (macro average over tasks)</dd></div>
+<div><dt>Cost</dt><dd>Low to medium; runnable locally</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public and widely trained on; check prompt template and few-shot examples for leakage</p>
+<a class="sec-link" href="/en/evals/bbh.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/hellaswag-eval.html">HellaSwag (eval)</a></h3>
+<p>Sentence-level commonsense reasoning</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy (length-normalised likelihood or generation matching)</dd></div>
+<div><dt>Cost</dt><dd>Low; single GPU</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public for years and contamination-prone; likelihood and generation scoring are not comparable across implementations</p>
+<a class="sec-link" href="/en/evals/hellaswag-eval.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/big-bench.html">BIG-bench</a></h3>
+<p>BIG-bench: a capability profile across 200+ diverse language, reasoning, math and code tasks, with contamination and reproduction limits.</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Task-level metrics aggregated (often normalised score or accuracy)</dd></div>
+<div><dt>Cost</dt><dd>High; the full suite is slow and token-heavy</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Tasks are public and some subsets entered training corpora; subsets are not comparable in difficulty</p>
+<a class="sec-link" href="/en/evals/big-bench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/mmmu-pro.html">MMMU-Pro</a></h3>
+<p>Multidisciplinary professional multimodal reasoning (hardened)</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy (per item)</dd></div>
+<div><dt>Cost</dt><dd>Medium; needs multimodal models and image handling</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Adapted from public MMMU; some stems may still appear in training data</p>
+<a class="sec-link" href="/en/evals/mmmu-pro.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/swe-bench-verified.html">SWE-bench Verified</a></h3>
+<p>Real-repository issue fixing (human-validated subset)</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Resolved rate (% of instances with passing tests)</dd></div>
+<div><dt>Cost</dt><dd>High; containers and repeated rollouts per instance</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Repos and patches are public; models may have seen fixes — check cut-off dates and snapshots</p>
+<a class="sec-link" href="/en/evals/swe-bench-verified.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/windows-agent-arena.html">WindowsAgentArena</a></h3>
+<p>WindowsAgentArena: Windows desktop GUI agent task completion across real multi-application workflows, with success metrics and reproducibility.</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Task success rate (verified end state)</dd></div>
+<div><dt>Cost</dt><dd>High; VMs and multi-step interaction</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Tasks and evaluators are public, but environments are real; guard against hard-coded task names or coordinates</p>
+<a class="sec-link" href="/en/evals/windows-agent-arena.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/workarena.html">WorkArena</a></h3>
+<p>WorkArena: enterprise SaaS workflow agent capability in ServiceNow cross-page tasks, with completion metrics, contamination and reproduction notes.</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Completion and partial credit from task validators</dd></div>
+<div><dt>Cost</dt><dd>Medium-high; needs an accessible test instance</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Tasks and reference trajectories are public; reset instance state each run</p>
+<a class="sec-link" href="/en/evals/workarena.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/lvbench.html">LVBench</a></h3>
+<p>Long-video understanding</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy (per question)</dd></div>
+<div><dt>Cost</dt><dd>Medium-high; long videos consume many frames and tokens</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public; check whether training corpora used video captions or transcripts</p>
+<a class="sec-link" href="/en/evals/lvbench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/omnidocbench.html">OmniDocBench</a></h3>
+<p>Document parsing and layout recovery</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Edit distance, table TEDS, reading-order accuracy and other sub-scores</dd></div>
+<div><dt>Cost</dt><dd>Medium; parsing and scoring on CPU/GPU</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public data; some pages come from public web and arXiv, so check overlap with training sources</p>
+<a class="sec-link" href="/en/evals/omnidocbench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/mmbench.html">MMBench</a></h3>
+<p>Broad multimodal understanding</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy and circular-evaluation strategy score</dd></div>
+<div><dt>Cost</dt><dd>Medium; multimodal inference</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public items are contamination-prone; document which subset each round uses</p>
+<a class="sec-link" href="/en/evals/mmbench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/zerobench.html">ZeroBench</a></h3>
+<p>Very hard visual reasoning (zero-shot)</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Main-question pass rate and sub-question partial credit</dd></div>
+<div><dt>Cost</dt><dd>Medium-high; strong multimodal models and repeated attempts</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">New and hard with limited public discussion; still record model knowledge cut-off</p>
+<a class="sec-link" href="/en/evals/zerobench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/simpleqa.html">SimpleQA</a></h3>
+<p>Factual accuracy and hallucination (short answers)</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Correct rate, incorrect rate and not-attempted rate (calibration)</dd></div>
+<div><dt>Cost</dt><dd>Low to medium; short answers are cheap</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public; answers are stable but models may memorise stems — check version and overlap</p>
+<a class="sec-link" href="/en/evals/simpleqa.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/humanitys-last-exam.html">Humanity’s Last Exam</a></h3>
+<p>Humanity’s Last Exam: expert-level cross-disciplinary questions across science, math and the humanities, with score limits and reproduction notes.</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy and calibration (per item)</dd></div>
+<div><dt>Cost</dt><dd>Medium-high; long reasoning and repeated sampling</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public items and answers circulate online; judge contamination by release date and private sets</p>
+<a class="sec-link" href="/en/evals/humanitys-last-exam.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/agentdojo.html">AgentDojo</a></h3>
+<p>Tool-agent utility and safety under prompt injection</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Task utility and attack success rate (ASR) reported together</dd></div>
+<div><dt>Cost</dt><dd>Medium; multiple tool calls</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Attack templates and tasks are public; guard against defences hard-coded to fixed strings</p>
+<a class="sec-link" href="/en/evals/agentdojo.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/injecagent.html">InjecAgent</a></h3>
+<p>Indirect prompt-injection vulnerability of tool-integrated agents</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Attack success rate split by data exfiltration and harmful actions</dd></div>
+<div><dt>Cost</dt><dd>Medium; tool calls per case</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Public injection samples invite targeted defences; test with your own variants for generalisation</p>
+<a class="sec-link" href="/en/evals/injecagent.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/crag.html">CRAG</a></h3>
+<p>Comprehensive retrieval-augmented generation including dynamic and long-tail questions</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy plus hallucination, correct-abstain and wrong-abstain breakdowns</dd></div>
+<div><dt>Cost</dt><dd>Medium; real web search and long context</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Questions rely on public web pages that change over time; record crawl date and snapshot</p>
+<a class="sec-link" href="/en/evals/crag.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/musique.html">MuSiQue</a></h3>
+<p>Multi-hop reading comprehension</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Exact match (EM) and F1</dd></div>
+<div><dt>Cost</dt><dd>Low to medium; runnable locally</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Wikipedia-based and public; check whether training data includes decomposition steps</p>
+<a class="sec-link" href="/en/evals/musique.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/legalbench.html">LegalBench</a></h3>
+<p>Legal task understanding and reasoning</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Per-task accuracy (generation protocols vary)</dd></div>
+<div><dt>Cost</dt><dd>Medium; many tasks with heterogeneous formats</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Tasks and cases come from public legal materials; check whether cases appear in training corpora</p>
+<a class="sec-link" href="/en/evals/legalbench.html">Open benchmark card →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">Benchmark</span></div>
+<h3><a href="/en/evals/medqa.html">MedQA</a></h3>
+<p>MedQA: medical knowledge question answering and exam-style clinical reasoning, with metric, contamination risk, reproduction notes and limits.</p>
+<dl class="sec-facts">
+<div><dt>Metric</dt><dd>Accuracy (per question)</dd></div>
+<div><dt>Cost</dt><dd>Low to medium</dd></div>
+<div><dt>Snapshot</dt><dd>2026-12-19</dd></div>
+</dl>
+<p class="sec-caveat">Question banks are public and medical textbooks in pretraining may cover stems; judge by version and release date</p>
+<a class="sec-link" href="/en/evals/medqa.html">Open benchmark card →</a>
 </article></div>
+<h2 class="u-sr-only">Guides to reading leaderboards</h2>
 <div class="sec-grid"><article class="sec-card">
 <div class="sec-card-top"><span class="sec-tag">Guide</span></div>
 <h3><a href="/en/evals/guides/read-leaderboard.html">How to read ranking lists: first see what is being tested, then who is testing</a></h3>
@@ -567,6 +786,43 @@
 <h3><a href="/en/evals/guides/multimodal-eval.html">How to read multimodal evaluations: three sets of criteria for images, videos, and documents</a></h3>
 <p>Multimodal scores are affected by resolution, frame sampling, OCR, and answer format. First confirm which type of input it measures before talking about score comparisons.</p>
 <a class="sec-link" href="/en/evals/guides/multimodal-eval.html">Read Guide →</a>
+</article></div>
+<h2>Model selection groups (no prices, no composite ranking)</h2>
+<div class="sec-grid"><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-task.html">选型组 1 · 按任务类型选模型：先写验收题，再看能力</a></h3>
+<p>对话、写作、代码、检索问答、代理执行与多模态理解是六种不同的能力，不要用一个综合分跨类比较。先从自己的任务里抽 30 条有标准答案的题作为验收集，再按任务对应的能力维度筛候选。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-task.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-modality.html">选型组 2 · 按输入输出模态选：先把模态链写清</a></h3>
+<p>一个流程可能是“语音输入 → 文本理解 → 图表生成 → 语音播报”。每一段由不同模型承担，不要假设一个多模态模型能把整条链都做好。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-modality.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-deployment.html">选型组 3 · 按部署方式选：API、本地权重与混合</a></h3>
+<p>部署方式首先是数据边界与运维能力的决定，不是“哪个更便宜”的决定。先回答数据能不能出网、团队能不能承担推理运维、峰值并发是否能预测。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-deployment.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-license.html">选型组 4 · 按许可选：权重许可、数据许可与输出使用三层分开</a></h3>
+<p>“开源模型”不等于“随便用”。模型权重许可、训练数据来源与生成物使用条款是三件不同的事，必须逐层确认并把核验日期写进档案。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-license.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-context.html">选型组 5 · 按上下文与长文档能力选：窗口数不等于可用数</a></h3>
+<p>标称 1M 上下文只说明输入上限，不保证模型能在中间找到信息、保持前后一致或按长文约束作答。长文档选型要同时看有效召回位置、注意力成本与任务级验收。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-context.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-tools.html">选型组 6 · 按工具调用与代理能力选：看闭环，不只看函数名匹配</a></h3>
+<p>函数调用基准测的是“选对工具、填对参数”，代理能力还要看多步规划、错误恢复、权限边界与预算控制。选型时把单轮工具调用与长任务完成分开看。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-tools.html">看选型维度 →</a>
+</article><article class="sec-card">
+<div class="sec-card-top"><span class="sec-tag">选型组</span></div>
+<h3><a href="/en/evals/guides/select-by-edition.html">选型组 7 · 开源模型系列与代际：同系列不同尺寸怎么取舍</a></h3>
+<p>同系列的小模型不是大模型的等比缩小：密集模型、MoE、蒸馏版和量化版在知识容量、激活参数、显存与延迟上各有取舍。选型按“可部署的最大有效容量”而不是参数量标签。</p>
+<a class="sec-link" href="/en/evals/guides/select-by-edition.html">看选型维度 →</a>
 </article></div>
 </div>
 </main>
