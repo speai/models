@@ -435,4 +435,6 @@
   <url><loc>https://models.specul.com/en/license.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
   <url><loc>https://models.specul.com/families/agent-venus/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
   <url><loc>https://models.specul.com/families/llm-jp/</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/families/ling/</loc><lastmod>2026-12-26</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/families/ling/</loc><lastmod>2026-12-26</lastmod><priority>0.4</priority></url>
 </urlset>
