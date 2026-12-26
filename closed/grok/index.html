@@ -1,200 +1,206 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Grok（闭源 API） · 闭源谱系卡</title>
-<meta content="Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-25。" name="description"/>
-<link href="https://models.specul.com/closed/grok/" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Grok（闭源 API） · 闭源谱系卡" property="og:site_name"/>
-<meta content="https://models.specul.com/closed/grok/" property="og:url"/>
-<meta content="Grok（闭源 API） · 闭源谱系卡" property="og:title"/>
-<meta content="Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-25。" property="og:description"/>
-<meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="zh_CN" property="og:locale"/>
-<meta content="en_US" property="og:locale:alternate"/>
-<meta content="#16121f" name="theme-color"/>
-<link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
-<link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="../../brand.js?v=b5b4ab3c7f9b"></script>
-<link href="../../brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
-<link href="../../site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Grok（闭源 API） 闭源谱系卡","description":"Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-25。","url":"https://models.specul.com/closed/grok/","dateModified":"2026-12-25"}</script>
-<link href="https://models.specul.com/closed/grok/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/grok/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/grok/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Grok（闭源 API） · 闭源谱系卡</title>
+  <meta name="description" content="Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-26。" />
+  <link rel="canonical" href="https://models.specul.com/closed/grok/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Grok（闭源 API） · 闭源谱系卡" />
+  <meta property="og:url" content="https://models.specul.com/closed/grok/" />
+  <meta property="og:title" content="Grok（闭源 API） · 闭源谱系卡" />
+  <meta property="og:description" content="Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-26。" />
+  <meta property="og:image" content="https://specul.com/home-shots/og-home.jpg?v=20261123d" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../../brand.js?v=b5b4ab3c7f9b"></script>
+  <link rel="stylesheet" href="../../brand.css?v=b5b4ab3c7f9b" />
+  <link rel="stylesheet" href="../../site.css?v=1fdafe53b8d3" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Grok（闭源 API） 闭源谱系卡","description":"Grok（闭源 API）（xAI（官方文档页 2026-10 自称 SpaceXSI））的闭源谱系卡：当前代 Grok 4.7、官方规格事实全部挂出处、30 天复核周期。资料更新到 2026-12-26。","url":"https://models.specul.com/closed/grok/","dateModified":"2026-12-26"}</script>
+<link rel="stylesheet" href="../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
-<header class="site-header">
-<div class="container site-bar">
-<a class="brand" href="https://specul.com/" title="投机取巧">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="brand-text">
-<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
-</span>
-</a>
-<nav aria-label="站点导航" class="nav-links">
-<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
-<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
-<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
-<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
-</nav>
-<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-<span class="nav-tools">
-<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="Switch to English" class="icon-btn" href="/en/closed/grok/" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
-</span>
-<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
-<i></i><i></i><i></i>
-</button>
-</div>
-</header>
-<div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
-<div class="nav-drawer-h">
-<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
-<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
-</div>
-<nav class="nav-drawer-list">
-<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
-<div class="nav-drawer-foot">
-<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
-</div>
-</aside>
-<main id="main">
-<div class="container">
-<nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh="">回开放权重图谱</span><span data-en="">Back to the open-weight map</span></a></nav>
-<header class="page-head">
-<p class="eyebrow"><span data-zh="">xAI（官方文档页 2026-10 自称 SpaceXSI）</span><span data-en="">xAI (official docs self-brand as SpaceXSI, Oct 2026)</span>　·　<span data-zh="">闭源谱系卡</span><span data-en="">closed model lineage card</span>　·　<span data-zh="">当前代</span><span data-en="">current generation</span> <span data-zh="">Grok 4.7</span><span data-en="">Grok 4.7</span>（2026-09）</p>
-<h1><span data-zh="">Grok（闭源 API）</span><span data-en="">Grok (closed API)</span><span class="sub"><span data-zh="">闭源模型 · 官方规格快照 · 带复核周期</span><span data-en="">closed model · official spec snapshot · with review cycle</span></span></h1>
-<p class="lede"><span data-zh="">闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自称 SpaceXSI（Memphis 数据中心口径），品牌归属变化这里不推测、只记录页面原文。</span><span data-en="">A closed flagship line (code and agentic focus): specs copied from official docs. Honest note: in the 2026-10-20 snapshot the official docs self-brand as SpaceXSI (Memphis data-center wording); this site records the page text without speculating on brand changes.</span></p>
-<p class="closed-access"><b><span data-zh="">怎么用得到</span><span data-en="">How you can use it</span>：</b><span data-zh="">API 与 X 订阅；权重不开源。</span><span data-en="">API and X subscription; weights are not open.</span></p>
-<p class="fam-onsite"><span data-zh="">权重不开源，这里无量化对比；X 内产品形态在 AI 导航有站点条目。</span><span data-en="">No open weights, no quantisation coverage; the X product entry is listed in AI Directory.</span></p>
-</header>
-<section class="fam-sec cn-sec">
-<h2><span data-zh="">中文生态</span><span data-en="">China availability</span> <small><span data-zh="">国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en="">domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
-<ul class="fam-claims cn-rows">
-<li><b><span data-zh="">出品属地</span><span data-en="">Origin</span></b>　<span data-zh="">国外出品</span><span data-en="">foreign-made</span>　<span data-zh="">出品方为 xAI（美国）；官方文档页 2026-10 自称 SpaceXSI，属地按 xAI 记录。</span><span data-en="">Made by xAI (US); the Oct 2026 docs self-brand as SpaceXSI — origin recorded as xAI.</span></li>
-<li><b><span data-zh="">国内下载</span><span data-en="">Direct access</span></b>　<span data-zh="">直连不可达</span><span data-en="">direct blocked</span>　<span data-zh="">x.ai 大陆直连实测不可达（2026-10-30 复测同口径，S52 探测）；官方服务不面向大陆。</span><span data-en="">x.ai unreachable direct from the mainland (re-measured 2026-10-30, S52 convention); the official service does not serve the mainland.</span></li>
-<li><b><span data-zh="">备案状态</span><span data-en="">CAC filing</span></b>　<span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span>：<span data-zh="">公示名单未检索到 xAI 相关条目（2026-10-20 检索 13 批附件）。</span><span data-en="">No xAI entry found in the public registry (13 batch attachments searched on 2026-10-20).</span></li>
-</ul>
-<p class="fam-claims-note"><span data-zh="">备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en="">Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
-<ul class="fam-src-list cn-srcs"><li><span data-zh="">网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en="">CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" rel="noopener" target="_blank">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li></ul>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">代次</span><span data-en="">Generations</span> <small><span data-zh="">按官方发布/文档页记录</span><span data-en="">as recorded by official releases and docs</span></small></h2>
-<ul class="fam-gens">
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">Grok 4.8（计划）</span><span data-en="">Grok 4.8（计划）</span></b><span class="fam-gen-date">2026-12-25</span></div>
-<p><span data-zh="">2026-12-25 马斯克在 X 发文：Grok 4.8 改用原定 1.8T 循环模型（Looped Model），取代原计划 1.7T 非循环模型；1.8T 目前处于强化学习（RL）阶段，计划圣诞节后不久至少推出测试版；3.6T 循环模型已开始训练，拥有更多不重复训练数据，预计约 20 天完成训练。xAI 未发布模型卡、基准、上下文、API/开源时间表，也未说明 1.7T 方案是否保留。</span><span data-en="">Elon Musk said on X on 25 December 2026 that Grok 4.8 will use the originally planned 1.8T looped model instead of a 1.7T unlooped model; the 1.8T is now in reinforcement learning and at least a beta is planned shortly after Christmas, while a 3.6T looped model has begun training with more unique training data and is expected to finish in about 20 days. xAI has published no model card, benchmarks, context length, API/open-source timeline or the fate of the 1.7T plan.</span></p>
-<a class="fam-src" href="https://www.ithome.com/1/047/273.htm" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">Grok 4.7</span><span data-en="">Grok 4.7</span></b><span class="fam-gen-date">2026-09</span><span class="fam-gen-cur"><span data-zh="">当前代</span><span data-en="">current</span></span></div>
-<p><span data-zh="">当前旗舰：2026-09-21 发布（xAI 官方公告，同日进入 Cursor 与 GitHub Copilot）；官方模型页列 500,000 上下文、Text+Image 输入 / Text 输出，reasoning effort 支持 low/medium/high/xhigh（默认 high）；官方文档注明 Grok 4.7 的知识截点为 2026 年 5 月。</span><span data-en="">Current flagship: launched 2026-09-21 (official xAI announcement, arriving in Cursor and GitHub Copilot the same day); official model page lists 500,000 context, Text+Image input / Text output and reasoning effort low/medium/high/xhigh (default high); official docs state Grok 4.7's knowledge cutoff is May 2026.</span></p>
-<a class="fam-src" href="https://x.ai/news/grok-4-7" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">Grok 4.5 / 4.6</span><span data-en="">Grok 4.5 / 4.6</span></b><span class="fam-gen-date">2026</span></div>
-<p><span data-zh="">上一档：grok-4.5 模型页仍在册（At a glance 500,000 上下文）；官方 Models 总览页 4.20 / 4.3 / 4.5 / 4.6 / 4.7 各档并列在册。</span><span data-en="">Previous tier: the grok-4.5 model page is still listed (At a glance 500,000 context); the official Models overview lists 4.20 / 4.3 / 4.5 / 4.6 / 4.7 side by side.</span></p>
-<a class="fam-src" href="https://x.ai/docs/developers/models/grok-4.5" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-<li class="fam-gen">
-<div class="fam-gen-head"><b><span data-zh="">Grok 4.x 前代</span><span data-en="">Grok 4.x predecessor</span></b><span class="fam-gen-date">2025–2026</span></div>
-<p><span data-zh="">grok-4.20 及更早代在官方文档在册（官方注明 grok-4.20 起不支持 logprobs 字段）。</span><span data-en="">grok-4.20 and earlier listed in official docs (which note logprobs are unsupported from grok-4.20 on).</span></p>
-<a class="fam-src" href="https://docs.x.ai/developers/models" rel="noopener" target="_blank"><span data-zh="">官方页面 ↗</span><span data-en="">official page ↗</span></a>
-</li>
-</ul>
-</section>
-<section class="fam-sec">
-<h2><span data-zh="">官方怎么说（每条带出处）</span><span data-en="">Official spec facts (each with a source)</span> <small><span data-zh="">资料时间</span><span data-en="">as of</span></small></h2>
-<ul class="fam-claims cn-rows">
-<li><b><span data-zh="">Grok 4.8 计划（未发布）</span><span data-en="">Grok 4.8 plan (unreleased)</span></b>　<span data-zh="">1.8T 循环模型取代 1.7T 非循环模型；12-25 处于 RL，计划圣诞后推测试版；3.6T 循环模型已开训、预计约 20 天完成。均为马斯克 X 帖文口径，xAI 无模型卡/基准/API 时间表。</span><span data-en="">A 1.8T looped model replaces the 1.7T unlooped plan; in RL on 25 December with a beta planned after Christmas; a 3.6T looped model has started training with about 20 days to completion. All from Musk’s X post; xAI has no model card, benchmarks or API timeline.</span><a class="fam-src" href="https://www.ithome.com/1/047/273.htm" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-<li><b><span data-zh="">上下文窗口</span><span data-en="">Context window</span></b>　<span data-zh="">500,000 tokens（Grok 4.7 官方模型页 At a glance）</span><span data-en="">500,000 tokens (Grok 4.7 official model page, At a glance)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-<li><b><span data-zh="">知识截点</span><span data-en="">Knowledge cutoff</span></b>　<span data-zh="">2026-05（官方文档信息框原文：「The knowledge cut-off date of Grok 4.7 is May 2026」；旧口径 2026-02-01 是 4.5 代截点，已随换代更新）</span><span data-en="">May 2026 (official docs info box verbatim: "The knowledge cut-off date of Grok 4.7 is May 2026"; the older Feb 1, 2026 figure was the 4.5-generation cutoff and moved with the generation change)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-3" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-<li><b><span data-zh="">输入模态</span><span data-en="">Input modalities</span></b>　<span data-zh="">文本 + 图像输入、文本输出（Grok 4.7 官方模型页 At a glance：Modalities = Text, Image → Text）</span><span data-en="">Text + image input, text output (Grok 4.7 official model page At a glance: Modalities = Text, Image → Text)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-<li><b><span data-zh="">推理强度</span><span data-en="">Reasoning effort</span></b>　<span data-zh="">支持 low / medium / high / xhigh，默认 high（Grok 4.7 官方模型页 Details）</span><span data-en="">Supports low / medium / high / xhigh, default high (Grok 4.7 official model page, Details)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-<li><b><span data-zh="">实时信息</span><span data-en="">Realtime data</span></b>　<span data-zh="">官方文档：模型本身无实时事件知识，需开启服务端搜索工具（Web Search / X Search）</span><span data-en="">Official docs: no realtime knowledge by default; server-side search tools (Web Search / X Search) must be enabled</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-3" rel="noopener" target="_blank"><span data-zh="">出处 ↗</span><span data-en="">source ↗</span></a></li>
-</ul>
-<p class="fam-claims-note"><span data-zh="">以上转述官方文档和发布页；资料时间之后厂商可能改规格。价格看官方定价页，链接在下面。</span><span data-en="">The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</span></p>
-</section>
-<section class="fam-sec fam-sources">
-<h2><span data-zh="">出处</span><span data-en="">Sources</span></h2>
-<ul class="fam-src-list"><li><span data-zh="">Grok 4.7 官方公告（2026-09-21 发布：Cursor / Grok Build / Grok API 同日可用）：</span><span data-en="">Introducing Grok 4.7 official announcement (released 2026-09-21: available in Cursor / Grok Build / Grok API the same day): </span><a href="https://x.ai/news/grok-4-7" rel="noopener" target="_blank">https://x.ai/news/grok-4-7</a></li><li><span data-zh="">Grok 4.7 官方模型页（2026-12-20 复核：500,000 上下文 / Text+Image→Text / reasoning effort low–xhigh 默认 high）：</span><span data-en="">Grok 4.7 official model page (rechecked 2026-12-20: 500,000 context / Text+Image→Text / reasoning effort low–xhigh default high): </span><a href="https://docs.x.ai/developers/models/grok-4.7" rel="noopener" target="_blank">https://docs.x.ai/developers/models/grok-4.7</a></li><li><span data-zh="">xAI 文档 Grok models &amp; pricing 页（原 grok-3 URL 现承载全站模型总览与截点信息；2026-12-20 复核：4.7 截点为 2026 年 5 月，无实时知识需开搜索工具）：</span><span data-en="">xAI docs Grok models &amp; pricing page (the former grok-3 URL now carries the site-wide model overview and cutoff info; rechecked 2026-12-20: 4.7 cutoff is May 2026, no realtime knowledge without search tools): </span><a href="https://docs.x.ai/developers/models/grok-3" rel="noopener" target="_blank">https://docs.x.ai/developers/models/grok-3</a></li><li><span data-zh="">IT之家：马斯克圣诞放大招，原定 Grok 4.9 的模型直接提前变 4.8（2026-12-25）：</span><span data-en="">IT Home: Musk moves the planned Grok 4.9 model up to Grok 4.8 (25 December 2026): </span><a href="https://www.ithome.com/1/047/273.htm" rel="noopener" target="_blank">https://www.ithome.com/1/047/273.htm</a></li><li><span data-zh="">凤凰网科技：马斯克宣布 Grok 4.8 改用 1.8 万亿参数循环模型（2026-12-25）：</span><span data-en="">Ifeng Tech: Musk says Grok 4.8 switches to a 1.8T looped model (25 December 2026): </span><a href="https://tech.ifeng.com/c/8z8OeBgW4xb" rel="noopener" target="_blank">https://tech.ifeng.com/c/8z8OeBgW4xb</a></li>
-</ul>
-<p class="fam-foot"><span data-zh="">资料时间：2026-12-25 · 复核周期 30 天 · 下次再看一遍：2027-01-24 前。</span><span data-en="">Data as of 2026-12-25 · 30-day review cycle · next look by 2027-01-24.</span></p>
-</section>
-</div>
-</main>
-<footer class="site-footer foot-single">
-<div class="container foot-line">
-<div class="foot-brand">
-<span class="foot-brand-main">
-<span aria-hidden="true" class="brand-dot"></span>
-<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
-</span>
-<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
-</div>
-<nav aria-label="Footer site links" class="foot-sites">
-<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
-<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
-</nav>
-<nav aria-label="Legal and corrections" class="foot-legal">
-<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
-</nav>
-</div>
-</footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
-<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
-<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
-<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
-<a aria-current="page" href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
-<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
-<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
-<a href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
-<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
-<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
-<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
+  <div class="container">
+    <nav class="crumbs"><a href="https://models.specul.com/">← <span data-zh>回开放权重图谱</span><span data-en>Back to the open-weight map</span></a></nav>
+    <header class="page-head">
+      <p class="eyebrow"><span data-zh>xAI（官方文档页 2026-10 自称 SpaceXSI）</span><span data-en>xAI (official docs self-brand as SpaceXSI, Oct 2026)</span>　·　<span data-zh>闭源谱系卡</span><span data-en>closed model lineage card</span>　·　<span data-zh>当前代</span><span data-en>current generation</span> <span data-zh>Grok 4.7</span><span data-en>Grok 4.7</span>（2026-09）</p>
+      <h1><span data-zh>Grok（闭源 API）</span><span data-en>Grok (closed API)</span><span class="sub"><span data-zh>闭源模型 · 官方规格快照 · 带复核周期</span><span data-en>closed model · official spec snapshot · with review cycle</span></span></h1>
+      <p class="lede"><span data-zh>闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自称 SpaceXSI（Memphis 数据中心口径），品牌归属变化这里不推测、只记录页面原文。</span><span data-en>A closed flagship line (code and agentic focus): specs copied from official docs. Honest note: in the 2026-10-20 snapshot the official docs self-brand as SpaceXSI (Memphis data-center wording); this site records the page text without speculating on brand changes.</span></p>
+      <p class="closed-access"><b><span data-zh>怎么用得到</span><span data-en>How you can use it</span>：</b><span data-zh>API 与 X 订阅；权重不开源。</span><span data-en>API and X subscription; weights are not open.</span></p>
+      <p class="fam-onsite"><span data-zh>权重不开源，这里无量化对比；X 内产品形态在 AI 导航有站点条目。</span><span data-en>No open weights, no quantisation coverage; the X product entry is listed in AI Directory.</span></p>
+    </header>
+
+
+    <section class="fam-sec cn-sec">
+      <h2><span data-zh>中文生态</span><span data-en>China availability</span> <small><span data-zh>国产 / 国内可直接用 / 备案状态 · 快照</span><span data-en>domestic / direct access / CAC filing · snapshot</span> 2026-10-20</small></h2>
+      <ul class="fam-claims cn-rows">
+        <li><b><span data-zh>出品属地</span><span data-en>Origin</span></b>　<span data-zh>国外出品</span><span data-en>foreign-made</span>　<span data-zh>出品方为 xAI（美国）；官方文档页 2026-10 自称 SpaceXSI，属地按 xAI 记录。</span><span data-en>Made by xAI (US); the Oct 2026 docs self-brand as SpaceXSI — origin recorded as xAI.</span></li>
+        <li><b><span data-zh>国内下载</span><span data-en>Direct access</span></b>　<span data-zh>直连不可达</span><span data-en>direct blocked</span>　<span data-zh>x.ai 大陆直连实测不可达（2026-10-30 复测同口径，S52 探测）；官方服务不面向大陆。</span><span data-en>x.ai unreachable direct from the mainland (re-measured 2026-10-30, S52 convention); the official service does not serve the mainland.</span></li>
+        <li><b><span data-zh>备案状态</span><span data-en>CAC filing</span></b>　<span data-zh>未见于备案名单</span><span data-en>not in filing list</span>：<span data-zh>公示名单未检索到 xAI 相关条目（2026-10-20 检索 13 批附件）。</span><span data-en>No xAI entry found in the public registry (13 batch attachments searched on 2026-10-20).</span></li>
+      </ul>
+      <p class="fam-claims-note"><span data-zh>备案信息按网信办《生成式人工智能服务已备案信息》公示名单抄编号；「国内可直连」是在本地网络实际打开过一次的记录，不是厂商承诺。</span><span data-en>Filing status is quoted from the CAC public registry by number. "Direct access" means the page opened once from a mainland network — not a vendor promise.</span></p>
+      <ul class="fam-src-list cn-srcs"><li><span data-zh>网信办《生成式人工智能服务已备案信息》滚动公告页（13 个批次附件 PDF，2026-10-20 全量下载检索）：</span><span data-en>CAC · filed generative-AI service information (rolling announcement page, 13 batch attachment PDFs, full download &amp; search on 2026-10-20): </span><a href="https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm" target="_blank" rel="noopener">https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm</a></li></ul>
+    </section>
+
+    <section class="fam-sec">
+      <h2><span data-zh>代次</span><span data-en>Generations</span> <small><span data-zh>按官方发布/文档页记录</span><span data-en>as recorded by official releases and docs</span></small></h2>
+      <ul class="fam-gens">
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>Grok 4.8（计划）</span><span data-en>Grok 4.8（计划）</span></b><span class="fam-gen-date">2026-12-25</span></div>
+          <p><span data-zh>2026-12-25 马斯克在 X 发文：Grok 4.8 改用原定 1.8T 循环模型（Looped Model），取代原计划 1.7T 非循环模型；1.8T 目前处于强化学习（RL）阶段，计划圣诞节后不久至少推出测试版；3.6T 循环模型已开始训练，拥有更多不重复训练数据，预计约 20 天完成训练。xAI 未发布模型卡、基准、上下文、API/开源时间表，也未说明 1.7T 方案是否保留。</span><span data-en>Elon Musk said on X on 25 December 2026 that Grok 4.8 will use the originally planned 1.8T looped model instead of a 1.7T unlooped model; the 1.8T is now in reinforcement learning and at least a beta is planned shortly after Christmas, while a 3.6T looped model has begun training with more unique training data and is expected to finish in about 20 days. xAI has published no model card, benchmarks, context length, API/open-source timeline or the fate of the 1.7T plan.</span></p>
+          <a class="fam-src" href="https://www.ithome.com/1/047/273.htm" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>Grok 4.7</span><span data-en>Grok 4.7</span></b><span class="fam-gen-date">2026-09</span><span class="fam-gen-cur"><span data-zh>当前代</span><span data-en>current</span></span></div>
+          <p><span data-zh>当前旗舰：2026-09-21 发布（xAI 官方公告，同日进入 Cursor 与 GitHub Copilot）；官方模型页列 500,000 上下文、Text+Image 输入 / Text 输出，reasoning effort 支持 low/medium/high/xhigh（默认 high）；官方文档注明 Grok 4.7 的知识截点为 2026 年 5 月。</span><span data-en>Current flagship: launched 2026-09-21 (official xAI announcement, arriving in Cursor and GitHub Copilot the same day); official model page lists 500,000 context, Text+Image input / Text output and reasoning effort low/medium/high/xhigh (default high); official docs state Grok 4.7&#39;s knowledge cutoff is May 2026.</span></p>
+          <a class="fam-src" href="https://x.ai/news/grok-4-7" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>Grok 4.5 / 4.6</span><span data-en>Grok 4.5 / 4.6</span></b><span class="fam-gen-date">2026</span></div>
+          <p><span data-zh>上一档：grok-4.5 模型页仍在册（At a glance 500,000 上下文）；官方 Models 总览页 4.20 / 4.3 / 4.5 / 4.6 / 4.7 各档并列在册。</span><span data-en>Previous tier: the grok-4.5 model page is still listed (At a glance 500,000 context); the official Models overview lists 4.20 / 4.3 / 4.5 / 4.6 / 4.7 side by side.</span></p>
+          <a class="fam-src" href="https://x.ai/docs/developers/models/grok-4.5" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+        <li class="fam-gen">
+          <div class="fam-gen-head"><b><span data-zh>Grok 4.x 前代</span><span data-en>Grok 4.x predecessor</span></b><span class="fam-gen-date">2025–2026</span></div>
+          <p><span data-zh>grok-4.20 及更早代在官方文档在册（官方注明 grok-4.20 起不支持 logprobs 字段）。</span><span data-en>grok-4.20 and earlier listed in official docs (which note logprobs are unsupported from grok-4.20 on).</span></p>
+          <a class="fam-src" href="https://docs.x.ai/developers/models" target="_blank" rel="noopener"><span data-zh>官方页面 ↗</span><span data-en>official page ↗</span></a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="fam-sec">
+      <h2><span data-zh>官方怎么说（每条带出处）</span><span data-en>Official spec facts (each with a source)</span> <small><span data-zh>资料时间</span><span data-en>as of</span></small></h2>
+      <ul class="fam-claims cn-rows">
+        <li><b><span data-zh>Grok 3.6T 训练细节（Musk 口径）</span><span data-en>Grok 3.6T training details (Musk’s account)</span></b>　<span data-zh>Musk 12-25/26 在 X 补充：3.6T 循环模型 k=2、约 130T token horizon、22 万块 GB300、约 20 天；称自研 C/C++ 第一性原理栈，旧 JAX 栈无法超过约 4.5 万 GPU 且同等训练 &gt;6 个月；按口径估算约 2.5×10²⁶ FLOPs；未来可借 NVFP4 与 NVLink/以太网吞吐改进提速，并将 Starlink 星间通信经验用于 GPU 集群处理链路中断；训练时 GPU 机架平均功耗超额定 50%、峰值约 MaxP 额定 90%。无独立复现、无 xAI 模型卡/基准。</span><span data-en>Musk added on X on 25–26 December: the 3.6T looped model uses k=2, about a 130T-token horizon, 220,000 GB300 GPUs and roughly 20 days; a custom C/C++ first-principles stack because the old JAX stack could not scale past about 45,000 GPUs and the same run would take more than six months; his figures imply about 2.5×10²⁶ FLOPs; future NVFP4 and NVLink/Ethernet throughput gains could speed it further, with Starlink inter-satellite communication lessons applied to GPU-cluster link failures; GPU racks averaged over 50% above rated power and peaked around 90% of MaxP. No independent reproduction, no xAI model card or benchmark.</span><a class="fam-src" href="https://www.163.com/tech/article/KI9O7DIP00097U7T.html" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>Grok 4.8 计划（未发布）</span><span data-en>Grok 4.8 plan (unreleased)</span></b>　<span data-zh>1.8T 循环模型取代 1.7T 非循环模型；12-25 处于 RL，计划圣诞后推测试版；3.6T 循环模型已开训、预计约 20 天完成。均为马斯克 X 帖文口径，xAI 无模型卡/基准/API 时间表。</span><span data-en>A 1.8T looped model replaces the 1.7T unlooped plan; in RL on 25 December with a beta planned after Christmas; a 3.6T looped model has started training with about 20 days to completion. All from Musk’s X post; xAI has no model card, benchmarks or API timeline.</span><a class="fam-src" href="https://www.ithome.com/1/047/273.htm" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>上下文窗口</span><span data-en>Context window</span></b>　<span data-zh>500,000 tokens（Grok 4.7 官方模型页 At a glance）</span><span data-en>500,000 tokens (Grok 4.7 official model page, At a glance)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>知识截点</span><span data-en>Knowledge cutoff</span></b>　<span data-zh>2026-05（官方文档信息框原文：「The knowledge cut-off date of Grok 4.7 is May 2026」；旧口径 2026-02-01 是 4.5 代截点，已随换代更新）</span><span data-en>May 2026 (official docs info box verbatim: &quot;The knowledge cut-off date of Grok 4.7 is May 2026&quot;; the older Feb 1, 2026 figure was the 4.5-generation cutoff and moved with the generation change)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-3" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>输入模态</span><span data-en>Input modalities</span></b>　<span data-zh>文本 + 图像输入、文本输出（Grok 4.7 官方模型页 At a glance：Modalities = Text, Image → Text）</span><span data-en>Text + image input, text output (Grok 4.7 official model page At a glance: Modalities = Text, Image → Text)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>推理强度</span><span data-en>Reasoning effort</span></b>　<span data-zh>支持 low / medium / high / xhigh，默认 high（Grok 4.7 官方模型页 Details）</span><span data-en>Supports low / medium / high / xhigh, default high (Grok 4.7 official model page, Details)</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+        <li><b><span data-zh>实时信息</span><span data-en>Realtime data</span></b>　<span data-zh>官方文档：模型本身无实时事件知识，需开启服务端搜索工具（Web Search / X Search）</span><span data-en>Official docs: no realtime knowledge by default; server-side search tools (Web Search / X Search) must be enabled</span><a class="fam-src" href="https://docs.x.ai/developers/models/grok-3" target="_blank" rel="noopener"><span data-zh>出处 ↗</span><span data-en>source ↗</span></a></li>
+      </ul>
+      <p class="fam-claims-note"><span data-zh>以上转述官方文档和发布页；资料时间之后厂商可能改规格。价格看官方定价页，链接在下面。</span><span data-en>The above transcribe official docs and release pages; vendors may have changed specs since. For pricing, use the official pricing page linked below.</span></p>
+    </section>
+
+    <section class="fam-sec fam-sources">
+      <h2><span data-zh>出处</span><span data-en>Sources</span></h2>
+      <ul class="fam-src-list"><li><span data-zh>网易科技：马斯克补充 Grok 3.6T 训练细节（12-26）：</span><span data-en>NetEase Tech: Musk adds Grok 3.6T training details (26 December): </span><a href="https://www.163.com/tech/article/KI9O7DIP00097U7T.html" target="_blank" rel="noopener">https://www.163.com/tech/article/KI9O7DIP00097U7T.html</a></li><li><span data-zh>Musk 的 X 帖文（12-25/26）：</span><span data-en>Musk’s X post (25–26 December): </span><a href="https://x.com/elonmusk/status/2004622695838605579" target="_blank" rel="noopener">https://x.com/elonmusk/status/2004622695838605579</a></li><li><span data-zh>Basenor：SpaceX training 3.6T model in 20 days on 220K GB300s（12-25）：</span><span data-en>Basenor: SpaceX training 3.6T model in 20 days on 220K GB300s (25 December): </span><a href="https://www.basenor.com/blogs/news/spacex-is-training-3-6t-model-in-20-days-on-220k-gb300s-with-custom-c-c-stack" target="_blank" rel="noopener">https://www.basenor.com/blogs/news/spacex-is-training-3-6t-model-in-20-days-on-220k-gb300s-with-custom-c-c-stack</a></li><li><span data-zh>Grok 4.7 官方公告（2026-09-21 发布：Cursor / Grok Build / Grok API 同日可用）：</span><span data-en>Introducing Grok 4.7 official announcement (released 2026-09-21: available in Cursor / Grok Build / Grok API the same day): </span><a href="https://x.ai/news/grok-4-7" target="_blank" rel="noopener">https://x.ai/news/grok-4-7</a></li><li><span data-zh>Grok 4.7 官方模型页（2026-12-20 复核：500,000 上下文 / Text+Image→Text / reasoning effort low–xhigh 默认 high）：</span><span data-en>Grok 4.7 official model page (rechecked 2026-12-20: 500,000 context / Text+Image→Text / reasoning effort low–xhigh default high): </span><a href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener">https://docs.x.ai/developers/models/grok-4.7</a></li><li><span data-zh>xAI 文档 Grok models &amp; pricing 页（原 grok-3 URL 现承载全站模型总览与截点信息；2026-12-20 复核：4.7 截点为 2026 年 5 月，无实时知识需开搜索工具）：</span><span data-en>xAI docs Grok models &amp; pricing page (the former grok-3 URL now carries the site-wide model overview and cutoff info; rechecked 2026-12-20: 4.7 cutoff is May 2026, no realtime knowledge without search tools): </span><a href="https://docs.x.ai/developers/models/grok-3" target="_blank" rel="noopener">https://docs.x.ai/developers/models/grok-3</a></li><li><span data-zh>IT之家：马斯克圣诞放大招，原定 Grok 4.9 的模型直接提前变 4.8（2026-12-25）：</span><span data-en>IT Home: Musk moves the planned Grok 4.9 model up to Grok 4.8 (25 December 2026): </span><a href="https://www.ithome.com/1/047/273.htm" target="_blank" rel="noopener">https://www.ithome.com/1/047/273.htm</a></li><li><span data-zh>凤凰网科技：马斯克宣布 Grok 4.8 改用 1.8 万亿参数循环模型（2026-12-25）：</span><span data-en>Ifeng Tech: Musk says Grok 4.8 switches to a 1.8T looped model (25 December 2026): </span><a href="https://tech.ifeng.com/c/8z8OeBgW4xb" target="_blank" rel="noopener">https://tech.ifeng.com/c/8z8OeBgW4xb</a></li>
+      </ul>
+      <p class="fam-foot"><span data-zh>资料时间：2026-12-26 · 复核周期 30 天 · 下次再看一遍：2027-01-25 前。</span><span data-en>Data as of 2026-12-26 · 30-day review cycle · next look by 2027-01-25.</span></p>
+    </section>
+  </div>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
 </nav>
 </body>
 </html>

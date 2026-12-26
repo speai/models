@@ -23,7 +23,7 @@
 <script defer="" src="/brand.js?v=b5b4ab3c7f9b"></script>
 <link href="/brand.css?v=b5b4ab3c7f9b" rel="stylesheet"/>
 <link href="/site.css?v=1fdafe53b8d3" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…","url":"https://models.specul.com/en/closed/claude/","dateModified":"2026-12-24"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude（闭源 API） 闭源谱系卡","description":"A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…","url":"https://models.specul.com/en/closed/claude/","dateModified":"2026-12-26"}</script>
 <meta content="Claude (closed API) closed model · official spec snapshot…" name="twitter:title"/><meta content="A closed flagship line (agentic coding and enterprise): the official model overview is the spec source of truth; model IDs are pinned snapshots, not…" name="twitter:description"/><link href="https://models.specul.com/closed/claude/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/closed/claude/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/closed/claude/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../../brand-compat.css?v=67b460933ebc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -88,7 +88,7 @@
 </nav>
 <div class="nav-drawer-foot">
 <p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
-<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+<nav><a href="https://specul.com/legal.html">Legal terms</a></nav>
 </div>
 </aside>
 <main id="main">
@@ -139,6 +139,8 @@
 <section class="fam-sec">
 <h2>Official spec facts (each with a source) <small>as of</small></h2>
 <ul class="fam-claims cn-rows">
+<li><b>Structured Outputs v2 change (22 December docs)</b>　For models after Claude 5.5, including Opus/Sonnet 5.6, Structured Outputs v2 and strict tool use no longer guarantee schema compliance; rare failures return stop_reason `schema_enforcement_failed` (Bedrock returns 400 for invalid output_config) and may still be billed. Apps must check the stop reason, allow null and validate themselves; `output_format` is deprecated for `output_config.format` (no beta header); JSON outputs are incompatible with citations and message prefilling; schema compilation adds latency and input tokens, and ZDR caches schemas for at most 24h.<a class="fam-src" href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs" rel="noopener" target="_blank">source ↗</a></li>
+<li><b>30-day data retention by default for Opus 5.6 (from 22 December)</b>　21 December changelog: from 22 December Opus 5.6 is a Covered Model, with 30-day retention by default for self-serve Claude Platform customers (stored by Anthropic or the cloud provider, then deleted except in limited cases); enterprises can qualify for ZDR or use EFS (Enterprise Frontier Safeguards); consumer Free/Pro/Max/Ultra plans are unaffected. The release notes also warn that code written for Opus 5.5 that edits the system prompt, tools or earlier messages may break on Opus 5.6.<a class="fam-src" href="https://claude.com/changelog/claude-opus-5-6-data-retention" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Context window</b>　1M tokens (Opus 5.6 / Sonnet 5.6; official platform model overview search snapshot)<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Max output</b>　128K tokens (same page)<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">source ↗</a></li>
 <li><b>Pricing pointer</b>　Billed by tier and usage; this site does not copy numbers — the official announcement says Opus 5.6 / Sonnet 5.6 are priced the same as their predecessors; see the official pricing table.<a class="fam-src" href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">source ↗</a></li>
@@ -151,9 +153,9 @@
 </section>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
-<ul class="fam-src-list"><li>Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6 (2026-12-21): <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li>Claude models overview (platform.claude.com, search snapshot 2026-12-21: Opus 5.6 / Sonnet 5.6 1M context / 128K output / Oct 2026 cutoff): <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li>Anthropic announcements index (rechecked 2026-12-21: latest release is Opus 5.6 / Sonnet 5.6): <a href="https://www.anthropic.com/news/announcements?display=list" rel="noopener" target="_blank">https://www.anthropic.com/news/announcements?display=list</a></li><li>Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li>Claude Fable 5.2 official model page (1M context / 128K output; see official table for pricing): <a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li>Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): <a href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank">https://www.anthropic.com/claude/sonnet</a></li><li>Anthropic: Updating Claude’s constitution (21 December 2026, CC0 1.0): <a href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener" target="_blank">https://www.anthropic.com/news/updating-claudes-constitution</a></li>
+<ul class="fam-src-list"><li>Claude docs: Structured outputs (updated 22 December): <a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs" rel="noopener" target="_blank">https://platform.claude.com/docs/en/build-with-claude/structured-outputs</a></li><li>Anthropic changelog: Claude Opus 5.6 and data retention (21 December): <a href="https://claude.com/changelog/claude-opus-5-6-data-retention" rel="noopener" target="_blank">https://claude.com/changelog/claude-opus-5-6-data-retention</a></li><li>Claude docs: API and data retention (Covered Models list): <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention" rel="noopener" target="_blank">https://platform.claude.com/docs/en/manage-claude/api-and-data-retention</a></li><li>Anthropic announcement: Claude Opus 5.6 and Sonnet 5.6 (2026-12-21): <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></li><li>Claude models overview (platform.claude.com, search snapshot 2026-12-21: Opus 5.6 / Sonnet 5.6 1M context / 128K output / Oct 2026 cutoff): <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/about-claude/models/overview</a></li><li>Anthropic announcements index (rechecked 2026-12-21: latest release is Opus 5.6 / Sonnet 5.6): <a href="https://www.anthropic.com/news/announcements?display=list" rel="noopener" target="_blank">https://www.anthropic.com/news/announcements?display=list</a></li><li>Anthropic announcement: Claude Fable 5.2 / Mythos 5.2 (2026-11-09): <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></li><li>Claude Fable 5.2 official model page (1M context / 128K output; see official table for pricing): <a href="https://platform.claude.com/docs/en/models/fable-5-2/overview" rel="noopener" target="_blank">https://platform.claude.com/docs/en/models/fable-5-2/overview</a></li><li>Claude Sonnet product page (search snapshot 2026-10-30: Sonnet 5.5 released 2026-09-28): <a href="https://www.anthropic.com/claude/sonnet" rel="noopener" target="_blank">https://www.anthropic.com/claude/sonnet</a></li><li>Anthropic: Updating Claude’s constitution (21 December 2026, CC0 1.0): <a href="https://www.anthropic.com/news/updating-claudes-constitution" rel="noopener" target="_blank">https://www.anthropic.com/news/updating-claudes-constitution</a></li>
 </ul>
-<p class="fam-foot">Data as of 2026-12-24 · 30-day review cycle · next look by 2027-01-23.</p>
+<p class="fam-foot">Data as of 2026-12-26 · 30-day review cycle · next look by 2027-01-25.</p>
 </section>
 </div>
 </main>
@@ -179,9 +181,9 @@
 <a class="site-link" href="https://nav.specul.com/en/">Directory</a>
 </nav>
 <nav aria-label="Legal and corrections" class="foot-legal">
-<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/en/legal.html#s8">Privacy</a><span aria-hidden="true" class="sep">·</span>
-<a href="https://specul.com/en/correct.html">Corrections</a>
+<a href="https://specul.com/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8">Privacy</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html">Corrections</a>
 </nav>
 </div>
 </footer>
