@@ -63,12 +63,16 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   微软（Microsoft）　当前代 Phi-4-reasoning 系（2026-08）　3 代　许可 mit　没有它的量化对比
 - [千问 Qwen](https://models.specul.com/families/qwen/): 中文与代码口碑最强的开放权重家族之一；Qwen4-Max 是闭源 API 旗舰，Qwen4-35B-A3B（2026-12-04）成为 Qwen4 架构首款开放权重中杯；开放权重量化对比仍以 Qwen3.8 为主，许可与硬件门槛分开看待。 2026-12-16 起，Qwen 作为 Apple 智能中国大陆首批功能的模型供应方进入 Siri、写作工具与视觉智能。
   阿里巴巴 · 通义千问　当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）（2026-12）　5 代　许可 apache-2.0, other　量化对比：qwen3-8
+- [RefineICL](https://models.specul.com/families/refineicl/): 蚂蚁 inclusionAI 的表格基础模型：用同一套冻结权重同时提供推理期任务内适配（Thinking）与直接预测（Native），通过 Python 包处理表格分类/回归；许可为带使用方限制的 MITNC-1.0，商用/研究前需核对禁用主体范围。成绩为作者自报。
+  蚂蚁集团 inclusionAI　当前代 LingSante-Pulse-RefineICL-2（2026-12）　1 代　许可 other　没有它的量化对比
 - [商汤 SenseNova](https://models.specul.com/families/sensenova/): 商汤面向「判别与定位」的 4B 轻量多模态模型：把候选排序、真假判断、期望分数、检测框与视频时间段统一为概率输出，适合本地做验证、筛选与定位子模块；不是通用对话 VLM，也不自带 ReAct 工具循环。选型时先确认任务是否能被表达为选项/框/时间段，并接受其厂商自评基准与人工复核边界。
   商汤科技（上海）　当前代 SenseNova-Decision-4B（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [腾讯混元](https://models.specul.com/families/tencent/): 腾讯混元开放权重家族：Hy4（770B-A49B、1M 上下文、含视觉理解）与 Hy4.1 flash（约 220B 总参 / 11B 激活、1M 上下文、视觉输入、原生 INT4）覆盖旗舰与轻量档；12-24 的 Hy4.1 flash 已正式开源，不再是 12-21 的限额公测，但沿用 Tencent Hy License，商用需按许可原文核对；OSWorld 等基准为厂商自报。
   腾讯　当前代 Hy4.1 flash / Hy4（2026-12）　6 代　许可 other　没有它的量化对比
 - [Thinking Machines · Inkling](https://models.specul.com/families/thinkingmachines/): 同一代的两条线：Small 是 594B 级旗舰，用来打前沿 Agent / 多模态任务；Mini 是 26B 级本地节点，用循环层换容量。两者都是 Apache-2.0、1M 上下文，但硬件门槛相差一个数量级，不能互相替代。
   Thinking Machines Lab　当前代 Inkling 2 Small（2026-11）　2 代　许可 apache-2.0　没有它的量化对比
+- [Villanova](https://models.specul.com/families/villanova/): 意大利 Villanova.ai 的开放权重欧洲多语模型家族：两档尺寸共用五语词表与后训练流水线，每档提供 Base、指令微调、文档向视觉语言（VL）与 GGUF，面向本地多语部署与文档理解。全部成绩为作者自报。
+  Villanova.ai（意大利）　当前代 Villanova2（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [Zyphra](https://models.specul.com/families/zyphra/): Zyphra 的开放权重音频-语言模型家族，ZONOS3-Small 以 61B-A3.9B MoE 把语音生成、识别、翻译和音频理解放进一个模型，Apache-2.0 且附权重、数据集与推理代码。它明确是服务器级（H100 级显存），端侧应转向 ZONOS3-Mini；音频质量、延迟与鲁棒性尚未由本站独立复测。
   Zyphra（美国）　当前代 ZONOS3-Small（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 
