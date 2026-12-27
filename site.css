@@ -481,3 +481,12 @@ details.all-quants summary{cursor:pointer;font-size:var(--fs-xs);color:var(--bra
 
 .fam-sec h3{font-size:var(--fs-md);line-height:1.35;margin:0 0 .4em}
 
+
+/* 2026-12-27: 英文页长品牌名在 901–980px 挤压导航导致横向溢出；仅该区间收紧间距与字号，保留 44px 触控按钮 */
+@media (min-width: 901px) and (max-width: 980px) {
+  html[data-lang="en"] .site-header .site-bar { gap: 6px; }
+  html[data-lang="en"] .site-header .brand { gap: 6px; }
+  html[data-lang="en"] .site-header .brand-name { font-size: var(--fs-micro); letter-spacing: 0; }
+  html[data-lang="en"] .site-header .nav-links { gap: 2px; }
+  html[data-lang="en"] .site-header .nav-links > a { font-size: calc(var(--fs-micro) - 1px); }
+}
