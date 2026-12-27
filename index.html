@@ -22,7 +22,7 @@
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer="" src="brand.js?v=ce12874e790f"></script>
 <link href="brand.css?v=ce12874e790f" rel="stylesheet"/>
-<link href="site.css?v=1fdafe53b8d3" rel="stylesheet"/>
+<link href="site.css?v=4b0a723597b7" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"开放权重该怎么选 · AI 模型","url":"https://models.specul.com/","description":"想在本地跑大模型？两步都有出处：先看家族谱系卡选家族/代次/尺寸/许可，再看系列页选量化版（11 个系列、16 个模型仓、129 个量化仓、1262 个量化档、54 位量化者、1337 个 GGUF 文件）。不托管权重。"}</script>
 <link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><style>.m-famcard-go::before{content:attr(data-lzh)}html[data-lang="en"] .m-famcard-go::before{content:attr(data-len)}.m-famcard-cur[data-lzh]::before{content:attr(data-lzh) " "}html[data-lang="en"] .m-famcard-cur[data-lzh]::before{content:attr(data-len) " "}.m-famcard .t-tag[data-lzh]::before,.m-famcard .t-state[data-lzh]::before{content:attr(data-lzh)}html[data-lang="en"] .m-famcard .t-tag[data-lzh]::before,html[data-lang="en"] .m-famcard .t-state[data-lzh]::before{content:attr(data-len)}</style><link rel="stylesheet" href="brand-compat.css?v=2da744eac879"/>
 </head>
@@ -99,13 +99,13 @@
 </header>
 <section aria-labelledby="bench-spot-title" class="bench-spot quant-spot" data-scope="inner">
 <style>
-.bench-spot .qs-inner{display:grid;grid-template-columns:minmax(0,720px) minmax(0,1fr);gap:clamp(22px,3vw,40px);align-items:center;padding:18px 0 10px}
-.bench-spot .qs-figure{position:relative;display:block;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
-.bench-spot .qs-figure img{display:block;width:100%;height:auto;aspect-ratio:1320/720;object-fit:cover;transition:transform .35s ease}
+.bench-spot .qs-inner{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,40px);align-items:center;padding:18px 0 10px}
+.bench-spot .qs-figure{position:relative;display:block;flex:1 1 460px;max-width:720px;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
+.bench-spot .qs-figure img{display:block;width:100%;height:auto;aspect-ratio:1320/720;object-fit:contain;transition:transform .35s ease}
 .bench-spot .qs-figure:hover img{transform:scale(1.012)}
 .bench-spot .qs-zoom{position:absolute;right:12px;bottom:12px;padding:6px 11px;border-radius:999px;background:rgba(15,13,22,.82);color:#fff;font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.16);line-height:1.3;transition:background .2s}
 .bench-spot .qs-figure:hover .qs-zoom{background:var(--brand);color:var(--brand-on)}
-.bench-spot .qs-copy{min-width:0}
+.bench-spot .qs-copy{flex:1 1 300px;min-width:0}
 .bench-spot .bs-kicker{display:inline-block;margin:0 0 .45em;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cat-teal-ink,var(--brand))}
 .bench-spot .qs-copy h2{margin:0 0 .55em;font-size:clamp(21px,2.2vw,29px);line-height:1.2;letter-spacing:-.01em}
 .bench-spot .qs-lead{margin:0 0 13px;color:var(--ink-dim);font-size:15px;line-height:1.65}
@@ -121,7 +121,7 @@
 .bench-spot .qs-figure .qs-img-en{display:none}
 html[data-lang="en"] .bench-spot .qs-figure .qs-img-zh{display:none}
 html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
-@media(max-width:860px){.bench-spot .qs-inner{grid-template-columns:1fr;gap:16px}.bench-spot .qs-copy h2{font-size:clamp(20px,5vw,26px)}}
+@media(max-width:880px){.bench-spot .qs-inner{gap:16px}.bench-spot .qs-figure{flex-basis:100%;max-width:100%}.bench-spot .qs-copy h2{font-size:clamp(20px,5vw,26px)}}
 </style>
 <div class="qs-inner">
 <a aria-label="打开量化选型矩阵，查看交互大图" class="qs-figure" href="https://quant.specul.com/"><img alt="&lt;span data-zh&gt;五模型体积 × 综合估算分散点图&lt;/span&gt;&lt;span data-en&gt;Five models: size vs estimated composite scatter chart&lt;/span&gt;" class="qs-img-zh" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-dark.png" width="1320"/><img alt="Five models: size vs estimated composite scatter chart" class="qs-img-en" decoding="async" height="720" loading="eager" src="https://quant.specul.com/assets/overview-scatter-en-dark.png" width="1320"/><span class="qs-zoom"><span data-zh="">点击查看交互大图 →</span><span data-en="">Click for interactive chart →</span></span></a>
