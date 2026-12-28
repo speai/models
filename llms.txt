@@ -15,6 +15,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
 
 - [Agent-Venus](https://models.specul.com/families/agent-venus/): 蚂蚁 inclusionAI 的开源安全智能体模型线：以 Qwen 不同代际为基座做多模态后训练，强调在完成工具/文件/浏览器/桌面任务时尊重用户请求边界；两档参数覆盖单卡与多卡部署，但安全分数与越狱/误拒指标并不一致，应按具体维度核对。
   蚂蚁集团 inclusionAI　当前代 Agent-Venus-125BA6B / 35BA3B（2026-12）　2 代　许可 apache-2.0, other　没有它的量化对比
+- [Minish · blink](https://models.specul.com/families/blink/): Model2Vec 家族的新一代静态 embedding 配方，核心卖点是 CPU/边缘上的极低延迟检索，覆盖英文、100+ 语言与代码；不是生成式模型，不用于文本生成。
+  Minish（Minish Lab）　当前代 blink-8M / multilingual-64M / code-16M（2026-12）　3 代　许可 mit　没有它的量化对比
 - [Command A](https://models.specul.com/families/command/): Cohere 的企业向 agentic 家族：A+ 放开了 Apache-2.0（上一代还是门控），主打企业场景与多语言。尺寸在 218B 级，本地部署门槛高。这里没有它的量化对比（GGUF 生态太薄，见下）。
   Cohere　当前代 Command A+（2026-05）　3 代　许可 apache-2.0　没有它的量化对比
 - [DeepSeek](https://models.specul.com/families/deepseek/): MIT 许可 + KV cache 压缩路线鲜明；量化生态活跃（Redis 作者、llama.cpp 生态参与者 antirez 维护过其量化版，这里系列页有记录）。适合追新、能接受大模型的部署者。
@@ -53,6 +55,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   南北阁实验室（BOSS 直聘，北京）　当前代 Nanbeige4.3-3B（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [Nemotron](https://models.specul.com/families/nemotron/): NVIDIA 的开放权重 agent 家族：三档 MoE 覆盖单机到集群，主打长上下文、推理与本地 agent。它的价值不在“又一个开源模型”，而在把 NVIDIA 的推理栈、NIM 与硬件适配绑在一起；如果你不用 NVIDIA 硬件，收益会打折。
   NVIDIA　当前代 Nemotron 3.5 / Cascade-3（2026-12）　4 代　许可 nvidia-open-model-license　没有它的量化对比
+- [Fermion · Neutrino-2](https://models.specul.com/families/neutrino/): 把 Inkling-2-Mini 26.4B 做成可放进 16GB 设备的超低比特本地推理模型，主打消费级笔记本与单卡服务；价值在压缩与运行时（Fermion-KV、投机解码头、Collider），不是新预训练基座；成绩与许可限制要一起看。
+  Fermion Research　当前代 Neutrino-2（4.8GB 超低比特）（2026-12）　1 代　许可 other　没有它的量化对比
 - [OLMo](https://models.specul.com/families/olmo/): Ai2 的全开放研究家族：真正把数据、代码、检查点和训练配方一起放出，适合做可复现实验与教学。它的优势不是榜单分数，而是“你能从头查到尾”；代价是训练与评测成本要自己承担。
   Allen Institute for AI (Ai2)　当前代 OLMo 3.1（2026-11）　2 代　许可 apache-2.0　没有它的量化对比
 - [OpenMOSS OpenETA](https://models.specul.com/families/openmoss/): 上海创智学院 OpenMOSS 的具身智能开放线：不另造专用动作头，而把机器人操作当作 coding Agent 的原生工具域，用 Qwen3.8-27B + Clean MCP + robot_sdk 做闭环；ETA-RL-27B 把训练从示范学习换成纯仿真 RLVR，ETA0-27B 是其 SFT 前代。适合具身智能团队复现与二次开发，但成绩均为作者自报、真机样本小，不能直接当作通用机器人部署保证。
@@ -65,6 +69,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   阿里巴巴 · 通义千问　当前代 Qwen4（Max 闭源旗舰 + 35B-A3B 开放权重）（2026-12）　5 代　许可 apache-2.0, other　量化对比：qwen3-8
 - [RefineICL](https://models.specul.com/families/refineicl/): 蚂蚁 inclusionAI 的表格基础模型：用同一套冻结权重同时提供推理期任务内适配（Thinking）与直接预测（Native），通过 Python 包处理表格分类/回归；许可为带使用方限制的 MITNC-1.0，商用/研究前需核对禁用主体范围。成绩为作者自报。
   蚂蚁集团 inclusionAI　当前代 LingSante-Pulse-RefineICL-2（2026-12）　1 代　许可 other　没有它的量化对比
+- [InternLM · Sage-NCP](https://models.specul.com/families/sage-ncp/): 上海 AI Lab 的 Next Concept Prediction 预览线：在逐 token 预测外增加覆盖 4 个 token 的概念预测，目标是通过减少预测器位置降低长输入显存与解码成本；目前是预览权重，不是成熟主力模型。
+  上海人工智能实验室 · InternLM　当前代 Sage-NCP-Preview-9B（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [商汤 SenseNova](https://models.specul.com/families/sensenova/): 商汤面向「判别与定位」的 4B 轻量多模态模型：把候选排序、真假判断、期望分数、检测框与视频时间段统一为概率输出，适合本地做验证、筛选与定位子模块；不是通用对话 VLM，也不自带 ReAct 工具循环。选型时先确认任务是否能被表达为选项/框/时间段，并接受其厂商自评基准与人工复核边界。
   商汤科技（上海）　当前代 SenseNova-Decision-4B（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [腾讯混元](https://models.specul.com/families/tencent/): 腾讯混元开放权重家族：Hy4（770B-A49B、1M 上下文、含视觉理解）与 Hy4.1 flash（约 220B 总参 / 11B 激活、1M 上下文、视觉输入、原生 INT4）覆盖旗舰与轻量档；12-24 的 Hy4.1 flash 已正式开源，不再是 12-21 的限额公测，但沿用 Tencent Hy License，商用需按许可原文核对；OSWorld 等基准为厂商自报。
