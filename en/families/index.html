@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html data-lang="en" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>All model families 37 families · compiled from official…</title>
+<meta content="One lineage card per family: current generation, generation history, size tiers, licences and official capability claims, each with its source. For…" name="description"/>
+<link href="https://models.specul.com/en/families/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Models" property="og:site_name"/>
+<meta content="https://models.specul.com/en/families/" property="og:url"/>
+<meta content="All model families 37 families · compiled from official…" property="og:title"/>
+<meta content="One lineage card per family: current generation, generation history, size tiers, licences and official capability claims, each with its source. For…" property="og:description"/>
+<meta content="https://specul.com/home-shots/og-home.jpg?v=20261123d" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="/brand.js?v=56a95f790cbd"></script>
+<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="/site.css?v=4b0a723597b7" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"All model families 37 families · compiled from official…","url":"https://models.specul.com/en/families/","isAccessibleForFree":true}</script>
+<meta content="All model families 37 families · compiled from official…" name="twitter:title"/><meta content="One lineage card per family: current generation, generation history, size tiers, licences and official capability claims, each with its source. For…" name="twitter:description"/><link href="https://models.specul.com/families/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/families/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/families/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=44cdda67decc"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/en/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
+<span class="brand-sub" id="markSub"></span>
+</span>
+</a>
+<nav aria-label="Site navigation" class="nav-links">
+<a href="https://specul.com/en/">Home</a>
+<a href="https://learn.specul.com/en/">Learn</a>
+<a href="https://tools.specul.com/en/">Tools</a>
+<a aria-current="page" href="https://models.specul.com/en/">Models</a>
+<a href="https://demos.specul.com/en/">Playground</a>
+<a href="https://oss.specul.com/en/">OSS</a>
+<a href="https://hardware.specul.com/en/">Compute</a>
+<a href="https://papers.specul.com/en/">AI Papers</a>
+<a href="https://chain.specul.com/en/">Chain</a>
+<a href="https://nav.specul.com/en/">AI Directory</a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/families/" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name">Speculative Speculation</span>
+<span class="brand-sub"></span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/en/"><span>Learn</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/en/"><span>Tools</span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" href="https://models.specul.com/en/"><span>Models</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/en/"><span>Playground</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/en/"><span>OSS</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" href="https://hardware.specul.com/en/"><span>Compute</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/en/"><span>AI Papers</span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/en/"><span>Chain</span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/en/"><span>AI Directory</span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
+<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="container">
+<nav class="crumbs"><a href="https://models.specul.com/en/">← Back to the open-weight map</a></nav>
+<header class="page-head">
+<p class="eyebrow">Model family index</p>
+<h1>All model families<span class="sub">37 families · compiled from official sources</span></h1>
+<p class="lede">One lineage card per family: current generation, generation history, size tiers, licences and official capability claims, each with its source. For quantised weights and VRAM tiers, open a quantisation series.</p>
+</header>
+<section class="fam-sec">
+<h2 class="u-sr-only">Model family list</h2>
+<div class="famcards">
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="mit" href="/en/families/longcat/">
+<div class="m-famcard-h">
+<h3>Meituan LongCat</h3>
+<span class="m-famcard-vendor">Meituan (Beijing)</span>
+</div>
+<p class="m-famcard-cur">current LongCat-2.5　·　2026-11</p>
+<p class="m-famcard-sum">Meituan’s open-weight native multimodal flagship for long-horizon agents and visual coding: 1.6T-A48B, 1M context, commercial-friendly MIT and W4A4 deployment work for domestic accelerators. Suited to teams needing open weights for full-project builds and joint vision-code tasks; the checkpoint is large (HF page shows about 1.8T params / BF16), so check official inference and quantisation docs before attempting local deployment.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/nanbeige/">
+<div class="m-famcard-h">
+<h3>Nanbeige</h3>
+<span class="m-famcard-vendor">Nanbeige Lab (Kanzhun / BOSS Zhipin, Beijing)</span>
+</div>
+<p class="m-famcard-cur">current Nanbeige4.3-3B　·　2026-12</p>
+<p class="m-famcard-sum">The lightweight open-weight agent model from Kanzhun/BOSS Zhipin’s Nanbeige Lab: 3B non-embedding parameters, Looped Transformer, 512K context and Apache-2.0, using OPD distillation from a 33B teacher to bring local agent capability down to a 2.8GB quantised checkpoint. Vendor benchmarks are strong, while the independent AA index is a much more modest 15; long-context and local memory use should be checked against the actual quantisation. Missed earlier and backfilled on 24 December.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0 other" href="/en/families/qwen/">
+<div class="m-famcard-h">
+<h3>Qwen</h3>
+<span class="m-famcard-vendor">Alibaba · Qwen</span>
+</div>
+<p class="m-famcard-cur">current Qwen4 (Max closed flagship + 35B-A3B open weights)　·　2026-12</p>
+<p class="m-famcard-sum">One of the strongest open-weight families for Chinese and code. Qwen4-Max is the closed-API flagship; Qwen4-35B-A3B (4 December 2026) is the first open-weight mid-size build on the Qwen4 architecture; quantisation coverage still centres on Qwen3.8, and licence and hardware floor should be read separately. From 16 December 2026, Qwen supports Apple Intelligence’s first features in mainland China across Siri, Writing Tools and Visual Intelligence.</p>
+<div class="m-famcard-meta">
+<span><b>5</b> generations</span>
+<span><b>4</b> size tiers</span>
+<span><b>2</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/sensenova/">
+<div class="m-famcard-h">
+<h3>SenseTime SenseNova</h3>
+<span class="m-famcard-vendor">SenseTime (Shanghai)</span>
+</div>
+<p class="m-famcard-cur">current SenseNova-Decision-4B　·　2026-12</p>
+<p class="m-famcard-sum">SenseTime’s 4B lightweight multimodal model built for judgement and grounding: it turns candidate ranking, true/false decisions, expected scores, boxes and video spans into probabilistic outputs, suited as a local verification, screening or grounding submodule; it is not a general chat VLM and does not run ReAct tool loops. Match it to tasks expressible as options, boxes or spans and treat benchmarks as vendor-reported with human review still required.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="other" href="/en/families/tencent/">
+<div class="m-famcard-h">
+<h3>Tencent Hunyuan</h3>
+<span class="m-famcard-vendor">Tencent</span>
+</div>
+<p class="m-famcard-cur">current Hy4.1 flash / Hy4　·　2026-12</p>
+<p class="m-famcard-sum">Tencent Hunyuan’s open-weight family: Hy4 (770B-A49B, 1M context, visual understanding) and Hy4.1 flash (about 220B total / 11B active, 1M context, vision input, native INT4) cover flagship and lightweight tiers; the 24 December Hy4.1 flash is formally open-sourced rather than the 21 December limited beta, still under the Tencent Hy Licence whose commercial scope must be checked, with vendor-reported OSWorld and other benchmarks.</p>
+<div class="m-famcard-meta">
+<span><b>6</b> generations</span>
+<span><b>5</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0 other" href="/en/families/agent-venus/">
+<div class="m-famcard-h">
+<h3>Agent-Venus</h3>
+<span class="m-famcard-vendor">Ant Group inclusionAI</span>
+</div>
+<p class="m-famcard-cur">current Agent-Venus-125BA6B / 35BA3B　·　2026-12</p>
+<p class="m-famcard-sum">Ant inclusionAI’s open safety-oriented agent line: multimodal post-training on different Qwen bases, emphasising respect for the user’s request boundary while completing tool, file, browser and desktop tasks; the two sizes cover single-GPU and multi-GPU deployment, but safety scores and jailbreak/over-refusal metrics do not move together and need dimension-by-dimension checking.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>2</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/command/">
+<div class="m-famcard-h">
+<h3>Command A</h3>
+<span class="m-famcard-vendor">Cohere</span>
+</div>
+<p class="m-famcard-cur">current Command A+　·　2026-05</p>
+<p class="m-famcard-sum">Cohere's enterprise agentic line: A+ opened up under Apache-2.0 (the previous generation was gated), pitched at enterprise and multilingual work. At 218B scale the local-deployment bar is high. This site carries no quantisation comparison (GGUF ecosystem too thin — see below).</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="mit" href="/en/families/deepseek/">
+<div class="m-famcard-h">
+<h3>DeepSeek</h3>
+<span class="m-famcard-vendor">DeepSeek</span>
+</div>
+<p class="m-famcard-cur">current V4.1-Flash (1214 API)　·　2026-12</p>
+<p class="m-famcard-sum">MIT-licensed with a distinctive KV-cache-compression roadmap; an active quantisation ecosystem (antirez, author of Redis and a llama.cpp ecosystem participant, maintains a quantised build; recorded on the series page). For deployers who track the frontier and can host large models.</p>
+<div class="m-famcard-meta">
+<span><b>4</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/dm1/">
+<div class="m-famcard-h">
+<h3>Dexmal · DM1</h3>
+<span class="m-famcard-vendor">Dexmal</span>
+</div>
+<p class="m-famcard-cur">current DM1-Flash (5.4B robot foundation model)　·　2026-12</p>
+<p class="m-famcard-sum">Dexmal’s Apache-2.0 robot foundation-model line: 5.4B, runs Thinking on one 4090, and reports real-world and cross-embodiment differences as success rate times time per success; SFT code is still closed, so start with inference and reproduction.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="falcon-tii-license" href="/en/families/falcon/">
+<div class="m-famcard-h">
+<h3>Falcon</h3>
+<span class="m-famcard-vendor">TII (Technology Innovation Institute, UAE)</span>
+</div>
+<p class="m-famcard-cur">current Falcon H1R 7B　·　2026-01</p>
+<p class="m-famcard-sum">TII’s hybrid-architecture family: H1R 7B uses a Transformer-Mamba mix to keep 7B runnable on one GPU, suited to long-sequence and low-VRAM experiments. The licence is not OSI, so read it before commercial use; the ecosystem is smaller than Llama or Qwen.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="other" href="/en/families/neutrino/">
+<div class="m-famcard-h">
+<h3>Fermion · Neutrino-2</h3>
+<span class="m-famcard-vendor">Fermion Research</span>
+</div>
+<p class="m-famcard-cur">current Neutrino-2 (4.8GB ultra-low-bit)　·　2026-12</p>
+<p class="m-famcard-sum">Turns the 26.4B Inkling-2-Mini into an ultra-low-bit local model for 16GB devices, targeting consumer laptops and single-GPU serving; the value is compression plus runtime (Fermion-KV, speculative head, Collider), not a new pretrained base — read the results together with the licence limits.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/gemma/">
+<div class="m-famcard-h">
+<h3>Gemma</h3>
+<span class="m-famcard-vendor">Google DeepMind</span>
+</div>
+<p class="m-famcard-cur">current Gemma 4　·　2026-03</p>
+<p class="m-famcard-sum">The family with the widest size spread (E2B to 31B), one line from edge to server. Licensing is Apache-2.0 plus a use policy — read the policy text before download. This site's gemma-4 series covers three of the tiers.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other mit other" href="/en/families/glm/">
+<div class="m-famcard-h">
+<h3>GLM (Z.ai)</h3>
+<span class="m-famcard-vendor">Z.ai (Zhipu AI)</span>
+</div>
+<p class="m-famcard-cur">current GLM-5.4 (750B-base Loop Transformer)　·　2026-11</p>
+<p class="m-famcard-sum">Zhipu’s closed flagship path: GLM-5.3 is the strong open-weight coding tier; GLM-5.4 uses a Loop Transformer (750B base looped twice) for long-horizon agents and general coding, with neither API nor weights open at launch, Volcano Ark rollout plus multimodal input arriving on 2 December, and open weights arriving on 23 December under a custom licence with a MaaS revenue threshold. Check “available in Coding Plan” separately from public API/weights; the 2–3T-class claim is a vendor comparison without independent reproduction.</p>
+<div class="m-famcard-meta">
+<span><b>5</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>3</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/gpt-oss/">
+<div class="m-famcard-h">
+<h3>gpt-oss</h3>
+<span class="m-famcard-vendor">OpenAI</span>
+</div>
+<p class="m-famcard-cur">current gpt-oss　·　2025-08</p>
+<p class="m-famcard-sum">OpenAI's first open-weight MoE line: Apache-2.0, designed to ship quantized (MXFP4) from the start, single-GPU operation is its headline scenario. This site covers the gpt-oss quantisation comparison.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/granite/">
+<div class="m-famcard-h">
+<h3>Granite</h3>
+<span class="m-famcard-vendor">IBM</span>
+</div>
+<p class="m-famcard-cur">current Granite 4.2　·　2026-11</p>
+<p class="m-famcard-sum">IBM’s enterprise-oriented open-weight family: restrained sizes, clean licensing, and an emphasis on workflows and coding, suited to private deployment in compliance-heavy enterprises. It is not a benchmark-maximalist line; its advantage is licensing, auditability and enterprise integration.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0 other" href="/en/families/duo/">
+<div class="m-famcard-h">
+<h3>inclusionAI · Duo</h3>
+<span class="m-famcard-vendor">Ant Group · inclusionAI</span>
+</div>
+<p class="m-famcard-cur">current Duo 1.2 (full-duplex audio-video world model)　·　2026-12</p>
+<p class="m-famcard-sum">Ant inclusionAI’s full-duplex audio-video world-model line aims at watching, listening, speaking and generating together rather than offline video generation; the three-hour demo and 2.8GB four-step distill target real-time interaction research, while the weight licence has regional limits.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>2</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/sage-ncp/">
+<div class="m-famcard-h">
+<h3>InternLM · Sage-NCP</h3>
+<span class="m-famcard-vendor">Shanghai AI Laboratory · InternLM</span>
+</div>
+<p class="m-famcard-cur">current Sage-NCP-Preview-9B　·　2026-12</p>
+<p class="m-famcard-sum">Shanghai AI Lab’s Next Concept Prediction preview line adds a concept representation over spans of four tokens to next-token prediction, aiming to cut long-input memory and decoding cost by reducing predictor positions; currently preview weights rather than a mature flagship.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/kat/">
+<div class="m-famcard-h">
+<h3>KAT Coder</h3>
+<span class="m-famcard-vendor">Kwaipilot (Kuaishou)</span>
+</div>
+<p class="m-famcard-cur">current KAT-Coder-V2.5　·　2026-07</p>
+<p class="m-famcard-sum">Kuaishou Kwaipilot's coding line: the API build stays closed, the Dev build is open-weight. It is this site's representative "derived model" — the vendor itself declares Qwen3.6-35B-A3B as its base, so choosing it means choosing the Qwen lineage plus Kuaishou's code post-training.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="other other" href="/en/families/kimi/">
+<div class="m-famcard-h">
+<h3>Kimi</h3>
+<span class="m-famcard-vendor">Moonshot AI</span>
+</div>
+<p class="m-famcard-cur">current Kimi K3.2 Flash / K3.1 Pro　·　2026-12</p>
+<p class="m-famcard-sum">Moonshot’s open-weight flagship family: K3.1 Pro (2.8T-A104B, 1M context, native multimodality) handles harder tasks, while K3.2 Flash adds a speed/cost tier with first-time native video input and domestic Ascend/Zhenwu adaptation. Route by task difficulty rather than treating Flash as a flagship replacement; as of 22 December its API and weights are still promised “in the coming weeks”.</p>
+<div class="m-famcard-meta">
+<span><b>5</b> generations</span>
+<span><b>4</b> size tiers</span>
+<span><b>2</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="openmdw-1.1" href="/en/families/laguna/">
+<div class="m-famcard-h">
+<h3>Laguna</h3>
+<span class="m-famcard-vendor">Poolside</span>
+</div>
+<p class="m-famcard-cur">current Laguna 2.1 / XS.2　·　2026-08</p>
+<p class="m-famcard-sum">The most permissively licensed coding line (OpenMDW-1.1, fully permissive); its pitch is agentic coding on a local machine, with 3B active parameters as the source of that locality. This site covers Laguna XS-2.1 quantisations.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="mit" href="/en/families/ling/">
+<div class="m-famcard-h">
+<h3>Ling</h3>
+<span class="m-famcard-vendor">Ant Group inclusionAI</span>
+</div>
+<p class="m-famcard-cur">current Ling-3.3-flash　·　2026-12</p>
+<p class="m-famcard-sum">Ant inclusionAI’s open-weight multimodal MoE line: Ling-3.3-flash compresses a 560B-class model to 25B active parameters per token and uses a 1M context, native image/video input and an MIT licence to target long-context agents and document/video understanding; deployment needs multiple large-memory GPUs, and benchmark and hallucination figures remain official/AA-reported.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="other" href="/en/families/llama/">
+<div class="m-famcard-h">
+<h3>Llama</h3>
+<span class="m-famcard-vendor">Meta</span>
+</div>
+<p class="m-famcard-cur">current Llama 4　·　2025-04</p>
+<p class="m-famcard-sum">The largest open-weight ecosystem by far — fine-tunes, quantisations and tooling are everywhere — but the licence is a community licence with attribution ("Built with Llama") and scale (700M MAU) clauses. Read it fully before commercial use.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/llm-jp/">
+<div class="m-famcard-h">
+<h3>LLM-jp</h3>
+<span class="m-famcard-vendor">LLM-jp, National Institute of Informatics (Japan)</span>
+</div>
+<p class="m-famcard-cur">current LLM-jp-4.2 8B / LLM-jp-Live　·　2026-12</p>
+<p class="m-famcard-sum">Japan’s LLM-jp open-model line: LLM-jp-4.2 8B uses an 8.6B dense model to lift Japanese text scores close to Qwen3.5-9B’s five-category mean, while LLM-jp-Live turns full-duplex speech on LLM-jp-4 8B into a locally reproducible baseline; both are Apache-2.0, Japanese-first research prototypes rather than commercial real-time assistants.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/minicpm/">
+<div class="m-famcard-h">
+<h3>MiniCPM</h3>
+<span class="m-famcard-vendor">OpenBMB (ModelBest)</span>
+</div>
+<p class="m-famcard-cur">current MiniCPM5　·　2026-08</p>
+<p class="m-famcard-sum">The domestic on-device small-model family: small sizes plus fully open training data — a Chinese family that gives you for the "train one yourself" route. Alongside Zhipu, another filed domestic line (MiniCPM filing number Beijing-MiniCPM-202503180058). On 23 December 2026 it added the full-duplex omni branch MiniCPM-o 5.5 (35B-A3B MoE), announced as a later open-weight release with no checkpoint yet.</p>
+<div class="m-famcard-meta">
+<span><b>4</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="/en/families/blink/">
+<div class="m-famcard-h">
+<h3>Minish · blink</h3>
+<span class="m-famcard-vendor">Minish (Minish Lab)</span>
+</div>
+<p class="m-famcard-cur">current blink-8M / multilingual-64M / code-16M　·　2026-12</p>
+<p class="m-famcard-sum">A new static-embedding recipe in the Model2Vec family, aimed at very low-latency retrieval on CPU and edge devices across English, 100+ languages and code; not a generative model.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mistral-ecosystem-open-weight-5 mistral-ecosystem-open-weight apache-2.0 other" href="/en/families/mistral/">
+<div class="m-famcard-h">
+<h3>Mistral</h3>
+<span class="m-famcard-vendor">Mistral AI (France)</span>
+</div>
+<p class="m-famcard-cur">current Mistral 5 Nano / Flash (preview)　·　2026-12</p>
+<p class="m-famcard-sum">A European open-weight flagship family: the Mistral 5 preview compresses flagship-class MoE into 95B and 422B tiers while keeping 1M context, vision input and a modified MIT licence; Mistral Large 4 (1T-class) remains the largest previous open-weight model. Mistral Discovery, launched on 22 December, bundles a science team with open methods and data under a “scientific sovereignty” story. Check the modified MIT terms for hosting and large companies before deployment; local hardware needs vary widely by tier.</p>
+<div class="m-famcard-meta">
+<span><b>6</b> generations</span>
+<span><b>4</b> size tiers</span>
+<span><b>4</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/muse/">
+<div class="m-famcard-h">
+<h3>Muse</h3>
+<span class="m-famcard-vendor">Meta</span>
+</div>
+<p class="m-famcard-cur">current Muse Glimmer 1.5　·　2026-12</p>
+<p class="m-famcard-sum">Meta’s newer open-weight line beside Llama (the meta-models org). From Glimmer 1.5 the weights are public on HF and dev.meta.ai under Apache-2.0, with full-precision plus INT4/NVFP4 checkpoints and muse-inference; this site still covers only Muse Glimmer 30B quantisations, while 1.5’s generation and specs are recorded on the family card.</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="nvidia-open-model-license" href="/en/families/nemotron/">
+<div class="m-famcard-h">
+<h3>Nemotron</h3>
+<span class="m-famcard-vendor">NVIDIA</span>
+</div>
+<p class="m-famcard-cur">current Nemotron 3.5 / Cascade-3　·　2026-12</p>
+<p class="m-famcard-sum">NVIDIA’s open-weight agent family: three MoE tiers from a single machine to a cluster, pitched at long context, reasoning and local agents. Its value is not “another open model” but the coupling with NVIDIA’s inference stack, NIM and hardware; without NVIDIA hardware the benefit is smaller.</p>
+<div class="m-famcard-meta">
+<span><b>4</b> generations</span>
+<span><b>4</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/olmo/">
+<div class="m-famcard-h">
+<h3>OLMo</h3>
+<span class="m-famcard-vendor">Allen Institute for AI (Ai2)</span>
+</div>
+<p class="m-famcard-cur">current OLMo 3.1　·　2026-11</p>
+<p class="m-famcard-sum">Ai2’s fully open research family: it releases data, code, checkpoints and the training recipe together, suited to reproducible experiments and teaching. Its advantage is not a leaderboard score but end-to-end inspectability; the cost is that you bear the training and evaluation burden.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0" href="/en/families/openmoss/">
+<div class="m-famcard-h">
+<h3>OpenMOSS OpenETA</h3>
+<span class="m-famcard-vendor">OpenMOSS team, Shanghai Innovation Institute (with Fudan University and MOSI Intelligence)</span>
+</div>
+<p class="m-famcard-cur">current η₀-RL / ETA-RL-27B　·　2026-12</p>
+<p class="m-famcard-sum">The embodied-AI open line from OpenMOSS at Shanghai Innovation Institute: instead of a dedicated action head it treats robot manipulation as a native tool domain for a coding agent, closing the loop with Qwen3.8-27B, Clean MCP and robot_sdk; ETA-RL-27B replaces demonstration learning with simulation-only RLVR, with ETA0-27B as the SFT predecessor. A useful reproduction and extension base for embodied-AI teams, but results are author-reported with small physical samples and not a general robot deployment guarantee.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="/en/families/ornith/">
+<div class="m-famcard-h">
+<h3>Ornith</h3>
+<span class="m-famcard-vendor">Ornith AI (DeepReinforce)</span>
+</div>
+<p class="m-famcard-cur">current Ornith 1.5　·　2026-08</p>
+<p class="m-famcard-sum">A newcomer (only two generations so far, both 2026): MIT licence plus three tiers from single-card to flagship. The publisher DeepReinforce's jurisdiction of registration is not officially stated; this site treats it as foreign-made and says so in the origin note (S52 convention).</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>3</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="/en/families/phi/">
+<div class="m-famcard-h">
+<h3>Phi</h3>
+<span class="m-famcard-vendor">Microsoft</span>
+</div>
+<p class="m-famcard-cur">current Phi-4-reasoning line　·　2026-08</p>
+<p class="m-famcard-sum">Microsoft's small-but-high-quality line: MIT, sizes concentrated at 4B–15B, and the vendor's pitch is "teach small models with synthetic data". The current line is reasoning-vision (still a phi-4 post-train on the weight lineage). This site carries no quantisation comparison — the current generation's GGUF ecosystem is too thin (see below).</p>
+<div class="m-famcard-meta">
+<span><b>3</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="other" href="/en/families/refineicl/">
+<div class="m-famcard-h">
+<h3>RefineICL</h3>
+<span class="m-famcard-vendor">Ant Group inclusionAI</span>
+</div>
+<p class="m-famcard-cur">current LingSante-Pulse-RefineICL-2　·　2026-12</p>
+<p class="m-famcard-sum">Ant inclusionAI's tabular foundation models: one frozen weight set provides both in-task adaptation (Thinking) and direct prediction (Native), with a Python package for tabular classification and regression; the MITNC-1.0 licence carries user restrictions, so covered parties must be checked before research or commercial use. Results are author-reported.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="other" href="/en/families/magi/">
+<div class="m-famcard-h">
+<h3>Sand.ai · MAGI</h3>
+<span class="m-famcard-vendor">Sand.ai</span>
+</div>
+<p class="m-famcard-cur">current MAGI-2 (482B MoE audio-video generation)　·　2026-12</p>
+<p class="m-famcard-sum">Sand.ai’s open-weight audio-video generation base puts picture and synchronised stereo audio in one MoE for 720p audio-video and T2V/I2V/R2V; weights and memory needs are very large and the licence is non-commercial, suiting research or licensing rather than local-deployment lists.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/thinkingmachines/">
+<div class="m-famcard-h">
+<h3>Thinking Machines · Inkling</h3>
+<span class="m-famcard-vendor">Thinking Machines Lab</span>
+</div>
+<p class="m-famcard-cur">current Inkling 2 Small　·　2026-11</p>
+<p class="m-famcard-sum">Two lines in the same generation: Small is the 594B-class flagship for frontier agent and multimodal work; Mini is the 26B-class local node that trades repeated layers for capacity. Both are Apache-2.0 with 1M context, but their hardware floors differ by an order of magnitude and they do not replace each other.</p>
+<div class="m-famcard-meta">
+<span><b>2</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/villanova/">
+<div class="m-famcard-h">
+<h3>Villanova</h3>
+<span class="m-famcard-vendor">Villanova.ai (Italy)</span>
+</div>
+<p class="m-famcard-cur">current Villanova2　·　2026-12</p>
+<p class="m-famcard-sum">An open-weight European multilingual family from Italy's Villanova.ai: two sizes share a five-language tokenizer and post-training pipeline, each with base, instruct, document-focused vision-language (VL) and GGUF builds for local multilingual deployment and document understanding. All results are author-reported.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>2</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="foreign" data-lic="apache-2.0" href="/en/families/zyphra/">
+<div class="m-famcard-h">
+<h3>Zyphra</h3>
+<span class="m-famcard-vendor">Zyphra (US)</span>
+</div>
+<p class="m-famcard-cur">current ZONOS3-Small　·　2026-12</p>
+<p class="m-famcard-sum">Zyphra’s open-weight audio-language family: ZONOS3-Small puts speech generation, recognition, translation and audio understanding into one 61B-A3.9B MoE under Apache-2.0 with weights, dataset and inference code. It is explicitly server-class (H100-class VRAM); edge use should move to ZONOS3-Mini; audio quality, latency and robustness were not independently reproduced here.</p>
+<div class="m-famcard-meta">
+<span><b>1</b> generations</span>
+<span><b>1</b> size tiers</span>
+<span><b>1</b> licences</span>
+</div>
+<p class="m-famcard-go">Open the family card →</p>
+</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy">Specul · specul.com</span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank">Source</a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/en/">Home</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/en/">Learn</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/en/">Tools</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/en/">Models</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/en/">Demos</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/en/">OSS</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/en/">Papers</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/en/">Chain</a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+</nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/legal.html#s8">Privacy</a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/" aria-current="page"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More"><span class="ti" aria-hidden="true">⋯</span>More</button>
+</nav>
+</body>
+</html>
