@@ -21,6 +21,10 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   Cohere　当前代 Command A+（2026-05）　3 代　许可 apache-2.0　没有它的量化对比
 - [DeepSeek](https://models.specul.com/families/deepseek/): MIT 许可 + KV cache 压缩路线鲜明；量化生态活跃（Redis 作者、llama.cpp 生态参与者 antirez 维护过其量化版，这里系列页有记录）。适合追新、能接受大模型的部署者。
   深度求索 DeepSeek　当前代 V4.1-Flash（1214 API）（2026-12）　4 代　许可 mit　量化对比：deepseek-v4
+- [Dexmal · DM1](https://models.specul.com/families/dm1/): 原力灵机 Dexmal 的 Apache-2.0 机器人基础模型线：5.4B 规模、单张 4090 可跑 Thinking，用「成功率 × 每成功任务耗时」展示真实世界与跨本体差异；SFT 后训练代码未开，适合先做推理与复现实验。
+  原力灵机 Dexmal　当前代 DM1-Flash（5.4B 机器人基础模型）（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
+- [inclusionAI · Duo](https://models.specul.com/families/duo/): 蚂蚁 inclusionAI 的全双工音视频世界模型线：目标不是离线视频生成，而是让模型边看、边听、边说、边生成；3 小时连续演示与 2.8GB 四步蒸馏显示它想覆盖实时交互研究，但权重许可有地域限制。
+  蚂蚁集团 · inclusionAI　当前代 Duo 1.2（全双工音视频世界模型）（2026-12）　1 代　许可 apache-2.0, other　没有它的量化对比
 - [Falcon](https://models.specul.com/families/falcon/): TII 的混合架构家族：H1R 7B 用 Transformer-Mamba 混合结构把 7B 做到单卡可跑，适合做长序列与低显存实验。许可不是 OSI，商用前要逐条读；生态规模也小于 Llama/Qwen。
   TII（阿联酋技术创新研究院）　当前代 Falcon H1R 7B（2026-01）　2 代　许可 falcon-tii-license　没有它的量化对比
 - [Gemma](https://models.specul.com/families/gemma/): 尺寸档最全的家族（E2B 到 31B），端侧到服务器一条线；许可是 Apache-2.0 + 使用政策组合，下载前读政策原文。这里的 gemma-4 系列覆盖其中三档。
@@ -45,6 +49,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   日本国立情报学研究所 LLM-jp　当前代 LLM-jp-4.2 8B / LLM-jp-Live（2026-12）　3 代　许可 apache-2.0　没有它的量化对比
 - [美团 LongCat](https://models.specul.com/families/longcat/): 美团面向长程智能体与 Visual Coding 的原生多模态开放权重旗舰：1.6T-A48B、1M 上下文、MIT 商用友好，并围绕国产算力做了 W4A4 部署优化。适合需要开放权重、整项目构建与视觉-代码联合任务的团队；模型体积大（HF 权重页显示约 1.8T 参数 / BF16），本地部署门槛高，应先核对官方推理与量化文档。
   美团（北京）　当前代 LongCat-2.5（2026-11）　3 代　许可 mit　没有它的量化对比
+- [Sand.ai · MAGI](https://models.specul.com/families/magi/): Sand.ai 的开放权重有声视频生成基座：把画面和同步立体声放进同一个 MoE，主打 720p 有声视频与 T2V/I2V/R2V；权重规模与显存门槛都很高，且许可非商业，适合研究/授权合作而不是本地部署清单。
+  Sand.ai　当前代 MAGI-2（482B MoE 音视频生成）（2026-12）　1 代　许可 other　没有它的量化对比
 - [MiniCPM](https://models.specul.com/families/minicpm/): 国产端侧小杯家族：尺寸小、官方连训练数据一起开源，按「自己练一遍」路线能拿到完整起点的中文家族（训练数据也一起放出）。面壁 ChatGLM 之外的另一条国产备案线（MiniCPM 备案编号 Beijing-MiniCPM-202503180058）。 2026-12-23 新增全双工全模态支线 MiniCPM-o 5.5（35B-A3B MoE，发布会称后续开源，当时尚无权重）。
   面壁智能 · OpenBMB　当前代 MiniCPM5（2026-08）　4 代　许可 apache-2.0　量化对比：minicpm5
 - [Mistral](https://models.specul.com/families/mistral/): 欧洲开放权重旗舰家族：Mistral 5 预览把旗舰级 MoE 压到 95B/422B 两档并保留 1M 上下文与视觉输入、修改版 MIT 许可；Mistral Large 4（1T 级）仍是上一代最大开放权重。12-22 成立的 Mistral Discovery 把科研团队与开放方法/数据打包，强化「科学主权」叙事。部署前需核对修改版 MIT 的托管与大企业条款，本地运行门槛依档位差异极大。
