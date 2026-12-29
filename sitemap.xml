@@ -316,11 +316,14 @@
   <url><loc>https://models.specul.com/en/families/blink/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/command/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/deepseek/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/dm1/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/duo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/falcon/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/gemma/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/glm/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/gpt-oss/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/granite/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/kat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/kimi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/laguna/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -328,6 +331,7 @@
   <url><loc>https://models.specul.com/en/families/llama/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/llm-jp/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/longcat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/magi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/minicpm/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/mistral/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/muse/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -451,7 +455,5 @@
   <url><loc>https://models.specul.com/evals/workarena.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/zerobench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/families/dm1/</loc></url>
-  <url><loc>https://models.specul.com/en/families/duo/</loc></url>
-  <url><loc>https://models.specul.com/en/families/magi/</loc></url>
+  <url><loc>https://models.specul.com/families/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
 </urlset>
