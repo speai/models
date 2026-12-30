@@ -5,14 +5,14 @@
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer="" src="/brand.js?v=ce1d4fefe239"></script>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>20 open-weight families: a comparison matrix | Models</title>
-<meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family…" name="description"/>
+<title>21 open-weight families: a comparison matrix | Models</title>
+<meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family…" name="description"/>
 <link href="https://models.specul.com/en/matrix.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Models" property="og:site_name"/>
 <meta content="https://models.specul.com/en/matrix.html" property="og:url"/>
-<meta content="20 open-weight families: a comparison matrix | Models" property="og:title"/>
-<meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family…" property="og:description"/>
+<meta content="21 open-weight families: a comparison matrix | Models" property="og:title"/>
+<meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family…" property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
@@ -20,8 +20,8 @@
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="/brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="/site.css?v=4b0a723597b7" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"20 open-weight families: a comparison matrix | Models","description":"This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family…","url":"https://models.specul.com/en/matrix.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="20 open-weight families: a comparison matrix | Models" name="twitter:title"/><meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family…" name="twitter:description"/><link href="https://models.specul.com/matrix.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/matrix.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/matrix.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"21 open-weight families: a comparison matrix | Models","description":"This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family…","url":"https://models.specul.com/en/matrix.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="21 open-weight families: a comparison matrix | Models" name="twitter:title"/><meta content="This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family…" name="twitter:description"/><link href="https://models.specul.com/matrix.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/matrix.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/matrix.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -87,12 +87,28 @@
 <main id="main">
 <div class="container ms-page">
 <p class="fx-crumb"><a href="index.html">← Back to models</a></p>
-<h1>20 open-weight families: a comparison matrix</h1>
-<p>This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family cards. Figures come from the cards and official model cards; VRAM is a rough 4-bit weight estimate and excludes KV cache, vision encoders and concurrency.</p>
+<h1>21 open-weight families: a comparison matrix</h1>
+<p>This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family cards. Figures come from the cards and official model cards; VRAM is a rough 4-bit weight estimate and excludes KV cache, vision encoders and concurrency.</p>
 <p class="mx-note">“Single GPU” means the smallest usable tier fits a 24–48 GB consumer card or one 80 GB card; “multi-GPU” means even that exceeds one card. Licences follow the official model card; the table only groups them.</p>
 <p class="mx-note">Licences are more than open/closed: commercial use, attribution and MAU thresholds are broken out in the <a href="/en/license.html"><b>licence checker</b></a>.</p>
+<style>
+.mx-quads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 14px}
+.mx-quad{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:13px 14px;border:1px solid var(--line,#d8cfbb);border-left:4px solid var(--q,#2453f0);border-radius:12px;background:var(--bg-raised,#fffdf7);color:var(--ink,#1d1a14);cursor:pointer;font:inherit;transition:transform .14s ease,box-shadow .14s ease}
+.mx-quad:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(29,26,20,.1)}
+.mx-quad[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--q,#2453f0)}
+.mx-quad-n{font-size:30px;font-weight:800;line-height:1;color:var(--q,#2453f0);font-variant-numeric:tabular-nums}
+.mx-quad-t{font-size:13px;font-weight:700}
+.mx-quad-names{font-size:12px;line-height:1.45;color:var(--ink-dim,#6b6353)}
+@media(max-width:640px){.mx-quads{grid-template-columns:1fr}.mx-quad{padding:10px 12px}.mx-quad-n{font-size:24px}}
+</style>
+<div class="mx-quads" role="group" aria-label="Filter the table by local fit and licence; 21 families">
+<button aria-pressed="false" class="mx-quad" data-q="single-osi" style="--q:#2453f0" type="button"><span class="mx-quad-n">10</span><span class="mx-quad-t">Single GPU · OSI licence</span><span class="mx-quad-names">Gemma · gpt-oss · Granite · KAT Coder …</span></button>
+<button aria-pressed="false" class="mx-quad" data-q="single-vendor" style="--q:#1e7f6b" type="button"><span class="mx-quad-n">3</span><span class="mx-quad-t">Single GPU · vendor / mixed</span><span class="mx-quad-names">Falcon · Llama · Nemotron</span></button>
+<button aria-pressed="false" class="mx-quad" data-q="multi-osi" style="--q:#d99a2b" type="button"><span class="mx-quad-n">3</span><span class="mx-quad-t">Multi-GPU / partial · OSI</span><span class="mx-quad-names">Command A · DeepSeek · GLM (Z.ai)</span></button>
+<button aria-pressed="false" class="mx-quad" data-q="multi-vendor" style="--q:#e85d3f" type="button"><span class="mx-quad-n">5</span><span class="mx-quad-t">Multi-GPU / partial · vendor</span><span class="mx-quad-names">Kimi · Mistral · Qwen · Tencent Hunyuan …</span></button>
+</div>
 <div class="mx-chips" id="mx-filter">
-<button aria-pressed="true" data-f="all" type="button">All 20</button>
+<button aria-pressed="true" data-f="all" type="button">All 21</button>
 <button aria-pressed="false" data-f="single" type="button">Single GPU</button>
 <button aria-pressed="false" data-f="multi" type="button">Multi-GPU</button>
 <button aria-pressed="false" data-f="osi" type="button">OSI licence</button>
@@ -295,7 +311,7 @@
 </div>
 <p class="mx-note">There is no “best” family, only whether a tier fits, whether the licence works and whether quantisations are maintained. For the selection order see <a href="index.html">models home</a> and <a href="/en/">family cards</a>.</p>
 </div>
-<script>(function(){var bar=document.getElementById('mx-filter');if(!bar)return;var btns=bar.querySelectorAll('button'),rows=document.querySelectorAll('.mx-table tbody tr');function apply(f){for(var i=0;i<rows.length;i++){var r=rows[i],show=f==='all'||(f==='single'&&r.dataset.local==='yes')||(f==='multi'&&r.dataset.local==='no')||(f==='osi'&&r.dataset.osi==='yes');r.hidden=!show;}for(var j=0;j<btns.length;j++)btns[j].setAttribute('aria-pressed',btns[j].dataset.f===f?'true':'false');}for(var k=0;k<btns.length;k++)btns[k].addEventListener('click',function(){apply(this.dataset.f);});})();</script>
+<script>(function(){var bar=document.getElementById('mx-filter');if(!bar)return;var rows=document.querySelectorAll('.mx-table tbody tr');var btns=document.querySelectorAll('#mx-filter button,.mx-quads button');function match(r,f){if(f==='all')return true;if(f==='single'||f==='multi'){return f==='single'?r.dataset.local==='yes':r.dataset.local!=='yes';}if(f==='osi')return r.dataset.osi==='yes';var p=f.split('-');if(p[0]==='single'&&r.dataset.local!=='yes')return false;if(p[0]==='multi'&&r.dataset.local==='yes')return false;if(p[1]==='osi')return r.dataset.osi==='yes';if(p[1]==='vendor')return r.dataset.osi!=='yes';return true;}function apply(f){for(var i=0;i<rows.length;i++)rows[i].hidden=!match(rows[i],f);for(var j=0;j<btns.length;j++){var b=btns[j];var key=b.dataset.f||b.dataset.q;b.setAttribute('aria-pressed',key===f?'true':'false');}}for(var k=0;k<btns.length;k++)btns[k].addEventListener('click',function(){apply(this.dataset.f||this.dataset.q);});})();</script>
 </main>
   <footer class="site-footer foot-single">
     <div class="container foot-line">

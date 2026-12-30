@@ -5,14 +5,14 @@
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
 <script defer="" src="brand.js?v=ce1d4fefe239"></script>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>20 个开放权重家族横向选型矩阵 · 模型</title>
-<meta content="把 20 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。" name="description"/>
+<title>21 个开放权重家族横向选型矩阵 · 模型</title>
+<meta content="把 21 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。" name="description"/>
 <link href="https://models.specul.com/matrix.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
-<meta content="20 个开放权重家族横向选型矩阵 · 模型" property="og:site_name"/>
+<meta content="21 个开放权重家族横向选型矩阵 · 模型" property="og:site_name"/>
 <meta content="https://models.specul.com/matrix.html" property="og:url"/>
-<meta content="20 个开放权重家族横向选型矩阵 · 模型" property="og:title"/>
-<meta content="把 20 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。" property="og:description"/>
+<meta content="21 个开放权重家族横向选型矩阵 · 模型" property="og:title"/>
+<meta content="把 21 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="#16121f" name="theme-color"/>
@@ -20,7 +20,7 @@
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="site.css?v=4b0a723597b7" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"20 个开放权重家族横向选型矩阵 · 模型","description":"把 20 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。","url":"https://models.specul.com/matrix.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"21 个开放权重家族横向选型矩阵 · 模型","description":"把 21 个开放权重家族的参数、上下文、许可、本地可跑性与 4-bit 参考显存放在同一张表里；先按显存和许可筛，再比价格与速度。","url":"https://models.specul.com/matrix.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
 <link href="https://models.specul.com/matrix.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/matrix.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/matrix.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -87,12 +87,28 @@
 <main id="main">
 <div class="container ms-page">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 回模型首页</span><span data-en="">← Back to models</span></a></p>
-<h1><span data-zh="">20 个开放权重家族：横向选型矩阵</span><span data-en="">20 open-weight families: a comparison matrix</span></h1>
-<p><span data-zh="">这张表只做一件事：把「参数、上下文、许可、能不能在本地跑、大概要多少显存」放在同一屏，省得来回点 20 张家族卡。所有数字来自各家族卡与官方模型卡；显存是按 4-bit 权重的粗算，不含 KV 缓存、视觉编码器与并发。</span><span data-en="">This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 20 family cards. Figures come from the cards and official model cards; VRAM is a rough 4-bit weight estimate and excludes KV cache, vision encoders and concurrency.</span></p>
+<h1><span data-zh="">21 个开放权重家族：横向选型矩阵</span><span data-en="">21 open-weight families: a comparison matrix</span></h1>
+<p><span data-zh="">这张表只做一件事：把「参数、上下文、许可、能不能在本地跑、大概要多少显存」放在同一屏，省得来回点 21 张家族卡。所有数字来自各家族卡与官方模型卡；显存是按 4-bit 权重的粗算，不含 KV 缓存、视觉编码器与并发。</span><span data-en="">This table does one thing: put parameters, context, licence, local feasibility and approximate VRAM on one screen so you do not have to open 21 family cards. Figures come from the cards and official model cards; VRAM is a rough 4-bit weight estimate and excludes KV cache, vision encoders and concurrency.</span></p>
 <p class="mx-note"><span data-zh="">「单卡可跑」指消费级 24–48 GB 或一张 80 GB 卡能装下最小可用档；「需多卡」指最小档也超过单卡。许可以官方模型卡为准，表里只做归并。</span><span data-en="">“Single GPU” means the smallest usable tier fits a 24–48 GB consumer card or one 80 GB card; “multi-GPU” means even that exceeds one card. Licences follow the official model card; the table only groups them.</span></p>
 <p class="mx-note"><span data-zh="">许可不止“开源/不开源”：能不能商用、要不要署名、有没有 MAU 门槛，逐条看 <a href="license.html"><b>许可证速查</b></a>。</span><span data-en="">Licences are more than open/closed: commercial use, attribution and MAU thresholds are broken out in the <a href="license.html"><b>licence checker</b></a>.</span></p>
+<style>
+.mx-quads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 14px}
+.mx-quad{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:13px 14px;border:1px solid var(--line,#d8cfbb);border-left:4px solid var(--q,#2453f0);border-radius:12px;background:var(--bg-raised,#fffdf7);color:var(--ink,#1d1a14);cursor:pointer;font:inherit;transition:transform .14s ease,box-shadow .14s ease}
+.mx-quad:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(29,26,20,.1)}
+.mx-quad[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--q,#2453f0)}
+.mx-quad-n{font-size:30px;font-weight:800;line-height:1;color:var(--q,#2453f0);font-variant-numeric:tabular-nums}
+.mx-quad-t{font-size:13px;font-weight:700}
+.mx-quad-names{font-size:12px;line-height:1.45;color:var(--ink-dim,#6b6353)}
+@media(max-width:640px){.mx-quads{grid-template-columns:1fr}.mx-quad{padding:10px 12px}.mx-quad-n{font-size:24px}}
+</style>
+<div class="mx-quads" role="group" aria-label="按本地可跑与许可分四象限，点一下筛选下表；共 21 个家族">
+<button aria-pressed="false" class="mx-quad" data-q="single-osi" style="--q:#2453f0" type="button"><span class="mx-quad-n">10</span><span class="mx-quad-t"><span data-zh>单卡可跑 · OSI 许可</span><span data-en>Single GPU · OSI licence</span></span><span class="mx-quad-names"><span data-zh>Gemma · gpt-oss · Granite · KAT Coder …</span><span data-en>Gemma · gpt-oss · Granite · KAT Coder …</span></span></button>
+<button aria-pressed="false" class="mx-quad" data-q="single-vendor" style="--q:#1e7f6b" type="button"><span class="mx-quad-n">3</span><span class="mx-quad-t"><span data-zh>单卡可跑 · 厂商 / 混合许可</span><span data-en>Single GPU · vendor / mixed</span></span><span class="mx-quad-names"><span data-zh>Falcon · Llama · Nemotron</span><span data-en>Falcon · Llama · Nemotron</span></span></button>
+<button aria-pressed="false" class="mx-quad" data-q="multi-osi" style="--q:#d99a2b" type="button"><span class="mx-quad-n">3</span><span class="mx-quad-t"><span data-zh>多卡或部分 · OSI 许可</span><span data-en>Multi-GPU / partial · OSI</span></span><span class="mx-quad-names"><span data-zh>Command A · DeepSeek · GLM 智谱</span><span data-en>Command A · DeepSeek · GLM (Z.ai)</span></span></button>
+<button aria-pressed="false" class="mx-quad" data-q="multi-vendor" style="--q:#e85d3f" type="button"><span class="mx-quad-n">5</span><span class="mx-quad-t"><span data-zh>多卡或部分 · 厂商 / 混合许可</span><span data-en>Multi-GPU / partial · vendor</span></span><span class="mx-quad-names"><span data-zh>Kimi · Mistral · 千问 Qwen · 腾讯混元 …</span><span data-en>Kimi · Mistral · Qwen · Tencent Hunyuan …</span></span></button>
+</div>
 <div class="mx-chips" id="mx-filter">
-<button aria-pressed="true" data-f="all" type="button"><span data-zh="">全部 20</span><span data-en="">All 20</span></button>
+<button aria-pressed="true" data-f="all" type="button"><span data-zh="">全部 21</span><span data-en="">All 21</span></button>
 <button aria-pressed="false" data-f="single" type="button"><span data-zh="">单卡可跑</span><span data-en="">Single GPU</span></button>
 <button aria-pressed="false" data-f="multi" type="button"><span data-zh="">需多卡 / 集群</span><span data-en="">Multi-GPU</span></button>
 <button aria-pressed="false" data-f="osi" type="button"><span data-zh="">OSI 许可</span><span data-en="">OSI licence</span></button>
@@ -295,7 +311,7 @@
 </div>
 <p class="mx-note"><span data-zh="">没有「最好」的家族，只有「这一档能不能装下、许可能不能用、量化有没有人维护」。选型顺序见 </span><span data-en="">There is no “best” family, only whether a tier fits, whether the licence works and whether quantisations are maintained. For the selection order see </span><a href="index.html"><span data-zh="">模型首页</span><span data-en="">models home</span></a><span data-zh=""> 与 </span><span data-en=""> and </span><a href="families/"><span data-zh="">家族卡</span><span data-en="">family cards</span></a><span data-zh="">。</span><span data-en="">.</span></p>
 </div>
-<script>(function(){var bar=document.getElementById('mx-filter');if(!bar)return;var btns=bar.querySelectorAll('button'),rows=document.querySelectorAll('.mx-table tbody tr');function apply(f){for(var i=0;i<rows.length;i++){var r=rows[i],show=f==='all'||(f==='single'&&r.dataset.local==='yes')||(f==='multi'&&r.dataset.local==='no')||(f==='osi'&&r.dataset.osi==='yes');r.hidden=!show;}for(var j=0;j<btns.length;j++)btns[j].setAttribute('aria-pressed',btns[j].dataset.f===f?'true':'false');}for(var k=0;k<btns.length;k++)btns[k].addEventListener('click',function(){apply(this.dataset.f);});})();</script>
+<script>(function(){var bar=document.getElementById('mx-filter');if(!bar)return;var rows=document.querySelectorAll('.mx-table tbody tr');var btns=document.querySelectorAll('#mx-filter button,.mx-quads button');function match(r,f){if(f==='all')return true;if(f==='single'||f==='multi'){return f==='single'?r.dataset.local==='yes':r.dataset.local!=='yes';}if(f==='osi')return r.dataset.osi==='yes';var p=f.split('-');if(p[0]==='single'&&r.dataset.local!=='yes')return false;if(p[0]==='multi'&&r.dataset.local==='yes')return false;if(p[1]==='osi')return r.dataset.osi==='yes';if(p[1]==='vendor')return r.dataset.osi!=='yes';return true;}function apply(f){for(var i=0;i<rows.length;i++)rows[i].hidden=!match(rows[i],f);for(var j=0;j<btns.length;j++){var b=btns[j];var key=b.dataset.f||b.dataset.q;b.setAttribute('aria-pressed',key===f?'true':'false');}}for(var k=0;k<btns.length;k++)btns[k].addEventListener('click',function(){apply(this.dataset.f||this.dataset.q);});})();</script>
 </main>
   <footer class="site-footer foot-single">
     <div class="container foot-line">
