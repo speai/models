@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html data-lang="en" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Hugging Face model radar: attention map and samples</title>
+<meta content="Four public Hugging Face boards combined into a theme picker, downloads × likes bubble chart and filterable model samples; attention is not quality." name="description"/>
+<link href="https://models.specul.com/en/trending.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Models" property="og:site_name"/>
+<meta content="https://models.specul.com/en/trending.html" property="og:url"/>
+<meta content="Hugging Face model radar: attention map and samples" property="og:title"/>
+<meta content="Four public Hugging Face boards combined into a theme picker, downloads × likes bubble chart and filterable model samples; attention is not quality." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="/brand.js?v=ce1d4fefe239"></script>
+<link href="/brand.css?v=ce1d4fefe239" rel="stylesheet"/>
+<link href="/site.css?v=4b0a723597b7" rel="stylesheet"/>
+<link href="/assets/radar.css?v=a17365998ec4" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Hugging Face model radar: attention map and samples","description":"Four public Hugging Face boards combined into a theme picker, downloads × likes bubble chart and filterable model samples; attention is not quality.","url":"https://models.specul.com/en/trending.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Hugging Face model radar: attention map and samples" name="twitter:title"/><meta content="Four public Hugging Face boards combined into a theme picker, downloads × likes bubble chart and filterable model samples; attention is not quality." name="twitter:description"/><link href="https://models.specul.com/trending.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/trending.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/trending.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/en/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
+<span class="brand-sub" id="markSub"></span>
+</span>
+</a>
+<nav class="nav-links" aria-label="Site navigation">
+        <a href="https://specul.com/en/">Home</a>
+        <a href="https://learn.specul.com/en/">Learn</a>
+        <a href="https://tools.specul.com/en/">Tools</a>
+        <a href="https://models.specul.com/en/" aria-current="page">Models</a>
+        <a href="https://demos.specul.com/en/">Playground</a>
+        <a href="https://oss.specul.com/en/">OSS</a>
+        <a href="https://hardware.specul.com/en/">Compute</a>
+        <a href="https://nav.specul.com/en/">AI Directory</a>
+      </nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/trending.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name">Speculative Speculation</span>
+<span class="brand-sub"></span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+      <a href="https://specul.com/en/"><span>Home</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/en/"><span>Learn</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/en/"><span>Tools</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/en/" aria-current="page"><span>Models</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/en/"><span>Playground</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/en/"><span>OSS</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/en/" class="nav-group-start"><span>Compute</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/en/" class="nav-group-start" data-nav-group="external"><span>AI Directory</span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+<div class="nav-drawer-foot">
+<p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
+<nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
+</div>
+</aside>
+<main id="main">
+<div class="radar"><div class="rd-wrap">
+<header class="rd-hero">
+<p class="rd-kicker">MODELS RADAR · HUGGING FACE</p>
+<h1 class="rd-title">Hugging Face model radar: attention map + filterable samples</h1>
+<p class="rd-lead">Combine four public boards — trending, downloads, likes and recently created — into one model radar. Start with four theme cards and the downloads × likes bubble chart, then filter the list by theme. Attention is not quality, and it is not a commercial-use verdict.</p>
+<div class="rd-meta"><span>Data as of 2026-12-30</span><span class="rd-dot"></span><span>Source: Hugging Face Hub API (public metadata)</span><span class="rd-dot"></span><span>60 model samples</span></div>
+</header>
+<section class="rd-section">
+<div class="rd-head"><h2 class="rd-h2">Pick a theme first</h2><p class="rd-note">Click a theme card to filter samples</p></div>
+<div class="rd-scene-grid is-4" id="rdHfThemes"><button class="rd-scene-card" data-rd-theme="chat" style="--c:#2453f0" type="button"><svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 8l7 20 20 7-20 7-7 20-7-20-20-7 20-7z" fill="none" stroke="#2453f0" stroke-linejoin="round" stroke-width="4"></path><circle cx="36" cy="35" fill="#2453f0" fill-opacity=".4" r="5"></circle></svg><span aria-hidden="true" class="rd-ico">◉</span><h3>Chat &amp; reasoning</h3><p>Chat &amp; reasoning</p><span class="rd-count">29 samples</span></button><button class="rd-scene-card" data-rd-theme="code" style="--c:#8a5cf6" type="button"><svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M26 14c-8 0-10 4-10 10v8c0 4-3 6-6 6 3 0 6 2 6 6v8c0 6 2 10 10 10M46 14c8 0 10 4 10 10v8c0 4 3 6 6 6-3 0-6 2-6 6v8c0 6-2 10-10 10" fill="none" stroke="#8a5cf6" stroke-linecap="round" stroke-width="4"></path></svg><span aria-hidden="true" class="rd-ico">◉</span><h3>Code</h3><p>Code</p><span class="rd-count">3 samples</span></button><button class="rd-scene-card" data-rd-theme="multimodal" style="--c:#e85d3f" type="button"><svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><path d="M36 10l26 26-26 26L10 36z" fill="none" stroke="#e85d3f" stroke-width="4"></path><path d="M36 23l13 13-13 13-13-13z" fill="#e85d3f" fill-opacity=".25"></path></svg><span aria-hidden="true" class="rd-ico">◉</span><h3>Multimodal &amp; vision</h3><p>Multimodal &amp; vision</p><span class="rd-count">16 samples</span></button><button class="rd-scene-card" data-rd-theme="local" style="--c:#25937a" type="button"><svg aria-hidden="true" class="rd-motif" focusable="false" viewbox="0 0 72 72"><rect fill="#25937a" height="22" rx="2" width="10" x="12" y="38"></rect><rect fill="#25937a" fill-opacity=".7" height="34" rx="2" width="10" x="28" y="26"></rect><rect fill="#25937a" fill-opacity=".45" height="46" rx="2" width="10" x="44" y="14"></rect></svg><span aria-hidden="true" class="rd-ico">◉</span><h3>Small &amp; local</h3><p>Small &amp; local</p><span class="rd-count">12 samples</span></button></div>
+</section>
+<section class="rd-section">
+<div class="rd-head"><h2 class="rd-h2">Downloads × likes bubble chart</h2><p class="rd-note">Bubble area ≈ likes; x-axis is log downloads</p></div>
+<div class="rd-viz"><svg aria-label="Hugging Face model downloads vs likes bubble chart" role="img" viewbox="0 0 600 204">
+<line stroke="currentColor" stroke-opacity=".25" x1="46" x2="586" y1="184" y2="184"></line><line stroke="currentColor" stroke-opacity=".25" x1="46" x2="46" y1="18" y2="184"></line>
+<text fill="currentColor" font-size="9" opacity=".7" text-anchor="middle" x="316" y="200">Downloads (log) →</text>
+<text fill="currentColor" font-size="9" opacity=".7" text-anchor="middle" transform="rotate(-90 10 102)" x="10" y="102">Likes →</text>
+<g><circle cx="459.6" cy="40.0" fill="#e85d3f" fill-opacity=".72" r="15.0"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="459.6" y="26.0">LTX-2.5</text></g><g><circle cx="409.7" cy="83.6" fill="#e85d3f" fill-opacity=".72" r="15.0"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="409.7" y="69.6">Qwen4-35B-A3B</text></g><g><circle cx="420.6" cy="102.7" fill="#e85d3f" fill-opacity=".72" r="13.2"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="420.6" y="88.7">sam3</text></g><g><circle cx="400.0" cy="113.2" fill="#25937a" fill-opacity=".72" r="12.0"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="400.0" y="99.2">Meta-Llama-3-8B-</text></g><g><circle cx="494.0" cy="119.3" fill="#e85d3f" fill-opacity=".72" r="11.4"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="494.0" y="105.3">Kokoro-82M</text></g><g><circle cx="428.5" cy="129.9" fill="#e85d3f" fill-opacity=".72" r="10.2"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="428.5" y="115.9">flux-3-image-kle</text></g><g><circle cx="554.0" cy="131.9" fill="#25937a" fill-opacity=".72" r="10.0"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="554.0" y="117.9">all-MiniLM-L6-v2</text></g><g><circle cx="387.0" cy="135.3" fill="#2453f0" fill-opacity=".72" r="9.6"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="387.0" y="121.3">DeepSeek-V4.1-Fl</text></g><g><circle cx="504.9" cy="137.1" fill="#e85d3f" fill-opacity=".72" r="9.5"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="504.9" y="123.1">Qwen4-35B-A3B-Un</text></g><g><circle cx="527.4" cy="137.8" fill="#2453f0" fill-opacity=".72" r="9.4"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="527.4" y="123.8">Qwen4-35B-A3B-GG</text></g><g><circle cx="328.4" cy="145.3" fill="#2453f0" fill-opacity=".72" r="8.6"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="328.4" y="131.3">sam-3d-body-dino</text></g><g><circle cx="408.4" cy="145.8" fill="#e85d3f" fill-opacity=".72" r="8.5"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="408.4" y="131.8">dinov3-vitl16-pr</text></g><g><circle cx="510.0" cy="148.6" fill="#2453f0" fill-opacity=".72" r="8.2"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="510.0" y="134.6">gpt2</text></g><g><circle cx="509.3" cy="149.4" fill="#2453f0" fill-opacity=".72" r="8.1"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="509.3" y="135.4">bge-m3</text></g><g><circle cx="347.1" cy="153.6" fill="#2453f0" fill-opacity=".72" r="7.7"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="347.1" y="139.6">NemoChonk-Nano-9</text></g><g><circle cx="521.9" cy="155.5" fill="#2453f0" fill-opacity=".72" r="7.4"></circle><text fill="currentColor" font-size="8" text-anchor="middle" x="521.9" y="141.5">MiniMax-H3</text></g>
+<g fill="currentColor" font-size="9" opacity=".75"><circle cx="500" cy="26" fill="#2453f0" r="5"></circle><text x="510" y="29">Chat</text><circle cx="538" cy="26" fill="#8a5cf6" r="5"></circle><text x="548" y="29">Code</text><circle cx="500" cy="42" fill="#e85d3f" r="5"></circle><text x="510" y="45">Multimodal</text><circle cx="540" cy="42" fill="#25937a" r="5"></circle><text x="550" y="45">Local</text></g>
+</svg><p class="rd-note">One snapshot draws no history curve; downloads/likes are attention signals, not quality, speed or commercial-licence clearances.</p></div>
+</section>
+<section class="rd-section" id="hf-list">
+<div class="rd-head"><h2 class="rd-h2">Model samples</h2><p class="rd-note" id="rdHfCount">60 models</p></div>
+<div aria-label="Filter by theme" class="rd-chiprow" role="group">
+<button aria-pressed="true" class="rd-chip" data-rd-theme="all">All</button>
+<button aria-pressed="false" class="rd-chip" data-rd-theme="chat">Chat &amp; reasoning</button><button aria-pressed="false" class="rd-chip" data-rd-theme="code">Code</button><button aria-pressed="false" class="rd-chip" data-rd-theme="multimodal">Multimodal &amp; vision</button><button aria-pressed="false" class="rd-chip" data-rd-theme="local">Small &amp; local</button>
+<input aria-label="Search models" class="rd-search" id="rdHfSearch" placeholder="Search model / task / tag" type="search"/>
+</div>
+<div class="rd-card-grid" id="rdHfCards"><article class="rd-card" data-rd-theme="local" data-search="telegrammessenger/tinyasr automatic-speech-recognition tinyasr safetensors asr automatic-speech-recognition speech-recognition multilingual quantized int4 on-device streaming zipformer zapformer af am ar as az ba be bg bn bs cs da de el en es et fa fi fr gu he hi hr hu hy id is it ja ka kk km kn ko ku ky lo lt lv mk ml mn mr ms my nb nl nn or pa pl pt ro ru si sk sl sq sr sv ta te tg th tk tr tt uk ur uz vi yue zh license:apache-2.0 region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener" target="_blank">TelegramMessenger/TinyASR</a></h3>
+<p>automatic-speech-recognition · tinyasr</p>
+<div class="rd-foot"><span>↓ <b>0</b></span><span>♥ <b>2,043</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="zai-org/glm-5.4 text-generation transformers safetensors glm_loop text-generation conversational en zh arxiv:2602.15763 license:other eval-results endpoints_compatible mxfp8 region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/zai-org/GLM-5.4" rel="noopener" target="_blank">zai-org/GLM-5.4</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>19,682</b></span><span>♥ <b>1,347</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="fermionresearch/neutrino-2 text-generation neutrino2 neutrino-2 fermion-research reasoning looped fermion-kv apple-silicon edge-ai local-agents text-generation conversational en zh de es fr ja ru sw te th bn base_model:thinkingmachines/inkling-2-mini base_model:quantized:thinkingmachines/inkling-2-mini license:other region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/FermionResearch/Neutrino-2" rel="noopener" target="_blank">FermionResearch/Neutrino-2</a></h3>
+<p>text-generation</p>
+<div class="rd-foot"><span>↓ <b>17,366</b></span><span>♥ <b>1,024</b></span><span>other</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="meta-models/muse-glimmer-1.5-30b image-text-to-text transformers safetensors muse_glimmer image-text-to-text conversational arxiv:2504.13181 arxiv:2609.19969 license:apache-2.0 eval-results endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" rel="noopener" target="_blank">meta-models/Muse-Glimmer-1.5-30B</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>99,263</b></span><span>♥ <b>2,420</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="qwen/qwen4-35b-a3b image-text-to-text transformers safetensors qwen4_moe image-text-to-text license:apache-2.0 eval-results endpoints_compatible deploy:azure region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">Qwen/Qwen4-35B-A3B</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>600,651</b></span><span>♥ <b>12,324</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="mistralai/nemochonk-nano-95b-a7b-preview image-text-to-text vllm conversational image-text-to-text en fr de es pt it ja ko ru zh ar fa id ms ne pl ro sr sv tr uk vi hi bn bg hr cs da nl et fi el hu ga lv lt mt sk sl th he ta te kn ml mr gu ur or license:other eval-results region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" rel="noopener" target="_blank">mistralai/NemoChonk-Nano-95B-A7B-Preview</a></h3>
+<p>image-text-to-text</p>
+<div class="rd-foot"><span>↓ <b>57,587</b></span><span>♥ <b>3,182</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="neuphonic/neutts-mini-1 text-to-speech gguf speech multilingual voice-cloning on-device text-to-speech en fr de es pt it ko zh ja license:other region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/neuphonic/neutts-mini-1" rel="noopener" target="_blank">neuphonic/neutts-mini-1</a></h3>
+<p>text-to-speech</p>
+<div class="rd-foot"><span>↓ <b>14,764</b></span><span>♥ <b>791</b></span><span>other</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="sand-ai/magi-2 text-to-video magi-2 safetensors video-generation audio-generation text-to-video image-to-video mixture-of-experts license:other region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/sand-ai/MAGI-2" rel="noopener" target="_blank">sand-ai/MAGI-2</a></h3>
+<p>text-to-video · magi-2</p>
+<div class="rd-foot"><span>↓ <b>80</b></span><span>♥ <b>526</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="tencent/hy4.1-flash image-text-to-text transformers safetensors hy_v4_flash text-generation hunyuan hy4.1-flash moe multimodal instruct image-text-to-text conversational license:other endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener" target="_blank">tencent/Hy4.1-flash</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>9,351</b></span><span>♥ <b>690</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="deepseek-ai/deepseek-v4.1-flash-1214 image-text-to-text transformers safetensors deepseek_v41 text-generation image-text-to-text conversational license:mit eval-results endpoints_compatible 8-bit fp8 deploy:azure region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" rel="noopener" target="_blank">deepseek-ai/DeepSeek-V4.1-Flash-1214</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>256,332</b></span><span>♥ <b>5,568</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="inclusionai/ling-3.3-flash image-text-to-text safetensors bailing_moe_v3_vl image-text-to-text conversational custom_code en zh license:mit fp8 region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" rel="noopener" target="_blank">inclusionAI/Ling-3.3-flash</a></h3>
+<p>image-text-to-text</p>
+<div class="rd-foot"><span>↓ <b>5,308</b></span><span>♥ <b>597</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="lightricks/ltx-2.5 image-to-video diffusion-single-file image-to-video text-to-video video-to-video image-text-to-video audio-to-video text-to-audio video-to-audio audio-to-audio text-to-audio-video image-to-audio-video image-text-to-audio-video ltx-video lightricks comfyui ltx-2.5 ltx en de es fr ja ko zh it pt arxiv:2601.03233 license:other region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/Lightricks/LTX-2.5" rel="noopener" target="_blank">Lightricks/LTX-2.5</a></h3>
+<p>image-to-video · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>3,873,117</b></span><span>♥ <b>18,014</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf text-generation llama.cpp gguf nvidia nemotron-labs dory text-generation en dataset:nvidia/nemotron-post-training-v3 dataset:nvidia/nemotron-pre-training-datasets arxiv:2610.12582 license:other endpoints_compatible region:us conversational">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF" rel="noopener" target="_blank">nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</a></h3>
+<p>text-generation · llama.cpp</p>
+<div class="rd-foot"><span>↓ <b>173,946</b></span><span>♥ <b>635</b></span><span>other</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="unsloth/qwen4-35b-a3b-gguf image-text-to-text gguf unsloth qwen qwen4_moe image-text-to-text base_model:qwen/qwen4-35b-a3b base_model:quantized:qwen/qwen4-35b-a3b license:apache-2.0 eval-results endpoints_compatible region:us conversational">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noopener" target="_blank">unsloth/Qwen4-35B-A3B-GGUF</a></h3>
+<p>image-text-to-text</p>
+<div class="rd-foot"><span>↓ <b>48,935,010</b></span><span>♥ <b>5,245</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="code" data-search="openbmb/minicpm-o-5_5 any-to-any transformers onnx safetensors minicpmo feature-extraction minicpm-o minicpm-v multimodal full-duplex omni-agent any-to-any custom_code en zh arxiv:2604.27393 arxiv:2509.18154 arxiv:2408.01800 license:apache-2.0 region:us">
+<span class="rd-tag">Code</span>
+<h3><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">openbmb/MiniCPM-o-5_5</a></h3>
+<p>any-to-any · transformers</p>
+<div class="rd-foot"><span>↓ <b>43</b></span><span>♥ <b>345</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf image-text-to-text gguf gsq rco quantization mixed-precision ist-daslab moe nemochonk mistral image-text-to-text arxiv:2604.18556 arxiv:2605.00649 base_model:mistralai/nemochonk-nano-95b-a7b-preview base_model:quantized:mistralai/nemochonk-nano-95b-a7b-preview license:other endpoints_compatible region:us imatrix conversational">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF" rel="noopener" target="_blank">ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>882,826</b></span><span>♥ <b>435</b></span><span>other</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="ista-daslab/muse-glimmer-1.5-30b-gsq-rco-gguf image-text-to-text gguf gsq rco quantization mixed-precision ist-daslab dense muse-glimmer image-text-to-text arxiv:2604.18556 arxiv:2605.00649 base_model:meta-models/muse-glimmer-1.5-30b base_model:quantized:meta-models/muse-glimmer-1.5-30b license:apache-2.0 endpoints_compatible region:us imatrix conversational">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF" rel="noopener" target="_blank">ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>1,600,651</b></span><span>♥ <b>713</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="atomicchat/muse-glimmer-1.5-30b-uncensored-gguf image-text-to-text gguf imatrix gsq rco mixed-precision llama.cpp speculative-decoding dflash2 muse muse-glimmer meta-models quantized conversational atomic-chat uncensored abliteration image-text-to-text base_model:meta-models/muse-glimmer-1.5-30b base_model:quantized:meta-models/muse-glimmer-1.5-30b license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF" rel="noopener" target="_blank">AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>5,233,017</b></span><span>♥ <b>1,392</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="nvidia/nemotron-labs-cascade-3-30b-a3b text-generation transformers safetensors nemotron_h text-generation nvidia nemotron-labs-cascade-3 mixture-of-experts reasoning agentic-coding tool-use conversational custom_code base_model:nvidia/nvidia-nemotron-3-nano-30b-a3b-base-bf16 base_model:finetune:nvidia/nvidia-nemotron-3-nano-30b-a3b-base-bf16 license:other eval-results endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B" rel="noopener" target="_blank">nvidia/Nemotron-Labs-Cascade-3-30B-A3B</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>25,566</b></span><span>♥ <b>1,336</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="unsloth/muse-glimmer-1.5-30b-gguf image-text-to-text transformers gguf unsloth meta muse_glimmer image-text-to-text arxiv:2504.13181 base_model:meta-models/muse-glimmer-1.5-30b base_model:quantized:meta-models/muse-glimmer-1.5-30b license:apache-2.0 endpoints_compatible region:us conversational">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF" rel="noopener" target="_blank">unsloth/Muse-Glimmer-1.5-30B-GGUF</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>4,301,820</b></span><span>♥ <b>1,204</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="atomicchat/qwen4-35b-a3b-uncensored-gguf image-text-to-text gguf safetensors llama.cpp qwen4 uncensored abliteration imatrix atomic-chat image-text-to-text base_model:qwen/qwen4-35b-a3b base_model:quantized:qwen/qwen4-35b-a3b license:apache-2.0 region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" rel="noopener" target="_blank">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>21,114,061</b></span><span>♥ <b>5,342</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="black-forest-labs/flux-3-image-klein-comfy image-to-image diffusion-single-file comfyui image-generation image-editing flux flux-3 black-forest-labs image-to-image en base_model:black-forest-labs/flux-3-image-klein base_model:finetune:black-forest-labs/flux-3-image-klein license:other region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy" rel="noopener" target="_blank">black-forest-labs/flux-3-image-klein-comfy</a></h3>
+<p>image-to-image · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>1,209,884</b></span><span>♥ <b>6,284</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="loyalai/loyal-6gb text-generation gguf loyal ternary conversational tool-use reasoning text-generation base_model:qwen/qwen3.8-27b base_model:quantized:qwen/qwen3.8-27b license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/LoyalAI/loyal-6gb" rel="noopener" target="_blank">LoyalAI/loyal-6gb</a></h3>
+<p>text-generation · gguf</p>
+<div class="rd-foot"><span>↓ <b>589,574</b></span><span>♥ <b>1,254</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="sauers/daughter-eim1 text-generation pytorch safetensors character-level poetry interpretability text-generation zh region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/Sauers/daughter-eim1" rel="noopener" target="_blank">Sauers/daughter-eim1</a></h3>
+<p>text-generation · pytorch</p>
+<div class="rd-foot"><span>↓ <b>4,128</b></span><span>♥ <b>373</b></span><span>Licence not labelled</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="ista-daslab/deepseek-v4.1-flash-1214-gsq-rco-gguf image-text-to-text gguf gsq rco quantization mixed-precision ist-daslab moe deepseek image-text-to-text conversational arxiv:2604.18556 arxiv:2605.00649 base_model:deepseek-ai/deepseek-v4.1-flash-1214 base_model:quantized:deepseek-ai/deepseek-v4.1-flash-1214 license:mit region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF" rel="noopener" target="_blank">ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>3,034,979</b></span><span>♥ <b>496</b></span><span>mit</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="inclusionai/agent-venus-35ba3b image-text-to-text transformers safetensors qwen4_moe image-text-to-text agent agent-venus multimodal reasoning tool-use function-calling computer-use gui safety moe en zh arxiv:2612.39625 base_model:qwen/qwen4-35b-a3b base_model:finetune:qwen/qwen4-35b-a3b license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B" rel="noopener" target="_blank">inclusionAI/Agent-Venus-35BA3B</a></h3>
+<p>image-text-to-text · transformers</p>
+<div class="rd-foot"><span>↓ <b>7,776</b></span><span>♥ <b>342</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="zyphra/zonos3-small any-to-any zonos3 safetensors gguf zonos3_small text-to-audio transformers multimodal omni audio speech text-to-speech tts voice-cloning voice-design automatic-speech-recognition asr speech-translation audio-captioning audio-qa sound-generation music-generation multilingual moe zonos zyphra any-to-any af am ar as ast az ba be bg bn bo br bs ca ceb ckb cs cy da de el en eo es et eu fa ff fi fil fr ga gl gu ha he hi hr ht hu hy id ig is it ja jv ka kab kam kea kk km kn ko ku ky la lb lg ln lo lt luo lv mg mhr mi mk ml mn mr ms mt my nb ne nl nn no nso ny oc om or pa pl ps pt ro ru rw sa sd si sk sl sn so sq sr su sv sw ta te tg th tk tl tn tr ts tt ug uk umb ur uz vi wo wuu xh yi yo yue zh zu dataset:zyphra/zonos3-dataset dataset:zyphra/zonos3-omni-atlas license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/Zyphra/ZONOS3-Small" rel="noopener" target="_blank">Zyphra/ZONOS3-Small</a></h3>
+<p>any-to-any · zonos3</p>
+<div class="rd-foot"><span>↓ <b>136,046</b></span><span>♥ <b>371</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="nvidia/nvidia-nemotron-labs-dory2.0-4b-bf16 text-generation transformers safetensors dory2 text-generation nvidia pytorch nemotron-labs dory conversational en dataset:nvidia/nemotron-post-training-v3 dataset:nvidia/nemotron-pre-training-datasets arxiv:2610.12582 license:other endpoints_compatible region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" rel="noopener" target="_blank">nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>10,308</b></span><span>♥ <b>425</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="oracomputing/muse-glimmer-1.5-30b-ora-gguf image-text-to-text gguf llama.cpp quantized muse-glimmer reasoning tool-use image-text-to-text base_model:meta-models/muse-glimmer-1.5-30b base_model:quantized:meta-models/muse-glimmer-1.5-30b license:apache-2.0 endpoints_compatible region:us conversational">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF" rel="noopener" target="_blank">oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>148,178</b></span><span>♥ <b>295</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="facebook/sam3 mask-generation transformers safetensors sam3_video feature-extraction sam3 mask-generation en license:other eval-results endpoints_compatible region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/facebook/sam3" rel="noopener" target="_blank">facebook/sam3</a></h3>
+<p>mask-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>902,231</b></span><span>♥ <b>9,826</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="meta-llama/meta-llama-3-8b-instruct text-generation transformers safetensors llama text-generation facebook meta pytorch llama-3 conversational en license:llama3 eval-results text-generation-inference endpoints_compatible deploy:sagemaker region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct" rel="noopener" target="_blank">meta-llama/Meta-Llama-3-8B-Instruct</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>416,951</b></span><span>♥ <b>8,458</b></span><span>llama3</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="ideogram-ai/ideogram-4.6-dev-comfy image-to-image diffusion-single-file comfyui ideogram image-to-image image-editing text-to-image license:other region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy" rel="noopener" target="_blank">ideogram-ai/Ideogram-4.6-dev-Comfy</a></h3>
+<p>image-to-image · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>647,205</b></span><span>♥ <b>2,073</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="facebook/sam-3d-body-dinov3  sam-3d-body sam-3d 3d-human-mesh-recovery human-pose-estimation meta en license:other region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/facebook/sam-3d-body-dinov3" rel="noopener" target="_blank">facebook/sam-3d-body-dinov3</a></h3>
+<p>Task not labelled · sam-3d-body</p>
+<div class="rd-foot"><span>↓ <b>28,656</b></span><span>♥ <b>4,264</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="apple/flito image-to-3d ml-flito 3d gaussian-splatting image-to-3d mlx dataset:allenai/objaverse dataset:allenai/objaverse-xl arxiv:2612.29504 license:apple-amlr region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/apple/FLiTo" rel="noopener" target="_blank">apple/FLiTo</a></h3>
+<p>image-to-3d · ml-flito</p>
+<div class="rd-foot"><span>↓ <b>108,317</b></span><span>♥ <b>1,230</b></span><span>apple-amlr</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="eas00000n/repressedmouse image-text-to-text safetensors gguf gemma4_unified gemma4 multimodal vlm llama.cpp persona chinese anime image-text-to-text conversational zh en base_model:google/gemma-4-12b-it base_model:finetune:google/gemma-4-12b-it license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/Eas00000n/RepressedMouse" rel="noopener" target="_blank">Eas00000n/RepressedMouse</a></h3>
+<p>image-text-to-text</p>
+<div class="rd-foot"><span>↓ <b>260,562</b></span><span>♥ <b>338</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="sc117/qwen4-35b-a3b-abliterated-ud-gguf image-text-to-text gguf llama-cpp abliterated uncensored quantization tensor-transplant unsloth dynamic moe mixture-of-experts qwen4 long-context reasoning red-teaming lora image-text-to-text en zh base_model:unsloth/qwen4-35b-a3b-gguf base_model:quantized:unsloth/qwen4-35b-a3b-gguf license:apache-2.0 region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF" rel="noopener" target="_blank">SC117/Qwen4-35B-A3B-abliterated-UD-GGUF</a></h3>
+<p>image-text-to-text · gguf</p>
+<div class="rd-foot"><span>↓ <b>12,648,693</b></span><span>♥ <b>2,232</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="facebook/stem-fission audio-to-audio stem-fission music source-separation audio-to-audio arxiv:2612.27694 license:mit region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/facebook/stem-fission" rel="noopener" target="_blank">facebook/stem-fission</a></h3>
+<p>audio-to-audio · stem-fission</p>
+<div class="rd-foot"><span>↓ <b>0</b></span><span>♥ <b>187</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="facebook/dinov3-vitl16-pretrain-lvd1689m image-feature-extraction transformers safetensors dinov3_vit image-feature-extraction dino dinov3 arxiv:2508.10104 en base_model:facebook/dinov3-vit7b16-pretrain-lvd1689m base_model:finetune:facebook/dinov3-vit7b16-pretrain-lvd1689m license:other endpoints_compatible region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m" rel="noopener" target="_blank">facebook/dinov3-vitl16-pretrain-lvd1689m</a></h3>
+<p>image-feature-extraction · transformers</p>
+<div class="rd-foot"><span>↓ <b>571,723</b></span><span>♥ <b>4,207</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="code" data-search="vllm-sr/mobius-1-flash zero-shot-classification transformers safetensors qwen3_5 image-text-to-text mobius decision-model loop-transformer zero-shot-classification multimodal vision video pdf document-ai object-detection information-extraction token-classification relation-extraction pii-detection hallucination-detection content-safety custom_code license:apache-2.0 endpoints_compatible region:us">
+<span class="rd-tag">Code</span>
+<h3><a href="https://huggingface.co/vllm-sr/mobius-1-flash" rel="noopener" target="_blank">vllm-sr/mobius-1-flash</a></h3>
+<p>zero-shot-classification · transformers</p>
+<div class="rd-foot"><span>↓ <b>400</b></span><span>♥ <b>186</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf text-generation gguf atomic-chat deepseek deepseek41 gsq rco uncensored abliteration refusal-direction text-generation base_model:deepseek-ai/deepseek-v4.1-flash-1214 base_model:quantized:deepseek-ai/deepseek-v4.1-flash-1214 license:mit region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF" rel="noopener" target="_blank">AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF</a></h3>
+<p>text-generation · gguf</p>
+<div class="rd-foot"><span>↓ <b>1,203,756</b></span><span>♥ <b>1,227</b></span><span>mit</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="sentence-transformers/all-minilm-l6-v2 sentence-similarity sentence-transformers pytorch tf rust onnx safetensors openvino bert feature-extraction sentence-similarity transformers en dataset:s2orc dataset:flax-sentence-embeddings/stackexchange_xml dataset:ms_marco dataset:gooaq dataset:yahoo_answers_topics dataset:code_search_net dataset:search_qa dataset:eli5 dataset:snli dataset:multi_nli dataset:wikihow dataset:natural_questions dataset:trivia_qa dataset:embedding-data/sentence-compression dataset:embedding-data/flickr30k-captions dataset:embedding-data/altlex dataset:embedding-data/simple-wiki dataset:embedding-data/qqp dataset:embedding-data/specter dataset:embedding-data/paq_pairs dataset:embedding-data/wikianswers arxiv:1904.06472 arxiv:2102.07033 arxiv:2104.08727 arxiv:1704.05179 arxiv:1810.09305 base_model:nreimers/minilm-l6-h384-uncased base_model:quantized:nreimers/minilm-l6-h384-uncased license:apache-2.0 eval-results text-embeddings-inference endpoints_compatible deploy:sagemaker deploy:azure region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2" rel="noopener" target="_blank">sentence-transformers/all-MiniLM-L6-v2</a></h3>
+<p>sentence-similarity · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>132,406,140</b></span><span>♥ <b>6,017</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="autogluon/chronos-2 time-series-forecasting chronos-forecasting safetensors t5 time series forecasting foundation models pretrained models time-series-forecasting dataset:autogluon/chronos_datasets dataset:salesforce/giftevalpretrain arxiv:2403.07815 arxiv:2510.15821 license:apache-2.0 region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/autogluon/chronos-2" rel="noopener" target="_blank">autogluon/chronos-2</a></h3>
+<p>time-series-forecasting · chronos-forecasting</p>
+<div class="rd-foot"><span>↓ <b>125,539,537</b></span><span>♥ <b>86</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="argmaxinc/whisperkit-coreml automatic-speech-recognition whisperkit coreml whisper asr quantized automatic-speech-recognition license:mit region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/argmaxinc/whisperkit-coreml" rel="noopener" target="_blank">argmaxinc/whisperkit-coreml</a></h3>
+<p>automatic-speech-recognition · whisperkit</p>
+<div class="rd-foot"><span>↓ <b>103,390,381</b></span><span>♥ <b>250</b></span><span>mit</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="cross-encoder/ms-marco-minilm-l6-v2 text-ranking sentence-transformers pytorch jax onnx safetensors openvino bert text-classification transformers text-ranking en dataset:sentence-transformers/msmarco base_model:cross-encoder/ms-marco-minilm-l12-v2 base_model:quantized:cross-encoder/ms-marco-minilm-l12-v2 license:apache-2.0 text-embeddings-inference endpoints_compatible region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2" rel="noopener" target="_blank">cross-encoder/ms-marco-MiniLM-L6-v2</a></h3>
+<p>text-ranking · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>44,896,766</b></span><span>♥ <b>363</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="comfy-org/minimax-h3  diffusion-single-file comfyui base_model:minimaxai/minimax-h3 base_model:finetune:minimaxai/minimax-h3 license:other region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/Comfy-Org/MiniMax-H3" rel="noopener" target="_blank">Comfy-Org/MiniMax-H3</a></h3>
+<p>Task not labelled · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>39,849,792</b></span><span>♥ <b>2,934</b></span><span>other</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="baai/bge-small-en-v1.5 feature-extraction sentence-transformers pytorch onnx safetensors bert feature-extraction sentence-similarity transformers mteb en arxiv:2401.03462 arxiv:2312.15503 arxiv:2311.13534 arxiv:2310.07554 arxiv:2309.07597 license:mit model-index text-embeddings-inference endpoints_compatible deploy:sagemaker region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/BAAI/bge-small-en-v1.5" rel="noopener" target="_blank">BAAI/bge-small-en-v1.5</a></h3>
+<p>feature-extraction · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>35,518,168</b></span><span>♥ <b>612</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="google-bert/bert-base-uncased fill-mask transformers pytorch tf jax rust coreml onnx safetensors bert fill-mask exbert en dataset:bookcorpus dataset:wikipedia arxiv:1810.04805 license:apache-2.0 endpoints_compatible deploy:sagemaker deploy:azure region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/google-bert/bert-base-uncased" rel="noopener" target="_blank">google-bert/bert-base-uncased</a></h3>
+<p>fill-mask · transformers</p>
+<div class="rd-foot"><span>↓ <b>28,452,872</b></span><span>♥ <b>2,874</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="openai-community/gpt2 text-generation transformers pytorch tf jax tflite rust onnx safetensors gpt2 text-generation exbert en doi:10.57967/hf/0039 license:mit text-generation-inference endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/openai-community/gpt2" rel="noopener" target="_blank">openai-community/gpt2</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>25,513,920</b></span><span>♥ <b>3,836</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="baai/bge-m3 sentence-similarity sentence-transformers pytorch onnx xlm-roberta feature-extraction sentence-similarity arxiv:2402.03216 arxiv:2004.04906 arxiv:2106.14807 arxiv:2107.05720 arxiv:2004.12832 license:mit eval-results text-embeddings-inference endpoints_compatible deploy:sagemaker region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/BAAI/bge-m3" rel="noopener" target="_blank">BAAI/bge-m3</a></h3>
+<p>sentence-similarity · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>24,878,639</b></span><span>♥ <b>3,737</b></span><span>mit</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="comfy-org/wan-2.2 image-to-video diffusion-single-file comfyui image-to-video base_model:wan-ai/wan2.2-animate-14b base_model:finetune:wan-ai/wan2.2-animate-14b license:apache-2.0 region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/Comfy-Org/Wan-2.2" rel="noopener" target="_blank">Comfy-Org/Wan-2.2</a></h3>
+<p>image-to-video · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>24,400,962</b></span><span>♥ <b>1,161</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="local" data-search="sentence-transformers/paraphrase-multilingual-minilm-l12-v2 sentence-similarity sentence-transformers pytorch tf onnx safetensors openvino bert feature-extraction sentence-similarity transformers multilingual ar bg ca cs da de el en es et fa fi fr gl gu he hi hr hu hy id it ja ka ko ku lt lv mk mn mr ms my nb nl pl pt ro ru sk sl sq sr sv th tr uk ur vi arxiv:1908.10084 license:apache-2.0 text-embeddings-inference endpoints_compatible deploy:sagemaker region:us">
+<span class="rd-tag">Small &amp; local</span>
+<h3><a href="https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" rel="noopener" target="_blank">sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2</a></h3>
+<p>sentence-similarity · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>22,415,953</b></span><span>♥ <b>1,424</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="ego-ai/gemma-4-31b-persona-voice-gguf text-generation gguf llama.cpp gemma4 voice speech-to-speech voice-agent phone-call conversational humanlike character roleplay livekit text-generation en base_model:ego-ai/gemma-4-31b-persona-voice base_model:quantized:ego-ai/gemma-4-31b-persona-voice license:apache-2.0 endpoints_compatible region:us imatrix">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF" rel="noopener" target="_blank">ego-ai/Gemma-4-31B-Persona-Voice-GGUF</a></h3>
+<p>text-generation · gguf</p>
+<div class="rd-foot"><span>↓ <b>22,378,075</b></span><span>♥ <b>554</b></span><span>apache-2.0</span><span>Local quant available</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="comfy-org/z-image-turbo  diffusion-single-file comfyui base_model:tongyi-mai/z-image-turbo base_model:finetune:tongyi-mai/z-image-turbo license:apache-2.0 region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/Comfy-Org/Z-Image-Turbo" rel="noopener" target="_blank">Comfy-Org/Z-Image-Turbo</a></h3>
+<p>Task not labelled · diffusion-single-file</p>
+<div class="rd-foot"><span>↓ <b>20,983,013</b></span><span>♥ <b>1,124</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="alibaba-nlp/gte-multilingual-base sentence-similarity sentence-transformers safetensors gte feature-extraction mteb transformers multilingual sentence-similarity text-embeddings-inference af ar az be bg bn ca ceb cs cy da de el en es et eu fa fi fr gl gu he hi hr ht hu hy id is it ja jv ka kk km kn ko ky lo lt lv mk ml mn mr ms my ne nl no pa pl pt qu ro ru si sk sl so sq sr sv sw ta te th tl tr uk ur vi yo zh arxiv:2407.19669 arxiv:2210.09984 arxiv:2402.03216 arxiv:2007.15207 arxiv:2104.08663 arxiv:2402.07440 license:apache-2.0 model-index endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/Alibaba-NLP/gte-multilingual-base" rel="noopener" target="_blank">Alibaba-NLP/gte-multilingual-base</a></h3>
+<p>sentence-similarity · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>16,944,334</b></span><span>♥ <b>407</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="jonatasgrosman/wav2vec2-large-xlsr-53-japanese automatic-speech-recognition transformers pytorch jax wav2vec2 automatic-speech-recognition audio speech xlsr-fine-tuning-week ja dataset:common_voice doi:10.57967/hf/3568 license:apache-2.0 model-index endpoints_compatible region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese" rel="noopener" target="_blank">jonatasgrosman/wav2vec2-large-xlsr-53-japanese</a></h3>
+<p>automatic-speech-recognition · transformers</p>
+<div class="rd-foot"><span>↓ <b>16,931,101</b></span><span>♥ <b>77</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="google-t5/t5-small translation transformers pytorch tf jax rust onnx safetensors t5 text2text-generation summarization translation en fr ro de multilingual dataset:c4 arxiv:1805.12471 arxiv:1708.00055 arxiv:1704.05426 arxiv:1606.05250 arxiv:1808.09121 arxiv:1810.12885 arxiv:1905.10044 arxiv:1910.09700 license:apache-2.0 text-generation-inference endpoints_compatible region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/google-t5/t5-small" rel="noopener" target="_blank">google-t5/t5-small</a></h3>
+<p>translation · transformers</p>
+<div class="rd-foot"><span>↓ <b>15,741,548</b></span><span>♥ <b>650</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="hexgrad/kokoro-82m text-to-speech text-to-speech en arxiv:2306.07691 arxiv:2203.02395 base_model:yl4579/styletts2-ljspeech base_model:finetune:yl4579/styletts2-ljspeech doi:10.57967/hf/4329 license:apache-2.0 region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/hexgrad/Kokoro-82M" rel="noopener" target="_blank">hexgrad/Kokoro-82M</a></h3>
+<p>text-to-speech</p>
+<div class="rd-foot"><span>↓ <b>14,020,234</b></span><span>♥ <b>7,660</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="code" data-search="sentence-transformers/all-mpnet-base-v2 sentence-similarity sentence-transformers pytorch onnx safetensors openvino mpnet fill-mask feature-extraction sentence-similarity transformers text-embeddings-inference en dataset:s2orc dataset:flax-sentence-embeddings/stackexchange_xml dataset:ms_marco dataset:gooaq dataset:yahoo_answers_topics dataset:code_search_net dataset:search_qa dataset:eli5 dataset:snli dataset:multi_nli dataset:wikihow dataset:natural_questions dataset:trivia_qa dataset:embedding-data/sentence-compression dataset:embedding-data/flickr30k-captions dataset:embedding-data/altlex dataset:embedding-data/simple-wiki dataset:embedding-data/qqp dataset:embedding-data/specter dataset:embedding-data/paq_pairs dataset:embedding-data/wikianswers arxiv:1904.06472 arxiv:2102.07033 arxiv:2104.08727 arxiv:1704.05179 arxiv:1810.09305 license:apache-2.0 eval-results endpoints_compatible region:us">
+<span class="rd-tag">Code</span>
+<h3><a href="https://huggingface.co/sentence-transformers/all-mpnet-base-v2" rel="noopener" target="_blank">sentence-transformers/all-mpnet-base-v2</a></h3>
+<p>sentence-similarity · sentence-transformers</p>
+<div class="rd-foot"><span>↓ <b>13,923,913</b></span><span>♥ <b>1,355</b></span><span>apache-2.0</span></div>
+</article><article class="rd-card" data-rd-theme="multimodal" data-search="openai/clip-vit-base-patch32 zero-shot-image-classification transformers pytorch tf jax clip zero-shot-image-classification vision arxiv:2103.00020 arxiv:1908.04913 endpoints_compatible region:us">
+<span class="rd-tag">Multimodal &amp; vision</span>
+<h3><a href="https://huggingface.co/openai/clip-vit-base-patch32" rel="noopener" target="_blank">openai/clip-vit-base-patch32</a></h3>
+<p>zero-shot-image-classification · transformers</p>
+<div class="rd-foot"><span>↓ <b>13,779,089</b></span><span>♥ <b>1,084</b></span><span>Licence not labelled</span></div>
+</article><article class="rd-card" data-rd-theme="chat" data-search="deepseek-ai/deepseek-v3.2 text-generation transformers safetensors deepseek_v32 text-generation base_model:deepseek-ai/deepseek-v3.2-exp-base base_model:finetune:deepseek-ai/deepseek-v3.2-exp-base license:mit eval-results endpoints_compatible fp8 deploy:sagemaker region:us">
+<span class="rd-tag">Chat &amp; reasoning</span>
+<h3><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2" rel="noopener" target="_blank">deepseek-ai/DeepSeek-V3.2</a></h3>
+<p>text-generation · transformers</p>
+<div class="rd-foot"><span>↓ <b>12,949,899</b></span><span>♥ <b>1,568</b></span><span>mit</span></div>
+</article></div>
+<button class="rd-chip rd-more" hidden="" id="rdHfMore" type="button">Show all 60</button>
+</section>
+<section class="rd-section"><div class="rd-viz"><p class="rd-note" style="margin:0"><b>Method: </b>Combine four public boards — trendingScore, downloads, likes and recently created. Downloads and likes are attention signals, not quality or commercial-licence clearance. Parameter counts appear only when the API returns them explicitly; missing stays blank. A single snapshot draws no history curve. Theme rule: small &amp; local covers models with name params ≤ 9B, edge/device tags or small local quantisation models; each model enters one theme only.</p></div></section>
+<script>
+(function(){
+  var root=document.getElementById('rdHfCards'); if(!root) return;
+  var en=document.documentElement.lang.indexOf('en')===0;
+  var L=en?{n:function(n){return n+' models';},shown:function(n){return n+' models (first '+Math.min(n,12)+' shown)';},all:function(n){return 'Show all '+n;}}:{n:function(n){return n+' 个模型';},shown:function(n){return n+' 个模型（先显示 '+Math.min(n,12)+' 个）';},all:function(n){return '显示全部 '+n+' 个';}};
+  var cards=[].slice.call(root.querySelectorAll('.rd-card')); var active='all', q='', expanded=false;
+  var count=document.getElementById('rdHfCount'); var more=document.getElementById('rdHfMore');
+  function apply(){ var shown=0; cards.forEach(function(c){ var ok=(active==='all'||c.getAttribute('data-rd-theme')===active)&&(!q||(c.getAttribute('data-search')||'').indexOf(q)>=0); c.hidden=!ok; if(ok){ shown++; if(!expanded&&shown>12) c.hidden=true; } }); if(count) count.textContent=(shown>12&&!expanded)?L.shown(shown):L.n(shown); if(more){ more.hidden=shown<=12; more.textContent=L.all(shown); } }
+  if(more){ more.hidden=false; more.addEventListener('click',function(){ expanded=true; apply(); }); }
+  [].slice.call(document.querySelectorAll('#rdHfThemes .rd-scene-card')).forEach(function(b){ b.addEventListener('click',function(){ active=b.getAttribute('data-rd-theme'); expanded=true; apply(); [].slice.call(document.querySelectorAll('.rd-chip[data-rd-theme]')).forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-rd-theme')===active?'true':'false');}); document.getElementById('hf-list').scrollIntoView({behavior:'smooth',block:'start'}); }); });
+  [].slice.call(document.querySelectorAll('.rd-chip[data-rd-theme]')).forEach(function(b){ b.addEventListener('click',function(){ active=b.getAttribute('data-rd-theme'); expanded=active==='all'; apply(); [].slice.call(document.querySelectorAll('.rd-chip[data-rd-theme]')).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');}); }); });
+  var input=document.getElementById('rdHfSearch'); if(input) input.addEventListener('input',function(){ q=input.value.trim().toLowerCase(); apply(); });
+  var init=new URLSearchParams(location.search).get('theme'); if(init){ active=init; expanded=true; }
+  apply();
+})();
+</script><p class="rd-foot-note">Boundary: to judge whether a model fits your hardware and task, continue to the Local deploy configurator and series pages; licence, quantisation and rollout conditions follow the model card and repository.</p></div></div>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy">Specul · specul.com</span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt">Content CC BY 4.0</a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt">Code MIT</a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank">Source</a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/en/">Home</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/en/">Learn</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/en/">Tools</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/en/">Models</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/en/">Demos</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/en/">OSS</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/en/">Directory</a>
+      </nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/en/legal.html">Legal</a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/en/legal.html#s8">Privacy</a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="Quick navigation">
+    <a href="https://specul.com/en/"><span class="ti" aria-hidden="true">◎</span>Home</a>
+    <a href="https://learn.specul.com/en/"><span class="ti" aria-hidden="true">▤</span>Learn</a>
+    <a href="https://tools.specul.com/en/"><span class="ti" aria-hidden="true">◈</span>Tools</a>
+    <a href="https://models.specul.com/en/" aria-current="page"><span class="ti" aria-hidden="true">▦</span>Models</a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" aria-label="More"><span class="ti" aria-hidden="true">⋯</span>More</button>
+</nav>
+</body>
+</html>
