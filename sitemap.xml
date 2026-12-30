@@ -157,6 +157,7 @@
   <url><loc>https://models.specul.com/deep-reads/model-release-reading.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/deep-reads/moe-architecture-tradeoffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/deep-reads/open-weights-licence-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/deploy.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/claude/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/doubao/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/closed/gemini/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -243,6 +244,7 @@
   <url><loc>https://models.specul.com/en/deep-reads/model-release-reading.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/deep-reads/moe-architecture-tradeoffs.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/deep-reads/open-weights-licence-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/deploy.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/agent-arena-index.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/agentbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/evals/agentdojo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -319,6 +321,7 @@
   <url><loc>https://models.specul.com/en/families/command/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/deepseek/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/dm1/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/dt-ocr/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/duo/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/falcon/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/gemma/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -330,6 +333,7 @@
   <url><loc>https://models.specul.com/en/families/kimi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/laguna/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/ling/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/families/llada/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/llama/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/llm-jp/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/families/longcat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -384,6 +388,7 @@
   <url><loc>https://models.specul.com/en/series/muse-glimmer/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/series/ornith-1-5/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/en/series/qwen3-8/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://models.specul.com/en/trending.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/agent-arena-index.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/agentbench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/agentdojo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -457,7 +462,6 @@
   <url><loc>https://models.specul.com/evals/workarena.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/zerobench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/en/families/dt-ocr/</loc></url>
-  <url><loc>https://models.specul.com/en/families/llada/</loc></url>
+  <url><loc>https://models.specul.com/trending.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/families/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
 </urlset>
