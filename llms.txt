@@ -23,6 +23,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   深度求索 DeepSeek　当前代 V4.1-Flash（1214 API）（2026-12）　4 代　许可 mit　量化对比：deepseek-v4
 - [Dexmal · DM1](https://models.specul.com/families/dm1/): 原力灵机 Dexmal 的 Apache-2.0 机器人基础模型线：5.4B 规模、单张 4090 可跑 Thinking，用「成功率 × 每成功任务耗时」展示真实世界与跨本体差异；SFT 后训练代码未开，适合先做推理与复现实验。
   原力灵机 Dexmal　当前代 DM1-Flash（5.4B 机器人基础模型）（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
+- [DT-OCR](https://models.specul.com/families/dt-ocr/): 蚂蚁数科的文档解析模型线：0.8B 的识别模型 + PP-DocLayoutV4 版面管线，把 PDF/图片转成结构化 Markdown/JSON；对 RAG 入库、财报/合同解析、公式与表格抽取是低门槛的开放权重选择，但评测为作者自报，且复杂版式错误模式已被作者列出。
+  蚂蚁数科（Ant Digital Technologies）　当前代 DT-OCR-1.0（0.8B 文档解析）（2026-12）　1 代　许可 apache-2.0　没有它的量化对比
 - [inclusionAI · Duo](https://models.specul.com/families/duo/): 蚂蚁 inclusionAI 的全双工音视频世界模型线：目标不是离线视频生成，而是让模型边看、边听、边说、边生成；3 小时连续演示与 2.8GB 四步蒸馏显示它想覆盖实时交互研究，但权重许可有地域限制。
   蚂蚁集团 · inclusionAI　当前代 Duo 1.2（全双工音视频世界模型）（2026-12）　1 代　许可 apache-2.0, other　没有它的量化对比
 - [Falcon](https://models.specul.com/families/falcon/): TII 的混合架构家族：H1R 7B 用 Transformer-Mamba 混合结构把 7B 做到单卡可跑，适合做长序列与低显存实验。许可不是 OSI，商用前要逐条读；生态规模也小于 Llama/Qwen。
@@ -43,6 +45,8 @@ GGUF 量化的模型（MoE 与 dense 都在内）。
   Poolside　当前代 Laguna 2.1 / XS.2（2026-08）　2 代　许可 openmdw-1.1　量化对比：laguna
 - [Ling](https://models.specul.com/families/ling/): 蚂蚁 inclusionAI 的开放权重多模态 MoE 线：Ling-3.3-flash 把 560B 级总参压到每 token 25B 激活，并用 1M 上下文、原生图像/视频输入与 MIT 许可切入长上下文 agent 与文档/视频理解；部署需要多卡大显存，基准与幻觉率数字仍以官方与 AA 口径为准。
   蚂蚁集团 inclusionAI　当前代 Ling-3.3-flash（2026-12）　1 代　许可 mit　没有它的量化对比
+- [LLaDA3.0-Live](https://models.specul.com/families/llada/): 蚂蚁 inclusionAI 的全双工语音模型线：重点不是再做一个离线 TTS/ASR，而是把「边听边说」与「把耗时任务交给后台 Agent」放进同一因果时间线；它的 600ms/990ms 打断指标与异步委派接口，对语音 Agent 的 Harness 设计有直接参考价值。
+  蚂蚁集团 inclusionAI　当前代 LLaDA3.0-Live（全双工语音对话与异步委派）（2026-12）　1 代　许可 apache-2.0, other　没有它的量化对比
 - [Llama](https://models.specul.com/families/llama/): 全球生态最大的开放权重家族：微调、量化、工具链覆盖最全，但许可是带归属条款（Built with Llama）与规模条款（7 亿 MAU）的社区许可，商用前读全文。
   Meta　当前代 Llama 4（2025-04）　3 代　许可 other　没有它的量化对比
 - [LLM-jp](https://models.specul.com/families/llm-jp/): 日本 LLM-jp 的开放模型线：LLM-jp-4.2 8B 用 8.6B 稠密参数把日语文本能力拉到接近 Qwen3.5-9B 的 5 类平均分，LLM-jp-Live 则在 LLM-jp-4 8B 上把全双工语音做成可本地复现的基线；两条线均 Apache-2.0，但主要是日语、研究原型，不能等同于商用实时助手。

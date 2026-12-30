@@ -6,6 +6,7 @@
   <url><loc>https://models.specul.com/families/command/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/deepseek/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/dm1/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://models.specul.com/families/dt-ocr/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/duo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/falcon/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/gemma/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -16,6 +17,7 @@
   <url><loc>https://models.specul.com/families/kimi/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/laguna/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/ling/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://models.specul.com/families/llada/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/llama/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/llm-jp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://models.specul.com/families/longcat/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -455,5 +457,7 @@
   <url><loc>https://models.specul.com/evals/workarena.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/evals/zerobench.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://models.specul.com/matrix.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://models.specul.com/families/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://models.specul.com/en/families/dt-ocr/</loc></url>
+  <url><loc>https://models.specul.com/en/families/llada/</loc></url>
+  <url><loc>https://models.specul.com/families/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
 </urlset>
