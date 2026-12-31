@@ -58,3 +58,10 @@
   .license-filters { grid-template-columns: 1fr; }
   .decision-hero h1 { max-width: none; }
 }
+
+/* lic-en-wrap-fix 2026-12-30：320px 窄屏下英文长标签（lic-check nowrap）会把筛选区单列轨道撑宽 → 轨道改 minmax(0,1fr)、勾选项换行；同时说明本注释防止重复追加 */
+@media (max-width: 600px) {
+  .license-filters { grid-template-columns: minmax(0,1fr) !important; }
+  .license-filters > * { min-width: 0; }
+  .lic-check { white-space: normal; }
+}
