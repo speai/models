@@ -93,6 +93,27 @@
 <header class="page-head">
 <p class="eyebrow"><span data-zh="">做模型专题</span><span data-en="">How models are made</span>　<span class="t-tag"><span data-zh="">训练管线 · 第 9 站</span><span data-en="">training pipeline · stage 9</span></span></p>
 <h1><span data-zh="">视觉语言模型选型：分辨率、定位与读字</span><span data-en="">Choosing a vision-language model: resolution, grounding and text reading</span><span class="sub"><span data-zh="">从业者视角的方法论 · 关键事实挂官方出处</span><span data-en="">practitioner-perspective methodology · key facts carry official sources</span></span></h1>
+<figure class="cx cx-flow" id="m-09-vision-language-flow" data-cx="m-09-vision-language-flow" data-cx-kind="flow">
+<figcaption class="cx-cap"><span class="cx-tag"><span data-zh>决策流</span><span data-en>Decision flow</span></span><b class="cx-title"><span data-zh>视觉语言模型选型：按任务拆五步</span><span data-en>Choosing a vision-language model: five task steps</span></b><span class="cx-meta"><span data-zh>按本页五节标题整理</span><span data-en>From the guide’s five sections</span></span></figcaption>
+<div class="cx-body"><ol class="cx-flow cx-flow-col"><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">01</span>
+  <span class="cx-step-t"><span data-zh>先按任务拆：读字、图表、定位、视频等不是同一种题</span><span data-en>Split by task first: OCR, charts, grounding, video are different problems</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">02</span>
+  <span class="cx-step-t"><span data-zh>分辨率就是信息量：放大图片可能比换模型更有效</span><span data-en>Resolution is information: a larger image can matter more than a bigger model</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">03</span>
+  <span class="cx-step-t"><span data-zh>定位与坐标：要能指出“在哪”，而不只是说“有什么”</span><span data-en>Grounding and coordinates: it must say where, not just what</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">04</span>
+  <span class="cx-step-t"><span data-zh>读字与表格：先看 OCR 失败再谈推理</span><span data-en>Text and tables: check OCR failures before reasoning</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">05</span>
+  <span class="cx-step-t"><span data-zh>评测与成本：用自己抽出的验收集和单题成本决定</span><span data-en>Evaluation and cost: decide on your own task set and per-task cost</span></span>
+</li></ol></div>
+<details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>步骤</span><span data-en>Step</span></th><th scope="col"><span data-zh>内容</span><span data-en>What</span></th></tr></thead><tbody><tr><th scope="row">1</th><td><span data-zh>先按任务拆：读字、图表、定位、视频等不是同一种题</span><span data-en>Split by task first: OCR, charts, grounding, video are different problems</span></td></tr><tr><th scope="row">2</th><td><span data-zh>分辨率就是信息量：放大图片可能比换模型更有效</span><span data-en>Resolution is information: a larger image can matter more than a bigger model</span></td></tr><tr><th scope="row">3</th><td><span data-zh>定位与坐标：要能指出“在哪”，而不只是说“有什么”</span><span data-en>Grounding and coordinates: it must say where, not just what</span></td></tr><tr><th scope="row">4</th><td><span data-zh>读字与表格：先看 OCR 失败再谈推理</span><span data-en>Text and tables: check OCR failures before reasoning</span></td></tr><tr><th scope="row">5</th><td><span data-zh>评测与成本：用自己抽出的验收集和单题成本决定</span><span data-en>Evaluation and cost: decide on your own task set and per-task cost</span></td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>步骤名称逐条取自本页五节小标题；本图是阅读顺序，不是模型评分。</span><span data-en>Step titles are the guide’s five section headings; a reading order, not a model score.</span></p>
+</figure>
+
 <p class="lede"><span data-zh="">VLM 的能力被三类任务拉开差距：描述、定位、读字。选型要按任务拆开测，并把图像 token 的成本算进去。</span><span data-en="">VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image tokens.</span></p>
 </header>
 <nav aria-label="文章目录" class="fam-sec" data-ui-aria-label-en="Article contents" data-ui-aria-label-zh="文章目录"><p><span data-zh="">按问题阅读</span><span data-en="">On this page</span></p><ul><li><a href="#guide-section-1"><span data-zh="">先按任务拆</span><span data-en="">Split by task first</span></a></li><li><a href="#guide-section-2"><span data-zh="">分辨率就是信息量</span><span data-en="">Resolution is information</span></a></li><li><a href="#guide-section-3"><span data-zh="">定位与坐标</span><span data-en="">Grounding and coordinates</span></a></li><li><a href="#guide-section-4"><span data-zh="">读字与表格</span><span data-en="">Text and tables</span></a></li><li><a href="#guide-section-5"><span data-zh="">评测与成本</span><span data-en="">Evaluation and cost</span></a></li></ul></nav>

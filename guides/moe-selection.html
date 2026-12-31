@@ -93,6 +93,27 @@
 <header class="page-head">
 <p class="eyebrow"><span data-zh="">做模型专题</span><span data-en="">How models are made</span>　<span class="t-tag"><span data-zh="">训练管线 · 第 6 站</span><span data-en="">training pipeline · stage 6</span></span></p>
 <h1><span data-zh="">MoE 选型：总参数、激活参数与真实成本</span><span data-en="">Choosing an MoE model: total parameters, active parameters and real cost</span><span class="sub"><span data-zh="">从业者视角的方法论 · 关键事实挂官方出处</span><span data-en="">practitioner-perspective methodology · key facts carry official sources</span></span></h1>
+<figure class="cx cx-flow" id="m-09-moe-selection-flow" data-cx="m-09-moe-selection-flow" data-cx-kind="flow">
+<figcaption class="cx-cap"><span class="cx-tag"><span data-zh>决策流</span><span data-en>Decision flow</span></span><b class="cx-title"><span data-zh>MoE 选型：五步从名字读回真实成本</span><span data-en>Choosing MoE: five steps from names to real cost</span></b><span class="cx-meta"><span data-zh>按本页五节标题整理</span><span data-en>From the guide’s five sections</span></span></figcaption>
+<div class="cx-body"><ol class="cx-flow cx-flow-col"><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">01</span>
+  <span class="cx-step-t"><span data-zh>先分清两个数字：总参数与激活参数</span><span data-en>Separate the two numbers: total and active parameters</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">02</span>
+  <span class="cx-step-t"><span data-zh>省的是算力，不是显存：激活减少只降每 token 计算</span><span data-en>You save compute, not memory: activation cuts per-token compute only</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">03</span>
+  <span class="cx-step-t"><span data-zh>路由与负载均衡：看专家是否被均匀用到</span><span data-en>Routing and load balance: check whether experts are used evenly</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">04</span>
+  <span class="cx-step-t"><span data-zh>并行与通信：专家并行会跨卡放专家</span><span data-en>Parallelism and communication: expert parallelism spreads experts across GPUs</span></span>
+</li><li class="cx-step">
+  <span class="cx-step-n" aria-hidden="true">05</span>
+  <span class="cx-step-t"><span data-zh>选型清单：总参 + 量化档算权重显存，再按并发配卡</span><span data-en>Selection checklist: total params × precision for weight memory, then size GPUs by concurrency</span></span>
+</li></ol></div>
+<details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>步骤</span><span data-en>Step</span></th><th scope="col"><span data-zh>内容</span><span data-en>What</span></th></tr></thead><tbody><tr><th scope="row">1</th><td><span data-zh>先分清两个数字：总参数与激活参数</span><span data-en>Separate the two numbers: total and active parameters</span></td></tr><tr><th scope="row">2</th><td><span data-zh>省的是算力，不是显存：激活减少只降每 token 计算</span><span data-en>You save compute, not memory: activation cuts per-token compute only</span></td></tr><tr><th scope="row">3</th><td><span data-zh>路由与负载均衡：看专家是否被均匀用到</span><span data-en>Routing and load balance: check whether experts are used evenly</span></td></tr><tr><th scope="row">4</th><td><span data-zh>并行与通信：专家并行会跨卡放专家</span><span data-en>Parallelism and communication: expert parallelism spreads experts across GPUs</span></td></tr><tr><th scope="row">5</th><td><span data-zh>选型清单：总参 + 量化档算权重显存，再按并发配卡</span><span data-en>Selection checklist: total params × precision for weight memory, then size GPUs by concurrency</span></td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>步骤名称逐条取自本页五节小标题，未新增结论；具体数字与例子回原文核对。</span><span data-en>Step titles are the guide’s five section headings, unchanged; check the guide for numbers and examples.</span></p>
+</figure>
+
 <p class="lede"><span data-zh="">MoE 把「参数量」拆成总参数与激活参数两个数字。选型时要同时算显存、带宽、通信和批量，而不是只看总参数或榜单。</span><span data-en="">An MoE splits “parameter count” into total and active parameters. Selection must budget memory, bandwidth, communication and batch size together, not just total parameters or leaderboard scores.</span></p>
 </header>
 <nav aria-label="文章目录" class="fam-sec" data-ui-aria-label-en="Article contents" data-ui-aria-label-zh="文章目录"><p><span data-zh="">按问题阅读</span><span data-en="">On this page</span></p><ul><li><a href="#guide-section-1"><span data-zh="">先分清两个数字</span><span data-en="">Two numbers first</span></a></li><li><a href="#guide-section-2"><span data-zh="">省的是算力，不是显存</span><span data-en="">You save compute, not memory</span></a></li><li><a href="#guide-section-3"><span data-zh="">路由与负载均衡</span><span data-en="">Routing and load balance</span></a></li><li><a href="#guide-section-4"><span data-zh="">并行与通信</span><span data-en="">Parallelism and communication</span></a></li><li><a href="#guide-section-5"><span data-zh="">选型清单</span><span data-en="">Selection checklist</span></a></li></ul></nav>
