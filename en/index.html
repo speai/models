@@ -20,8 +20,8 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer="" src="/brand.js?v=36c00e4ccd2b"></script>
-<link href="/brand.css?v=36c00e4ccd2b" rel="stylesheet"/>
+<script defer="" src="/brand.js?v=39c1269f95a0"></script>
+<link href="/brand.css?v=39c1269f95a0" rel="stylesheet"/>
 <link href="/site.css?v=4b0a723597b7" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Open-weight models","url":"https://models.specul.com/en/","description":"One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and…"}</script>
 <meta content="Open-weight models" name="twitter:title"/><meta content="One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and…" name="twitter:description"/><link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../brand-compat.css?v=1ecd6f666868"/>
@@ -93,13 +93,12 @@
 <h1>Open-weight models</h1>
 <p class="site-hero-deck">39 families, chosen by size, quantisation and licence.</p>
 </header>
-<!-- QP:START --><section class="qp" aria-label="Choose a model visually"><div class="qp-head"><h2 class="qp-title">Choose a model visually</h2><span class="qp-note">Tap a card for the key view</span></div><div class="qp-grid"><a class="qp-card" href="trending.html"><span class="qp-media"><img src="../assets/visual/dv-models-hf-en.svg" alt="HF model radar bubble chart: log downloads on x, likes on y, top 7 by likes highlighted" width="880" height="550" loading="eager" decoding="async"></span><span class="qp-body"><span class="qp-meta"><span>Trend map</span><span class="qp-arrow" aria-hidden="true">↗</span></span><b class="qp-name">Hugging Face model radar</b><span class="qp-desc">4 themes · downloads × likes bubbles</span></span></a><a class="qp-card" href="deploy.html"><span class="qp-media"><img src="../assets/visual/dv-models-deploy-en.svg" alt="16GB chat top-three fit bars: gpt-oss 20B 13.4GB, Qwen3.8 27B 15.0GB, Muse Glimmer 30B 15.4GB" width="880" height="550" loading="eager" decoding="async"></span><span class="qp-body"><span class="qp-meta"><span>3-step setup</span><span class="qp-arrow" aria-hidden="true">↗</span></span><b class="qp-name">Local deployment configurator</b><span class="qp-desc">VRAM → model → quant tier</span></span></a><a class="qp-card" href="https://quant.specul.com/"><span class="qp-media qp-media--dark"><img src="../assets/visual/quant-en.jpg" alt="Five models: size vs comprehensive estimate scatter plot" width="880" height="550" loading="eager" decoding="async"></span><span class="qp-body"><span class="qp-meta"><span>Quant pick</span><span class="qp-arrow" aria-hidden="true">↗</span></span><b class="qp-name">Size × composite score</b><span class="qp-desc">5 models · 67 quant tiers</span></span></a><a class="qp-card" href="matrix.html"><span class="qp-media"><img src="../assets/visual/dv-models-matrix-en.svg" alt="21 mainstream model families in four quadrants by single-GPU fit and OSI licence: 10, 3, 3 and 5" width="880" height="550" loading="eager" decoding="async"></span><span class="qp-body"><span class="qp-meta"><span>Families</span><span class="qp-arrow" aria-hidden="true">↗</span></span><b class="qp-name">Mainstream family matrix</b><span class="qp-desc">Single/multi-GPU × OSI licence</span></span></a></div><p class="qp-more"><b>Keep going</b><a href="guides/quant-tier-precision.html">Quant tiers &amp; accuracy</a><a href="families/">Browse all 39 families</a><a href="2026.html">New models this year</a><a href="guides/pre-flight-checks.html">Seven pre-flight checks</a></p></section><!-- QP:END -->
-
 <section aria-labelledby="bench-spot-title" class="bench-spot quant-spot" data-scope="inner">
 <style>
 .bench-spot .qs-inner{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,40px);align-items:center;padding:18px 0 10px}
-.bench-spot .qs-figure{position:relative;display:block;flex:1 1 460px;max-width:720px;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
+.bench-spot .qs-figure{position:relative;display:block;flex:1 1 520px;max-width:760px;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
 .bench-spot .qs-figure img{display:block;width:100%;height:auto;aspect-ratio:1320/720;object-fit:contain;transition:transform .35s ease}
+.bench-spot.hf-spot .qs-figure img{aspect-ratio:880/550}
 .bench-spot .qs-figure:hover img{transform:scale(1.012)}
 .bench-spot .qs-zoom{position:absolute;right:12px;bottom:12px;padding:6px 11px;border-radius:999px;background:rgba(15,13,22,.82);color:#fff;font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.16);line-height:1.3;transition:background .2s}
 .bench-spot .qs-figure:hover .qs-zoom{background:var(--brand);color:var(--brand-on)}
@@ -129,6 +128,18 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <p class="qs-lead">Moved to the new site quant.specul.com: one chart shows how 5 models and 67 quantisation tiers trade size against estimated quality.</p>
 <ul class="qs-points"><li><b>Estimated composite</b> = official benchmark score × quant fidelity, normalised across 24 benchmarks and 4 use-case scenarios</li><li><b>5 models · 67 quant tiers</b>; solid points mark the unified Unsloth UD-Q2_K_XL comparison tier</li><li><b>Open the full chart</b>: click the preview to switch benchmarks, use-case composites and model filters, and open the 24 benchmark pages</li></ul>
 <p class="bs-foot"><a class="qs-btn" href="https://quant.specul.com/">Open interactive chart →</a><a href="https://quant.specul.com/benchmark/">All 24 benchmarks →</a></p>
+</div>
+</div>
+</section>
+<section aria-labelledby="hf-spot-title" class="bench-spot hf-spot" data-scope="inner">
+<div class="qs-inner">
+<a aria-label="Open the Hugging Face model radar and view the filterable bubble chart" class="qs-figure" href="/en/trending.html"><img alt="HF model radar bubble chart: log downloads on x, likes on y, top 7 by likes highlighted" class="qs-img-zh" decoding="async" height="550" loading="lazy" src="/assets/visual/dv-models-hf-zh.svg" width="880"/><img alt="HF model radar bubble chart: log downloads on x, likes on y, top 7 by likes highlighted" class="qs-img-en" decoding="async" height="550" loading="lazy" src="/assets/visual/dv-models-hf-en.svg" width="880"/><span class="qs-zoom">Open the filterable radar →</span></a>
+<div class="qs-copy">
+<span class="bs-kicker">Hugging Face · Model radar · 2026-12-30 snapshot</span>
+<h2 id="hf-spot-title">Which models are getting attention on Hugging Face?</h2>
+<p class="qs-lead">One downloads × likes bubble chart: log downloads on the x-axis, likes on the y-axis, with 4 themes and 60 model samples — separate long-standing utilities from the new favourites of this round at a glance.</p>
+<ul class="qs-points"><li><b>Top three by likes</b>: Lightricks/LTX-2.5 18.0k, Qwen4-35B-A3B 12.3k, facebook/sam3 9.8k</li><li><b>Most downloaded</b>: sentence-transformers/all-MiniLM-L6-v2 132M; Qwen4-35B-A3B 601k</li><li><b>See all</b>: 4 themes (chat &amp; reasoning, code, multimodal &amp; vision, small &amp; local) × 60 model samples, filterable on the page</li></ul>
+<p class="bs-foot"><a class="qs-btn" href="/en/trending.html">Open the HF model radar →</a><a href="/en/trending.html#hf-list">See 60 model samples →</a></p>
 </div>
 </div>
 </section>
