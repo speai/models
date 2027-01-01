@@ -90,13 +90,12 @@
 </aside>
 <main id="main">
 <div class="container">
-<header class="site-hero">
-<h1><span data-zh="">开放权重模型</span><span data-en="">Open-weight models</span></h1>
-<p class="site-hero-deck"><span data-zh="">39 个家族，按尺寸、量化档和许可挑。</span><span data-en="">39 families, chosen by size, quantisation and licence.</span></p>
-</header>
+<h1 class="u-sr-only"><span data-zh="">开放权重模型</span><span data-en="">Open-weight models</span></h1>
+<p class="home-top-lead"><span data-zh="">先看两张图：本地量化选哪档、Hugging Face 上哪些模型正被关注。</span><span data-en="">Start with two charts: which quantisation runs locally, and which models are trending on Hugging Face.</span></p>
 <section aria-labelledby="bench-spot-title" class="bench-spot quant-spot" data-scope="inner">
 <style>
-.bench-spot .qs-inner{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,40px);align-items:center;padding:18px 0 10px}
+.home-top-lead{margin:2px 0 6px;color:var(--ink-mid);font-size:var(--fs-sm);line-height:1.55}
+.bench-spot .qs-inner{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,40px);align-items:center;padding:8px 0 10px}
 .bench-spot .qs-figure{position:relative;display:block;flex:1 1 520px;max-width:760px;min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none}
 .bench-spot .qs-figure img{display:block;width:100%;height:auto;aspect-ratio:1320/720;object-fit:contain;transition:transform .35s ease}
 .bench-spot.hf-spot .qs-figure img{aspect-ratio:880/550}
