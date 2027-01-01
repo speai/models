@@ -207,7 +207,7 @@ details.all-quants summary{cursor:pointer;font-size:var(--fs-xs);color:var(--bra
   display:inline-block; padding:.1em .42em; border-radius:var(--r-xs); letter-spacing:.03em; vertical-align:middle;
 }
 .badge-off{background:rgba(139,124,248,.16);color:var(--vio);border:1px solid rgba(139,124,248,.4)}
-.badge-im{background:rgba(34,211,197,.12);color:var(--brand);border:1px solid rgba(34,211,197,.3);margin-left:.3em}
+.badge-im{background:var(--cat-blue-soft);color:var(--cat-blue-ink);border:1px solid var(--cat-blue);margin-left:.3em}
 
 /* 量化档标签 —— 2026-10-03 改用 brand.css 的 --q-* 色阶。
    原值是硬编码的（#7dd3fc / #fbbf72 / #fca5a5），有两个问题：
