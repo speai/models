@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -93,12 +93,11 @@
 <header class="page-head">
 <p class="eyebrow">DeepSeek　·　released 2026-09-10</p>
 <h1>DeepSeek V4</h1>
-<figure class="cx cx-rank" id="m-06-deepseek-v4-members" data-cx="m-06-deepseek-v4-members" data-cx-kind="rank">
-<figcaption class="cx-cap"><span class="cx-tag"><span data-zh>排序横条</span><span data-en>Ranked bars</span></span><b class="cx-title"><span data-zh>DeepSeek V4：1 个仓库的 下载量（HF 快照）</span><span data-en>DeepSeek V4: downloads across 1 repositories (HF snapshot)</span></b><span class="cx-meta"><span data-zh>1 个成员 · 数据取本页系列 JSON 的 downloads/likes</span><span data-en>1 members · downloads/likes from this series JSON</span></span></figcaption>
-<div class="cx-body"><svg class="cx-svg" viewBox="0 0 680 60" role="img" aria-label="DeepSeek V4 系列成员下载量横条图" data-ui-aria-label-zh="DeepSeek V4 系列成员下载量横条图" data-ui-aria-label-en="DeepSeek V4 series member downloads" xmlns="http://www.w3.org/2000/svg"><text x="182" y="24.5" class="cx-bar-label" data-zh text-anchor="end">DeepSeek V4.1 Flash</text><text x="182" y="24.5" class="cx-bar-label" data-en text-anchor="end">DeepSeek V4.1 Flash</text><rect class="cx-bar-bg" x="190" y="14" width="426" height="14" rx="3"/><rect class="cx-bar" x="190" y="14" width="426.0" height="14" rx="3" fill="var(--brand)"><title>DeepSeek V4.1 Flash 1895422</title></rect><text x="622" y="24.5" class="cx-bar-val" data-zh>1895422 次</text><text x="622" y="24.5" class="cx-bar-val" data-en>1895422 downloads</text></svg></div>
-<details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>仓库</span><span data-en>Repository</span></th><th scope="col"><span data-zh>下载</span><span data-en>Downloads</span></th></tr></thead><tbody><tr><th scope="row"><span data-zh>DeepSeek V4.1 Flash</span><span data-en>DeepSeek V4.1 Flash</span></th><td><span data-zh>1895422 次</span><span data-en>1895422 downloads</span></td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>数值为 Hugging Face 公开快照的 downloads/likes，只表示热度，不是能力或质量排名；缺失记 0。</span><span data-en>Values are Hugging Face public snapshot downloads/likes: popularity signals only, not capability or quality; missing values count as 0.</span></p>
+<figure class="cx cx-rank" data-cx="m-06-deepseek-v4-members" data-cx-kind="rank" id="m-06-deepseek-v4-members">
+<figcaption class="cx-cap"><span class="cx-tag">Ranked bars</span><b class="cx-title">DeepSeek V4: downloads across 1 repositories (HF snapshot)</b><span class="cx-meta">1 members · downloads/likes from this series JSON</span></figcaption>
+<div class="cx-body"><svg aria-label="DeepSeek V4 series member downloads" class="cx-svg" role="img" viewbox="0 0 680 60" xmlns="http://www.w3.org/2000/svg">DeepSeek V4.1 Flash<rect class="cx-bar-bg" height="14" rx="3" width="426" x="190" y="14"></rect><rect class="cx-bar" fill="var(--brand)" height="14" rx="3" width="426.0" x="190" y="14"><title>DeepSeek V4 | Models</title></rect>1895422 downloads</svg></div>
+<details class="cx-data"><summary>View data table</summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col">Repository</th><th scope="col">Downloads</th></tr></thead><tbody><tr><th scope="row">DeepSeek V4.1 Flash</th><td>1895422 downloads</td></tr></tbody></table></div></details><p class="cx-note">Values are Hugging Face public snapshot downloads/likes: popularity signals only, not capability or quality; missing values count as 0.</p>
 </figure>
-
 <p class="lede">MIT licensed with an active quantisation ecosystem — the quantisations are maintained by antirez (author of Redis, a participant in the llama.cpp ecosystem) himself.</p>
 <ul class="pos"><li>General chat</li><li>MIT licence</li><li>Reasoning</li></ul>
 <nav class="member-nav"><a href="#m0">DeepSeek V4.1 Flash</a></nav>
@@ -519,27 +518,27 @@
 <h2>What runs it</h2>
 <p class="block-lead">This site only answers which tier to download. Running it is a different problem — the tools below <b>document local-model support in their own docs</b> (Ollama / vLLM / llama.cpp / LM Studio). Follow the link to see how.</p>
 <div class="comp-grid">
-<a class="comp-card" href="https://tools.specul.com/en/coding/crush.html">
+<a class="comp-card" href="https://tools.specul.com/coding/crush.html">
 <b>Crush</b>
 <span>Officially supports llamacpp / lmstudio / ollama — it takes local GGUF directly</span>
 </a>
-<a class="comp-card" href="https://tools.specul.com/en/coding/goose.html">
+<a class="comp-card" href="https://tools.specul.com/coding/goose.html">
 <b>Goose</b>
 <span>Can run entirely on local models (Ollama / LM Studio / Ramalama), no API bill</span>
 </a>
-<a class="comp-card" href="https://tools.specul.com/en/framework/pydantic-ai.html">
+<a class="comp-card" href="https://tools.specul.com/framework/pydantic-ai.html">
 <b>Pydantic AI</b>
 <span>Docs cover three self-hosted routes: Ollama / vLLM / LiteLLM</span>
 </a>
-<a class="comp-card" href="https://tools.specul.com/en/framework/smolagents.html">
+<a class="comp-card" href="https://tools.specul.com/framework/smolagents.html">
 <b>smolagents</b>
 <span>Local inference via Transformers / mlx-lm / Ollama / vLLM</span>
 </a>
-<a class="comp-card" href="https://tools.specul.com/en/coding/cline.html">
+<a class="comp-card" href="https://tools.specul.com/coding/cline.html">
 <b>Cline</b>
 <span>Hooks up to Ollama local models from inside the editor</span>
 </a>
-<a class="comp-card" href="https://tools.specul.com/en/coding/aider-cli.html">
+<a class="comp-card" href="https://tools.specul.com/coding/aider-cli.html">
 <b>Aider</b>
 <span>Switches to a local LLM from the terminal, no vendor lock-in</span>
 </a>

@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -93,6 +93,26 @@
 <header class="page-head">
 <p class="eyebrow">How models are made　<span class="t-tag">training pipeline · stage 9</span></p>
 <h1>Choosing a vision-language model: resolution, grounding and text reading<span class="sub">practitioner-perspective methodology · key facts carry official sources</span></h1>
+<figure class="cx cx-flow" data-cx="m-09-vision-language-flow" data-cx-kind="flow" id="m-09-vision-language-flow">
+<figcaption class="cx-cap"><span class="cx-tag">Decision flow</span><b class="cx-title">Choosing a vision-language model: five task steps</b><span class="cx-meta">From the guide’s five sections</span></figcaption>
+<div class="cx-body"><ol class="cx-flow cx-flow-col"><li class="cx-step">
+<span aria-hidden="true" class="cx-step-n">01</span>
+<span class="cx-step-t">Split by task first: OCR, charts, grounding, video are different problems</span>
+</li><li class="cx-step">
+<span aria-hidden="true" class="cx-step-n">02</span>
+<span class="cx-step-t">Resolution is information: a larger image can matter more than a bigger model</span>
+</li><li class="cx-step">
+<span aria-hidden="true" class="cx-step-n">03</span>
+<span class="cx-step-t">Grounding and coordinates: it must say where, not just what</span>
+</li><li class="cx-step">
+<span aria-hidden="true" class="cx-step-n">04</span>
+<span class="cx-step-t">Text and tables: check OCR failures before reasoning</span>
+</li><li class="cx-step">
+<span aria-hidden="true" class="cx-step-n">05</span>
+<span class="cx-step-t">Evaluation and cost: decide on your own task set and per-task cost</span>
+</li></ol></div>
+<details class="cx-data"><summary>View data table</summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col">Step</th><th scope="col">What</th></tr></thead><tbody><tr><th scope="row">1</th><td>Split by task first: OCR, charts, grounding, video are different problems</td></tr><tr><th scope="row">2</th><td>Resolution is information: a larger image can matter more than a bigger model</td></tr><tr><th scope="row">3</th><td>Grounding and coordinates: it must say where, not just what</td></tr><tr><th scope="row">4</th><td>Text and tables: check OCR failures before reasoning</td></tr><tr><th scope="row">5</th><td>Evaluation and cost: decide on your own task set and per-task cost</td></tr></tbody></table></div></details><p class="cx-note">Step titles are the guide’s five section headings; a reading order, not a model score.</p>
+</figure>
 <p class="lede">VLMs differ most across three task families: description, grounding and text reading. Selection should test them separately and include the cost of image tokens.</p>
 </header>
 <nav aria-label="Article contents" class="fam-sec"><p>On this page</p><ul><li><a href="#guide-section-1">Split by task first</a></li><li><a href="#guide-section-2">Resolution is information</a></li><li><a href="#guide-section-3">Grounding and coordinates</a></li><li><a href="#guide-section-4">Text and tables</a></li><li><a href="#guide-section-5">Evaluation and cost</a></li></ul></nav>
@@ -129,7 +149,7 @@
 <h2>What to do next</h2>
 <ul><li><a href="/en/guides/gpu-cost-math.html#capacity-workbench">Budget context and concurrency</a></li>
 <li><a href="https://learn.specul.com/en/guide/%E6%80%8E%E4%B9%88%E9%AA%8C%E8%AF%81%20AI%20%E7%9A%84%E8%BE%93%E5%87%BA/">Verify evidence for the output</a></li>
-<li><a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
+<li><a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
 </nav>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>

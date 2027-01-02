@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -179,10 +179,10 @@
 <h2>Turning the write-up into your own checks</h2>
 <p>The value of an evaluation write-up is the check it lets you run, not a conclusion you can quote directly.</p>
 <ul>
-<li>Set your own task and pass criteria first, then decide which scores matter; criteria ideas are in <a href="https://tools.specul.com/en/mcp/guides/evaluation.html" rel="noopener" target="_blank">building an evaluation</a>.</li>
-<li>Run one fixed-input result check; the entry point is the <a href="https://tools.specul.com/en/mcp/guides/selftest-20.html" rel="noopener" target="_blank">20-item self-test</a>.</li>
+<li>Set your own task and pass criteria first, then decide which scores matter; criteria ideas are in <a href="https://tools.specul.com/mcp/guides/evaluation.html" rel="noopener" target="_blank">building an evaluation</a>.</li>
+<li>Run one fixed-input result check; the entry point is the <a href="https://tools.specul.com/mcp/guides/selftest-20.html" rel="noopener" target="_blank">20-item self-test</a>.</li>
 <li>To record assumptions and capacity, use the <a href="https://models.specul.com/en/guides/gpu-cost-math.html#capacity-workbench" rel="noopener" target="_blank">context and concurrency budget</a>. Its formula applies only to standard same-layer full-attention MHA/GQA; MLA, hybrid and sliding-window designs need separate arithmetic.</li>
-<li>For cost composition use the <a href="https://tools.specul.com/en/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>; this site stores no unit prices.</li>
+<li>For cost composition use the <a href="https://tools.specul.com/mcp/guides/cost-calculator.html" rel="noopener" target="_blank">cost calculator</a>; this site stores no unit prices.</li>
 </ul>
 <p>The Learn site pages <a href="https://learn.specul.com/en/term/%E6%A8%A1%E5%9E%8B%E8%AF%84%E6%B5%8B%E7%9A%84%E5%B1%80%E9%99%90/" rel="noopener" target="_blank">limits of model evaluation</a>, <a href="https://learn.specul.com/en/term/%E5%9F%BA%E5%87%86%E6%B5%8B%E8%AF%95/" rel="noopener" target="_blank">benchmark</a> and <a href="https://learn.specul.com/en/term/%E6%A8%A1%E5%9E%8B%E5%8D%A1/" rel="noopener" target="_blank">model card</a> are one-page explainers for users.</p>
 <p>This guide lists which conditions to fill in when reading an official evaluation write-up. Same concept, different depth, cross-linked without duplication.</p>
@@ -191,7 +191,7 @@
 <h2>What to do next</h2>
 <ul><li><a href="/en/guides/gpu-cost-math.html#capacity-workbench">Budget context and concurrency</a></li>
 <li><a href="https://learn.specul.com/en/guide/%E6%80%8E%E4%B9%88%E9%AA%8C%E8%AF%81%20AI%20%E7%9A%84%E8%BE%93%E5%87%BA/">Verify evidence for the output</a></li>
-<li><a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
+<li><a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
 </nav>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
