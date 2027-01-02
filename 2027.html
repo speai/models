@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
+<script defer="" src="brand.js?v=4d7fe45087a6"></script>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>2027 模型增补：Arcee Neo、Apodex Flash 1.0 与 SkyCUA | 模型站</title>
+<meta content="2027 开年模型增补：Arcee Neo-Flash / Neo-Lite 开放权重、Apodex Flash 1.0、SkyCUA 27B 双速 Computer-Use，含规格与边界。" name="description"/>
+<link href="https://models.specul.com/2027.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="2026 模型增补 | 模型站" property="og:site_name"/>
+<meta content="https://models.specul.com/2027.html" property="og:url"/>
+<meta content="2027 模型增补：Arcee Neo、Apodex Flash 1.0 与 SkyCUA | 模型站" property="og:title"/>
+<meta content="2027 开年模型增补：Arcee Neo-Flash / Neo-Lite 开放权重、Apodex Flash 1.0、SkyCUA 27B 双速 Computer-Use，含规格与边界。" property="og:description"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<link href="brand.css?v=4d7fe45087a6" rel="stylesheet"/>
+<link href="u26.css?v=d695da537a16" rel="stylesheet"/>
+<link href="site.css?v=ab4f0b736c65" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"2027 模型增补：Arcee Neo、Apodex Flash 1.0 与 SkyCUA | 模型站","description":"2027 开年模型增补：Arcee Neo-Flash / Neo-Lite 开放权重、Apodex Flash 1.0、SkyCUA 27B 双速 Computer-Use，含规格与边界。","url":"https://models.specul.com/2027.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Models","url":"https://specul.com/"}}</script>
+<link href="lazy-list.css?v=461656db8e43" rel="stylesheet"/>
+<link href="https://models.specul.com/2027.html" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/2027.html" hreflang="en" rel="alternate"/><link href="https://models.specul.com/2027.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=e77f474b249f"/>
+</head>
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="投机取巧">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">投机取巧</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/" aria-current="page"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+<span class="nav-tools">
+<a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
+<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/2027.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/" aria-current="page"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
+<section class="u26-hero"><div class="container">
+<p class="u26-kicker">模型 · 2027 开年增补 · 2026-12-30 至 2027-01-02</p>
+<h1 class="u26-h1">2027 开年第一批：循环 MoE、百万上下文与开放 Computer-Use</h1>
+<p class="u26-lede">汇总 2026-12-30 至 2027-01-02 的模型发布：Arcee 用层循环把有效深度翻倍，Apodex 把百万 token 上下文带进科学工作流，SkyCUA 把快慢双速 Computer-Use Agent 与 27B 权重一起开放。</p>
+<p class="u26-note">本页为 2027 年首批增补，含 2026-12-30 至 2026-12-31 的跨年发布；2026 年度增补见 <a href="2026.html">2026 增补</a>。参数、许可与基准均取官方或公开一手来源，本站不做排名，也不把厂商自评当实测。</p>
+</div></section>
+<section class="u26-section"><div class="container">
+<div class="u26-grid" data-show-all="">
+<article class="u26-card" id="arcee-neo">
+<div class="u26-meta"><span class="u26-badge">2027-01-01</span><span class="u26-tag"><span data-zh="">开放权重</span><span data-en="">Open weights</span></span></div>
+<h2><span data-zh="">Arcee 开源 Neo-Flash / Neo-Lite：426B 与 206B 循环 MoE，512K 上下文</span><span data-en="">Arcee releases Neo-Flash and Neo-Lite: 426B and 206B looped MoE models with 512K context</span></h2>
+<p class="u26-p"><span data-zh="">Arcee AI 发布 Neo-Flash-Base（426B 总参、单 pass 7.04B 激活）与 Neo-Lite-Base（206B 总参、4.07B 激活）两款开放权重 base 模型，支持 512K（524,288）上下文、OpenMDW-1.1 许可。Flash 把 48 个存储层循环成 96 个有效层，中段 24 层过三遍；两者都只提供 base checkpoint，指令版与后训练版本尚未发布。</span><span data-en="">Arcee AI released Neo-Flash-Base (426B total, 7.04B active per pass) and Neo-Lite-Base (206B total, 4.07B active) as open-weight base models with 512K (524,288) context under OpenMDW-1.1. Flash loops 48 stored layers into 96 effective layers by passing its middle 24 layers three times; both ship as base checkpoints only, with instruct and post-trained versions not yet released.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">规模与激活</span><span data-en="">Scale and active params</span></dt><dd><span data-zh="">Neo-Flash：426B 总参，单 pass 7.04B 激活，三层循环后 13.19B 激活；Neo-Lite：206B 总参，4.07B 激活</span><span data-en="">Neo-Flash: 426B total, 7.04B active per pass, 13.19B after three loops; Neo-Lite: 206B total, 4.07B active</span></dd><dt><span data-zh="">循环结构</span><span data-en="">Looped structure</span></dt><dd><span data-zh="">Flash：48 存储层扩成 96 有效层，中间 24 层重复三遍；Neo-Lite：40 层、512 路由专家</span><span data-en="">Flash: 48 stored layers expand to 96 effective layers with the middle 24 run three times; Neo-Lite: 40 layers, 512 routed experts</span></dd><dt><span data-zh="">训练与上下文</span><span data-en="">Training and context</span></dt><dd><span data-zh="">Flash 18T tokens、Lite 65T tokens；两者均为 512K（524,288）上下文</span><span data-en="">Flash 18T tokens, Lite 65T tokens; both use 512K (524,288) context</span></dd><dt><span data-zh="">开放方式</span><span data-en="">Availability</span></dt><dd><span data-zh="">OpenMDW-1.1；仅 base checkpoint，尚无 instruct / 后训练版本与技术报告</span><span data-en="">OpenMDW-1.1; base checkpoints only, no instruct or post-trained versions or technical report yet</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">同一架构下用层循环把有效深度做大，同时保持单 pass 激活较小，是 2027 开年第一个值得跟踪的开放权重路线；两个尺寸一起发布，也方便区分「总参数大」和「推理时真正激活多少」。</span><span data-en="">Using layer loops to increase effective depth while keeping per-pass activations smaller is the first open-weight direction worth tracking in 2027. Releasing both sizes together also helps separate total parameter count from what is actually active at inference.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">只有 base checkpoint，不含指令微调或对话后训练，不能当作开箱即用的助手；官方未发布技术报告与第三方复现。训练配置（2,016 张 GB300、不到 19 天等）与权重体积（BF16 约 852GB / 413GB）均为官方口径，4-way expert parallel 估算约 340GB / 215GB，实际部署需按硬件与并行策略核算。</span><span data-en="">These are base checkpoints only, without instruction tuning or chat post-training, and cannot be treated as turnkey assistants; no technical report or third-party reproduction is available. Training details (2,016 GB300 chips, under 19 days) and weight footprints (about 852GB and 413GB in BF16) are official figures; four-way expert-parallel estimates are about 340GB and 215GB, and deployment must be sized for the actual hardware and parallelism.</span></p></div>
+<p class="u26-src"><span data-zh="">来源：</span><span data-en="">Sources: </span><a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" rel="noopener" target="_blank"><span data-zh="">Arcee 官方博客</span><span data-en="">Arcee official blog</span></a> · <a href="https://huggingface.co/arcee-ai/Neo-Flash-Base" rel="noopener" target="_blank"><span data-zh="">Neo-Flash-Base 模型卡</span><span data-en="">Neo-Flash-Base model card</span></a> · <a href="https://huggingface.co/arcee-ai/Neo-Lite-Base" rel="noopener" target="_blank"><span data-zh="">Neo-Lite-Base 模型卡</span><span data-en="">Neo-Lite-Base model card</span></a> · <a href="https://specul.com/news/arcee-neo.html" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+</article>
+<article class="u26-card" id="apodex-flash-1-0">
+<div class="u26-meta"><span class="u26-badge">2027-01-01</span><span class="u26-tag"><span data-zh="">模型发布</span><span data-en="">Model release</span></span></div>
+<h2><span data-zh="">Apodex Flash 1.0 发布：200B MoE、百万 token 上下文，面向科学发现但只走 API</span><span data-en="">Apodex Flash 1.0 launches: 200B MoE, million-token context, science-focused and API-only</span></h2>
+<p class="u26-p"><span data-zh="">Apodex 发布面向科学发现的 Flash 1.0：200B 参数 MoE，解码每 token 约 7B 激活，上下文 1,048,576 token，可通过 API 使用；官方强调文献、假设、代码、数据分析和验证等科研工作流，并称配套 TRACES 框架与百万级可执行研究环境。它不开放权重，且公布的基准成绩来自强化学习之前的旧 checkpoint。</span><span data-en="">Apodex launched Flash 1.0 for scientific discovery: a 200B-parameter MoE activating about 7B per token at decode, with 1,048,576-token context and API access. It targets research workflows such as literature, hypotheses, code, data analysis and validation, and mentions a TRACES framework and a million-scale executable research environment. Weights are not released, and the published benchmark scores come from an older checkpoint before reinforcement learning.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">规模</span><span data-en="">Scale</span></dt><dd><span data-zh="">200B 参数 MoE；解码每 token 约 7B 激活</span><span data-en="">200B-parameter MoE; about 7B active per token at decoding</span></dd><dt><span data-zh="">上下文</span><span data-en="">Context</span></dt><dd><span data-zh="">1,048,576 token</span><span data-en="">1,048,576 tokens</span></dd><dt><span data-zh="">提供方式</span><span data-en="">Availability</span></dt><dd><span data-zh="">仅通过 API；不开放权重</span><span data-en="">API only; weights are not released</span></dd><dt><span data-zh="">定位</span><span data-en="">Focus</span></dt><dd><span data-zh="">面向科学发现：文献、假设、代码、数据分析与验证；TRACES 框架与可执行研究环境</span><span data-en="">Scientific discovery: literature, hypotheses, code, data analysis and validation; TRACES framework and executable research environments</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">百万 token 上下文和科研工作流被放在同一个产品叙事里，说明长上下文正在从「能塞进去」转向「能跑完整研究步骤」。它也提醒读者分清模型发布与产品可用性：只走 API 意味着无法下载权重做本地评估。</span><span data-en="">Million-token context and research workflows are packaged into one product story, showing long context moving from “can fit it” to “can run the full research loop”. It also separates model release from product access: API-only means no downloadable weights for local evaluation.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">官方公布的基准是强化学习之前的旧 checkpoint：AA Index 31，低于 DeepSeek V4.1 Flash（1017 Max）的 31.37；Terminal-Bench 4.1 为 43.00%，FrontierPhysics 4.00%，AutomationBench 74.00%，Terminal-Bench-Science 0.1 24.00%，FrontierCode 2.0 27.00%。这些是厂商自报且非最终 RL 模型，未见独立复现；没有开放权重，也没有第三方可核验的完整研究环境细节。</span><span data-en="">The published benchmarks come from an older pre-reinforcement-learning checkpoint: AA Index 31, below DeepSeek V4.1 Flash (1017 Max) at 31.37; Terminal-Bench 4.1 43.00%, FrontierPhysics 4.00%, AutomationBench 74.00%, Terminal-Bench-Science 0.1 24.00% and FrontierCode 2.0 27.00%. These are vendor-reported figures for a model that is not the final RL version, with no independent reproduction; weights are unavailable and details of the research environment cannot be verified by third parties.</span></p></div>
+<p class="u26-src"><span data-zh="">来源：</span><span data-en="">Sources: </span><a href="https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html" rel="noopener" target="_blank"><span data-zh="">官方新闻稿（PR Newswire）</span><span data-en="">Press release (PR Newswire)</span></a> · <a href="https://www.zeniteq.com/news/apodex-flash-1-0-launches-with-a-low-cost-api-pwlaor" rel="noopener" target="_blank"><span data-zh="">Zeniteq 报道</span><span data-en="">Zeniteq report</span></a> · <a href="https://specul.com/news/apodex-flash-1-0.html" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+</article>
+<article class="u26-card" id="skycua">
+<div class="u26-meta"><span class="u26-badge">2026-12-31</span><span class="u26-tag"><span data-zh="">Computer-Use</span><span data-en="">Computer-use</span></span></div>
+<h2><span data-zh="">SkyCUA 开放 27B 权重：双速架构把实时 Computer-Use 的前向次数压下来</span><span data-en="">SkyCUA releases 27B weights: a dual-speed architecture to cut forward passes in real-time computer use</span></h2>
+<p class="u26-p"><span data-zh="">SkyCUA 提出双速 Computer-Use Agent 框架：冻结的主干上同时学习快速动作预测与显式推理，前者一次前向直接预测点击，困难步骤再交给慢速教师出计划。论文称平均模型时间加速 4.33 倍、WebArena-282 达 62.77%、OSWorld-50 达 65.62%；代码、权重与数据以 Apache-2.0 发布。</span><span data-en="">SkyCUA proposes a dual-speed computer-use agent framework: on one frozen backbone it learns fast direct action prediction alongside explicit reasoning, predicting clicks in one forward pass and routing hard steps to a slow teacher for a short plan. The paper reports a 4.33× average model-time speedup, 62.77% on WebArena-282 and 65.62% on OSWorld-50; code, weights and data are released under Apache-2.0.</span></p>
+<dl class="u26-dl"><dt><span data-zh="">架构</span><span data-en="">Architecture</span></dt><dd><span data-zh="">快慢双速共享冻结主干：快速策略单次前向预测点击，困难步骤路由给慢速教师并留下计划</span><span data-en="">Two-speed design on a shared frozen backbone: a fast policy predicts clicks in one forward pass; hard steps route to a slow teacher that leaves a plan</span></dd><dt><span data-zh="">效率与分数</span><span data-en="">Speed and scores</span></dt><dd><span data-zh="">论文称平均模型时间加速 4.33×；WebArena-282 62.77%、OSWorld-50 65.62%</span><span data-en="">Paper reports 4.33× average model-time speedup; 62.77% on WebArena-282 and 65.62% on OSWorld-50</span></dd><dt><span data-zh="">规模与开放</span><span data-en="">Size and release</span></dt><dd><span data-zh="">27B 权重已放出；代码、权重与数据采用 Apache-2.0</span><span data-en="">27B weights released; code, weights and data under Apache-2.0</span></dd><dt><span data-zh="">发布</span><span data-en="">Release</span></dt><dd><span data-zh="">论文 2026-12-30 提交，权重 2026-12-31 放出</span><span data-en="">Paper submitted 30 December 2026; weights released 31 December 2026</span></dd></dl>
+<div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">Computer-Use Agent 的瓶颈常常不是不会点，而是每步都先写长推理链导致太慢；SkyCUA 用「简单步骤快速动作、困难步骤慢想」的路由，把延迟与推理能力拆开处理，对实时操作类 Agent 很有参考价值。</span><span data-en="">The bottleneck for computer-use agents is often not knowing where to click but writing a long reasoning trace before every action; SkyCUA routes easy steps to fast actions and hard steps to slow reasoning, separating latency from reasoning capacity — a useful pattern for real-time agents.</span></p></div>
+<div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">论文称 SkyCUA 在 WebArena-282 上超过 OpenAI Computer-Use v2.5（62.77% vs 62.57%）、OSWorld-50 为 65.62%，4.33× 为平均模型时间加速，均为作者口径，未见独立复现；权重为 27B 级，官方标注需 Linux x86-64 与 CUDA，演示与部署前应核对具体显存与依赖。</span><span data-en="">The paper reports SkyCUA edging OpenAI Computer-Use v2.5 on WebArena-282 (62.77% vs 62.57%) and 65.62% on OSWorld-50, with a 4.33× average model-time speedup; all are author-reported and not independently reproduced. The weights are 27B-class and the release lists Linux x86-64 with CUDA, so check VRAM and dependencies before deployment.</span></p></div>
+<p class="u26-src"><span data-zh="">来源：</span><span data-en="">Sources: </span><a href="https://arxiv.org/abs/2612.48821" rel="noopener" target="_blank"><span data-zh="">arXiv 论文</span><span data-en="">arXiv paper</span></a> · <a href="https://github.com/Accio-org/SkyCUA" rel="noopener" target="_blank"><span data-zh="">GitHub 仓库</span><span data-en="">GitHub repository</span></a> · <a href="https://huggingface.co/Accio-Lab/SkyCUA-27B" rel="noopener" target="_blank"><span data-zh="">Hugging Face 模型卡（SkyCUA-27B）</span><span data-en="">Hugging Face model card (SkyCUA-27B)</span></a> · <a href="https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data" rel="noopener" target="_blank"><span data-zh="">Hugging Face 数据集（SkyCUA-Data）</span><span data-en="">Hugging Face dataset (SkyCUA-Data)</span></a> · <a href="https://specul.com/news/skycua.html" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+</article>
+</div>
+<p class="u26-note"><b>下一步：</b><a href="index.html">回到模型站看全部条目</a> → <a href="2026.html">看 2026 增补</a></p>
+</div></section>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
+</nav>
+</div>
+</footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-ui-aria-label-zh="更多" data-ui-aria-label-en="More"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
+</nav>
+<script defer="" src="lazy-list.js?v=3c72320d17e7"></script>
+</body>
+</html>
