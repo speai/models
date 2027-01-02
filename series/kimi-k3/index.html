@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -93,12 +93,11 @@
 <header class="page-head">
 <p class="eyebrow"><span data-zh="">月之暗面</span><span data-en="">Moonshot AI</span>　·　<span data-zh="">发布于</span><span data-en="">released</span> 2026-06-13</p>
 <h1><span data-zh="">Kimi K3</span><span data-en="">Kimi K3</span></h1>
-<figure class="cx cx-rank" id="m-06-kimi-k3-members" data-cx="m-06-kimi-k3-members" data-cx-kind="rank">
-<figcaption class="cx-cap"><span class="cx-tag"><span data-zh>排序横条</span><span data-en>Ranked bars</span></span><b class="cx-title"><span data-zh>Kimi K3：1 个仓库的 下载量（HF 快照）</span><span data-en>Kimi K3: downloads across 1 repositories (HF snapshot)</span></b><span class="cx-meta"><span data-zh>1 个成员 · 数据取本页系列 JSON 的 downloads/likes</span><span data-en>1 members · downloads/likes from this series JSON</span></span></figcaption>
-<div class="cx-body"><svg class="cx-svg" viewBox="0 0 680 60" role="img" aria-label="Kimi K3 系列成员下载量横条图" data-ui-aria-label-zh="Kimi K3 系列成员下载量横条图" data-ui-aria-label-en="Kimi K3 series member downloads" xmlns="http://www.w3.org/2000/svg"><text x="182" y="24.5" class="cx-bar-label" data-zh text-anchor="end">Kimi K3</text><text x="182" y="24.5" class="cx-bar-label" data-en text-anchor="end">Kimi K3</text><rect class="cx-bar-bg" x="190" y="14" width="426" height="14" rx="3"/><rect class="cx-bar" x="190" y="14" width="426.0" height="14" rx="3" fill="var(--brand)"><title>Kimi K3 862111</title></rect><text x="622" y="24.5" class="cx-bar-val" data-zh>862111 次</text><text x="622" y="24.5" class="cx-bar-val" data-en>862111 downloads</text></svg></div>
-<details class="cx-data"><summary><span data-zh>看数据表</span><span data-en>View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh>仓库</span><span data-en>Repository</span></th><th scope="col"><span data-zh>下载</span><span data-en>Downloads</span></th></tr></thead><tbody><tr><th scope="row"><span data-zh>Kimi K3</span><span data-en>Kimi K3</span></th><td><span data-zh>862111 次</span><span data-en>862111 downloads</span></td></tr></tbody></table></div></details><p class="cx-note"><span data-zh>数值为 Hugging Face 公开快照的 downloads/likes，只表示热度，不是能力或质量排名；缺失记 0。</span><span data-en>Values are Hugging Face public snapshot downloads/likes: popularity signals only, not capability or quality; missing values count as 0.</span></p>
+<figure class="cx cx-rank" data-cx="m-06-kimi-k3-members" data-cx-kind="rank" id="m-06-kimi-k3-members">
+<figcaption class="cx-cap"><span class="cx-tag"><span data-zh="">排序横条</span><span data-en="">Ranked bars</span></span><b class="cx-title"><span data-zh="">Kimi K3：1 个仓库的 下载量（HF 快照）</span><span data-en="">Kimi K3: downloads across 1 repositories (HF snapshot)</span></b><span class="cx-meta"><span data-zh="">1 个成员 · 数据取本页系列 JSON 的 downloads/likes</span><span data-en="">1 members · downloads/likes from this series JSON</span></span></figcaption>
+<div class="cx-body"><svg aria-label="Kimi K3 系列成员下载量横条图" class="cx-svg" data-ui-aria-label-en="Kimi K3 series member downloads" data-ui-aria-label-zh="Kimi K3 系列成员下载量横条图" role="img" viewbox="0 0 680 60" xmlns="http://www.w3.org/2000/svg"><text class="cx-bar-label" data-zh="" text-anchor="end" x="182" y="24.5">Kimi K3</text><text class="cx-bar-label" data-en="" text-anchor="end" x="182" y="24.5">Kimi K3</text><rect class="cx-bar-bg" height="14" rx="3" width="426" x="190" y="14"></rect><rect class="cx-bar" fill="var(--brand)" height="14" rx="3" width="426.0" x="190" y="14"><title>Kimi K3 862111</title></rect><text class="cx-bar-val" data-zh="" x="622" y="24.5">862111 次</text><text class="cx-bar-val" data-en="" x="622" y="24.5">862111 downloads</text></svg></div>
+<details class="cx-data"><summary><span data-zh="">看数据表</span><span data-en="">View data table</span></summary><div class="cx-data-wrap"><table class="cx-tbl"><thead><tr><th scope="col"><span data-zh="">仓库</span><span data-en="">Repository</span></th><th scope="col"><span data-zh="">下载</span><span data-en="">Downloads</span></th></tr></thead><tbody><tr><th scope="row"><span data-zh="">Kimi K3</span><span data-en="">Kimi K3</span></th><td><span data-zh="">862111 次</span><span data-en="">862111 downloads</span></td></tr></tbody></table></div></details><p class="cx-note"><span data-zh="">数值为 Hugging Face 公开快照的 downloads/likes，只表示热度，不是能力或质量排名；缺失记 0。</span><span data-en="">Values are Hugging Face public snapshot downloads/likes: popularity signals only, not capability or quality; missing values count as 0.</span></p>
 </figure>
-
 <p class="lede"><span data-zh="">月之暗面开放权重系列，快照收录 41 家量化仓；数量不代表模型质量或运行兼容性。</span><span data-en="">Moonshot's open-weight series, with 41 quantisation repos in the snapshot. Counts do not establish quality or runtime compatibility.</span></p>
 <ul class="pos"><li><span data-zh="">通用对话</span><span data-en="">General chat</span></li><li><span data-zh="">长上下文</span><span data-en="">Long context</span></li></ul>
 <nav class="member-nav"><a href="#m0"><span data-zh="">Kimi K3</span><span data-en="">Kimi K3</span></a></nav>
@@ -147,12 +146,12 @@
 </div>
 <div class="block" id="b0">
 <h4><span class="blk">B</span><span data-zh="">该选哪个</span><span data-en="">Which one to pick</span> <small><span data-zh="">按你的显存倒推</span><span data-en="">work backwards from your VRAM</span></small></h4>
-        <div class="lazy-slot" data-lazy-key="b0">
-          <p class="block-lead"><span data-zh>本区块含显存示意筛选、容量预算表与发布文件体积清单，页面载入后自动展开。</span><span data-en>This block contains the illustrative VRAM filter, capacity tables and published file sizes. It expands automatically after the page loads.</span></p>
-          <p><button type="button" class="vt-preset lazy-btn" data-lazy-hydrate="1"><span data-zh>展开选档与体积清单</span><span data-en>Show VRAM picker and file sizes</span></button></p>
-          <noscript><p class="muted small"><span data-zh>需启用 JavaScript 展开交互式显存筛选与完整档位表；上方静态摘要无需脚本即可阅读。</span><span data-en>JavaScript is required to expand the interactive VRAM filter and full tier table; the static summary above remains available without scripts.</span></p></noscript>
-        </div>
-      </div>
+<div class="lazy-slot" data-lazy-key="b0">
+<p class="block-lead"><span data-zh="">本区块含显存示意筛选、容量预算表与发布文件体积清单，页面载入后自动展开。</span><span data-en="">This block contains the illustrative VRAM filter, capacity tables and published file sizes. It expands automatically after the page loads.</span></p>
+<p><button class="vt-preset lazy-btn" data-lazy-hydrate="1" type="button"><span data-zh="">展开选档与体积清单</span><span data-en="">Show VRAM picker and file sizes</span></button></p>
+<noscript><p class="muted small"><span data-zh="">需启用 JavaScript 展开交互式显存筛选与完整档位表；上方静态摘要无需脚本即可阅读。</span><span data-en="">JavaScript is required to expand the interactive VRAM filter and full tier table; the static summary above remains available without scripts.</span></p></noscript>
+</div>
+</div>
 <div class="block" id="c0">
 <h4><span class="blk">C</span><span data-zh="">量化版本总表</span><span data-en="">Quantisation versions</span> <small><span data-zh="">横向对比</span><span data-en="">side by side</span></small></h4>
 <table class="variants">
@@ -313,20 +312,20 @@
 </div>
 <div class="block" id="d0">
 <h4><span class="blk">D</span><span data-zh="">每个变体详解</span><span data-en="">Every variant in detail</span> <small><span data-zh="">七字段</span><span data-en="">seven fields</span></small></h4>
-        <div class="lazy-slot" data-lazy-key="d0">
-          <p class="block-lead"><span data-zh>本区块含 10 个量化来源的七字段详解与筛选器（量化者 / 档位 / 许可），页面载入后自动展开。</span><span data-en>This block contains the seven-field breakdown and filters for 10 quantisation sources (quantiser / tier / licence). It expands automatically after the page loads.</span></p>
-          <p><button type="button" class="vt-preset lazy-btn" data-lazy-hydrate="1"><span data-zh>展开变体详解与筛选</span><span data-en>Show variant details and filters</span></button></p>
-          <noscript><p class="muted small"><span data-zh>需启用 JavaScript 查看七字段详解与筛选器；以下为精简来源列表：</span><span data-en>JavaScript is required for the full seven-field cards and filters. Compact source list:</span></p><ul class="log"><li><a href="https://huggingface.co/unsloth/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>unsloth</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/AtomicChat/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>AtomicChat</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/6block/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>6block</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/vcruz305/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>vcruz305</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/qtum/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>qtum</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/Kuberwastaken/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>Kuberwastaken</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/GrEarl/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>GrEarl</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/aria220/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>aria220</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/Amynnnn/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>Amynnnn</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/hudabey/Kimi-K3-GGUF" target="_blank" rel="noopener"><code>hudabey</code></a> <span class="muted small">other</span></li></ul></noscript>
-        </div>
-      </div>
+<div class="lazy-slot" data-lazy-key="d0">
+<p class="block-lead"><span data-zh="">本区块含 10 个量化来源的七字段详解与筛选器（量化者 / 档位 / 许可），页面载入后自动展开。</span><span data-en="">This block contains the seven-field breakdown and filters for 10 quantisation sources (quantiser / tier / licence). It expands automatically after the page loads.</span></p>
+<p><button class="vt-preset lazy-btn" data-lazy-hydrate="1" type="button"><span data-zh="">展开变体详解与筛选</span><span data-en="">Show variant details and filters</span></button></p>
+<noscript><p class="muted small"><span data-zh="">需启用 JavaScript 查看七字段详解与筛选器；以下为精简来源列表：</span><span data-en="">JavaScript is required for the full seven-field cards and filters. Compact source list:</span></p><ul class="log"><li><a href="https://huggingface.co/unsloth/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>unsloth</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/AtomicChat/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>AtomicChat</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/6block/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>6block</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/vcruz305/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>vcruz305</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/qtum/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>qtum</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/Kuberwastaken/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>Kuberwastaken</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/GrEarl/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>GrEarl</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/aria220/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>aria220</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/Amynnnn/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>Amynnnn</code></a> <span class="muted small">other</span></li><li><a href="https://huggingface.co/hudabey/Kimi-K3-GGUF" rel="noopener" target="_blank"><code>hudabey</code></a> <span class="muted small">other</span></li></ul></noscript>
+</div>
+</div>
 <div class="block" id="e0">
 <h4><span class="blk">E</span><span data-zh="">量化者档案</span><span data-en="">Quantiser profiles</span> <small><span data-zh="">选量化者意味着什么</span><span data-en="">what choosing a quantiser means</span></small></h4>
-        <div class="lazy-slot" data-lazy-key="e0">
-          <p class="block-lead"><span data-zh>本区块含 10 个量化者的档案说明（选该量化者意味着什么），页面载入后自动展开。</span><span data-en>This block contains profiles for 10 quantisers (what choosing that quantiser means). It expands automatically after the page loads.</span></p>
-          <p><button type="button" class="vt-preset lazy-btn" data-lazy-hydrate="1"><span data-zh>展开量化者档案</span><span data-en>Show quantiser profiles</span></button></p>
-          <noscript><p class="muted small"><span data-zh>需启用 JavaScript 查看量化者档案；以下为精简列表：</span><span data-en>JavaScript is required for the full quantiser profiles. Compact list:</span></p><ul class="log"><li><code>unsloth</code></li><li><code>AtomicChat</code></li><li><code>6block</code></li><li><code>vcruz305</code></li><li><code>qtum</code></li><li><code>Kuberwastaken</code></li><li><code>GrEarl</code></li><li><code>aria220</code></li><li><code>Amynnnn</code></li><li><code>hudabey</code></li></ul></noscript>
-        </div>
-      </div>
+<div class="lazy-slot" data-lazy-key="e0">
+<p class="block-lead"><span data-zh="">本区块含 10 个量化者的档案说明（选该量化者意味着什么），页面载入后自动展开。</span><span data-en="">This block contains profiles for 10 quantisers (what choosing that quantiser means). It expands automatically after the page loads.</span></p>
+<p><button class="vt-preset lazy-btn" data-lazy-hydrate="1" type="button"><span data-zh="">展开量化者档案</span><span data-en="">Show quantiser profiles</span></button></p>
+<noscript><p class="muted small"><span data-zh="">需启用 JavaScript 查看量化者档案；以下为精简列表：</span><span data-en="">JavaScript is required for the full quantiser profiles. Compact list:</span></p><ul class="log"><li><code>unsloth</code></li><li><code>AtomicChat</code></li><li><code>6block</code></li><li><code>vcruz305</code></li><li><code>qtum</code></li><li><code>Kuberwastaken</code></li><li><code>GrEarl</code></li><li><code>aria220</code></li><li><code>Amynnnn</code></li><li><code>hudabey</code></li></ul></noscript>
+</div>
+</div>
 <div class="block" id="f0">
 <h4><span class="blk">F</span><span data-zh="">更新记录</span><span data-en="">Update history</span> <small><span data-zh="">谁在跟进</span><span data-en="">who is keeping up</span></small></h4>
 <p class="block-lead"><span data-zh="">按更新时间倒序。更新频繁说明该量化者在跟进新版本；长期不更新则基础模型升版后可能不同步。</span><span data-en="">Sorted by most recent update. Frequent updates mean the quantiser is tracking new releases; a long silence means it may have fallen behind the base model.</span></p>
@@ -424,8 +423,8 @@
 </section>
 </div>
 <!-- B2：量化仓筛选（脚本在 site-filter.js，读 .vwrap 作用域） -->
-<script src="series-data.js?v=4c5d88009521" defer></script>
-<script src="/series-lazy.js?v=a9e7f207598f" defer></script>
+<script defer="" src="series-data.js?v=4c5d88009521"></script>
+<script defer="" src="/series-lazy.js?v=a9e7f207598f"></script>
 <script src="/series.js?v=fbed89e081ce"></script>
 </main>
 <footer class="site-footer foot-single">

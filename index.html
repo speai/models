@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -24,7 +24,7 @@
 <link href="brand.css?v=4d7fe45087a6" rel="stylesheet"/>
 <link href="site.css?v=ab4f0b736c65" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"开放权重该怎么选 · AI 模型","url":"https://models.specul.com/","description":"想在本地跑大模型？两步都有出处：先看家族谱系卡选家族/代次/尺寸/许可，再看系列页选量化版（11 个系列、16 个模型仓、129 个量化仓、1262 个量化档、54 位量化者、1337 个 GGUF 文件）。不托管权重。"}</script>
-<link href="https://models.specul.com/" hreflang="zh-CN" rel="alternate"/><link href="https://models.specul.com/en/" hreflang="en" rel="alternate"/><link href="https://models.specul.com/" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="lazy-list.css?v=461656db8e43" />
+<link href="lazy-list.css?v=461656db8e43" rel="stylesheet"/>
 <link rel="stylesheet" href="brand-compat.css?v=e77f474b249f"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
@@ -224,7 +224,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <p class="vz-foot"><span data-zh="">Mistral Large 4 与 Muse Spark 的许可是「修改版 MIT / 厂商许可」，不是 OSI 标准；商用前读原文。</span><span data-en="">Mistral Large 4 and Muse Spark use modified MIT / vendor licences, not OSI-approved terms; read the text before commercial use.</span></p>
 </figure></div>
 <p class="vz-foot vz-foot-wide"><span data-zh="">说明：家族、系列、模型仓、量化仓、量化档和 GGUF 文件数都来自当前数据；数字用于看体量，不用于给模型排高低。</span><span data-en="">Note: family, series, model-repo, quant-repo, tier and GGUF counts come from the current data; they show scale, not a model ranking.</span></p>
-<p class="vz-more"><a href="2026.html"><span data-zh="">看 2026 模型增补：Mistral Large 4、Muse Spark、MiMo、Kimi K3、DeepSeek V4.1、GLM-5.3</span><span data-en="">See the 2026 model patch: Mistral Large 4, Muse Spark, MiMo, Kimi K3, DeepSeek V4.1, GLM-5.3</span> →</a></p>
+<p class="vz-more"><a href="2027.html"><span data-zh="">看 2027 开年模型增补：Arcee Neo、Apodex Flash 1.0、SkyCUA</span><span data-en="">See the 2027 opening model patch: Arcee Neo, Apodex Flash 1.0, SkyCUA</span> →</a> · <a href="2026.html"><span data-zh="">2026 增补</span><span data-en="">2026 patch</span></a></p>
 </div>
 </section>
 <section class="family-list">
@@ -232,7 +232,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <p class="sec-desc"><span data-zh="">每个开放权重家族一张卡：它是什么来头、现在哪一代、有哪些尺寸档、许可能不能商用、官方说过什么能力。家族内哪一代有量化对比，卡上直接给入口。</span><span data-en="">One card per open-weight family: where it comes from, which generation is current, what size tiers exist, whether the licence allows commercial use, and what the vendor officially claims. Where a generation has quantisation coverage, the card links straight to it.</span></p>
 <p class="sec-desc"><a href="matrix.html"><b><span data-zh="">不想一张张点？看 39 个家族的横向选型矩阵 →</span><span data-en="">Do not want to open 39 cards? See the 39-family comparison matrix →</span></b></a> <span data-zh="">参数、上下文、许可、本站量化覆盖与参考显存放一张表里。</span><span data-en="">Parameters, context, licence, on-site quantisation coverage and reference VRAM in one table.</span></p>
 <div class="famcards">
-        <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0 other" href="families/agent-venus/">
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="unknown" data-cn-origin="domestic" data-lic="apache-2.0 other" href="families/agent-venus/">
 <div class="m-famcard-h">
 <h3>Agent-Venus</h3>
 <span class="m-famcard-vendor"><span data-zh="">蚂蚁集团 inclusionAI</span><span data-en="">Ant Group inclusionAI</span></span>
@@ -247,7 +247,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state is-warn"><span data-zh="">备案未资料</span><span data-en="">filing unknown</span></span></div>
 <p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
 </a>
-        <a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="families/blink/">
+<a class="m-famcard" data-cn-direct="unknown" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="mit" href="families/blink/">
 <div class="m-famcard-h">
 <h3>Minish · blink</h3>
 <span class="m-famcard-vendor"><span data-zh="">Minish（Minish Lab）</span><span data-en="">Minish (Minish Lab)</span></span>
@@ -262,7 +262,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连未资料</span><span data-en="">direct unknown</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
 </a>
-        <a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/command/">
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="not-filed" data-cn-origin="foreign" data-lic="apache-2.0" href="families/command/">
 <div class="m-famcard-h">
 <h3>Command A</h3>
 <span class="m-famcard-vendor">Cohere</span>
@@ -277,7 +277,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">未收量化对比，卡内说明原因 →</span><span data-en="">No quantisation coverage — see the card →</span></p>
 </a>
-        <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="mit" href="families/deepseek/">
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" data-lic="mit" href="families/deepseek/">
 <div class="m-famcard-h">
 <h3>DeepSeek</h3>
 <span class="m-famcard-vendor"><span data-zh="">深度求索 DeepSeek</span><span data-en="">DeepSeek</span></span>
@@ -292,18 +292,18 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看量化对比（DeepSeek V4）→</span><span data-en="">Quantisation coverage (DeepSeek V4) →</span></p>
 </a>
-      </div>
-        <div class="spec-lazy" data-lazy-list data-lazy-key="families" data-global="__MODELS_INDEX_LAZY" data-src="models-index-data.js?v=d471c04fecfc" data-batch="6" data-total="39" data-unit-zh="个家族" data-unit-en="families">
-          <button type="button" class="spec-lazy-btn" data-lazy-btn hidden><span data-zh>展开其余 <span data-lazy-rem>35</span> 个家族</span><span data-en>Show <span data-lazy-rem>35</span> more families</span></button>
-          <p class="spec-lazy-status" data-lazy-status aria-live="polite"></p>
-          <noscript><div class="spec-lazy-noscript"><p><strong>其余 35 个家族</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="families/dm1/">Dexmal · DM1</a></li><li><a href="families/dt-ocr/">DT-OCR</a></li><li><a href="families/duo/">inclusionAI · Duo</a></li><li><a href="families/falcon/">Falcon</a></li><li><a href="families/gemma/">Gemma</a></li><li><a href="families/glm/">GLM 智谱</a></li><li><a href="families/gpt-oss/">gpt-oss</a></li><li><a href="families/granite/">Granite</a></li><li><a href="families/kat/">KAT Coder</a></li><li><a href="families/kimi/">Kimi</a></li><li><a href="families/laguna/">Laguna</a></li><li><a href="families/ling/">Ling</a></li><li><a href="families/llada/">LLaDA3.0-Live</a></li><li><a href="families/llama/">Llama</a></li><li><a href="families/llm-jp/">LLM-jp</a></li><li><a href="families/longcat/">美团 LongCat</a></li><li><a href="families/magi/">Sand.ai · MAGI</a></li><li><a href="families/minicpm/">MiniCPM</a></li><li><a href="families/mistral/">Mistral</a></li><li><a href="families/muse/">Muse</a></li><li><a href="families/nanbeige/">南北阁 Nanbeige</a></li><li><a href="families/nemotron/">Nemotron</a></li><li><a href="families/neutrino/">Fermion · Neutrino-2</a></li><li><a href="families/olmo/">OLMo</a></li><li><a href="families/openmoss/">OpenMOSS OpenETA</a></li><li><a href="families/ornith/">Ornith</a></li><li><a href="families/phi/">Phi</a></li><li><a href="families/qwen/">千问 Qwen</a></li><li><a href="families/refineicl/">RefineICL</a></li><li><a href="families/sage-ncp/">InternLM · Sage-NCP</a></li><li><a href="families/sensenova/">商汤 SenseNova</a></li><li><a href="families/tencent/">腾讯混元</a></li><li><a href="families/thinkingmachines/">Thinking Machines · Inkling</a></li><li><a href="families/villanova/">Villanova</a></li><li><a href="families/zyphra/">Zyphra</a></li></ul></div></noscript>
-        </div>
+</div>
+<div class="spec-lazy" data-batch="6" data-global="__MODELS_INDEX_LAZY" data-lazy-key="families" data-lazy-list="" data-src="models-index-data.js?v=d471c04fecfc" data-total="39" data-unit-en="families" data-unit-zh="个家族">
+<button class="spec-lazy-btn" data-lazy-btn="" hidden="" type="button"><span data-zh="">展开其余 <span data-lazy-rem="">35</span> 个家族</span><span data-en="">Show <span data-lazy-rem="">35</span> more families</span></button>
+<p aria-live="polite" class="spec-lazy-status" data-lazy-status=""></p>
+<noscript><div class="spec-lazy-noscript"><p><strong>其余 35 个家族</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="families/dm1/">Dexmal · DM1</a></li><li><a href="families/dt-ocr/">DT-OCR</a></li><li><a href="families/duo/">inclusionAI · Duo</a></li><li><a href="families/falcon/">Falcon</a></li><li><a href="families/gemma/">Gemma</a></li><li><a href="families/glm/">GLM 智谱</a></li><li><a href="families/gpt-oss/">gpt-oss</a></li><li><a href="families/granite/">Granite</a></li><li><a href="families/kat/">KAT Coder</a></li><li><a href="families/kimi/">Kimi</a></li><li><a href="families/laguna/">Laguna</a></li><li><a href="families/ling/">Ling</a></li><li><a href="families/llada/">LLaDA3.0-Live</a></li><li><a href="families/llama/">Llama</a></li><li><a href="families/llm-jp/">LLM-jp</a></li><li><a href="families/longcat/">美团 LongCat</a></li><li><a href="families/magi/">Sand.ai · MAGI</a></li><li><a href="families/minicpm/">MiniCPM</a></li><li><a href="families/mistral/">Mistral</a></li><li><a href="families/muse/">Muse</a></li><li><a href="families/nanbeige/">南北阁 Nanbeige</a></li><li><a href="families/nemotron/">Nemotron</a></li><li><a href="families/neutrino/">Fermion · Neutrino-2</a></li><li><a href="families/olmo/">OLMo</a></li><li><a href="families/openmoss/">OpenMOSS OpenETA</a></li><li><a href="families/ornith/">Ornith</a></li><li><a href="families/phi/">Phi</a></li><li><a href="families/qwen/">千问 Qwen</a></li><li><a href="families/refineicl/">RefineICL</a></li><li><a href="families/sage-ncp/">InternLM · Sage-NCP</a></li><li><a href="families/sensenova/">商汤 SenseNova</a></li><li><a href="families/tencent/">腾讯混元</a></li><li><a href="families/thinkingmachines/">Thinking Machines · Inkling</a></li><li><a href="families/villanova/">Villanova</a></li><li><a href="families/zyphra/">Zyphra</a></li></ul></div></noscript>
+</div>
 </section>
 <section class="closed-list">
 <h2><span data-zh="">闭源模型，拿来对照</span><span data-en="">Closed models, for comparison</span> <small><span data-zh="">官方规格与许可，够你做取舍</span><span data-en="">official specs and licences, enough for a decision</span></small></h2>
 <p class="sec-desc"><span data-zh="">选开放权重时，闭源 API 往往是另一条路。每张卡只记三件事：现在哪一代、官方说过什么规格、资料最后更新在什么时候。厂商改规格不会通知，所以卡上会标下次该看的时间；不写价格数字，定价直接看官方页。</span><span data-en="">When choosing open weights, a closed API is often the other path. Each card records three things: which generation is current, what the vendor officially claims, and when the card was last updated. Vendors change specs without notice, so the card says when to look again. No price figures; pricing lives on the official page.</span></p>
 <div class="famcards">
-        <a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" href="closed/claude/">
+<a class="m-famcard" data-cn-direct="no" data-cn-filing="not-filed" data-cn-origin="foreign" href="closed/claude/">
 <div class="m-famcard-h">
 <h3><span data-zh="">Claude（闭源 API）</span><span data-en="">Claude (closed API)</span></h3>
 <span class="m-famcard-vendor">Anthropic</span>
@@ -318,7 +318,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag is-cyan"><span data-zh="">国外出品</span><span data-en="">foreign-made</span></span> <span class="t-tag"><span data-zh="">直连不可达</span><span data-en="">direct blocked</span></span> <span class="t-state"><span data-zh="">未见于备案名单</span><span data-en="">not in filing list</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
 </a>
-        <a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" href="closed/doubao/">
+<a class="m-famcard" data-cn-direct="yes" data-cn-filing="filed" data-cn-origin="domestic" href="closed/doubao/">
 <div class="m-famcard-h">
 <h3><span data-zh="">豆包（闭源 API）</span><span data-en="">Doubao (closed API)</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">字节跳动 · 火山引擎</span><span data-en="">ByteDance · Volcengine</span></span>
@@ -333,18 +333,18 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 <div class="m-famcard-cn"><span class="t-tag"><span data-zh="">国产</span><span data-en="">domestic</span></span> <span class="t-tag is-cyan"><span data-zh="">国内可直连</span><span data-en="">direct OK</span></span> <span class="t-state is-ok"><span data-zh="">已备案</span><span data-en="">filed</span></span></div>
 <p class="m-famcard-go"><span data-zh="">看官方规格快照 →</span><span data-en="">Official spec snapshot →</span></p>
 </a>
-      </div>
-        <div class="spec-lazy" data-lazy-list data-lazy-key="closed" data-global="__MODELS_INDEX_LAZY" data-src="models-index-data.js?v=d471c04fecfc" data-batch="4" data-total="8" data-unit-zh="个闭源模型" data-unit-en="closed models">
-          <button type="button" class="spec-lazy-btn" data-lazy-btn hidden><span data-zh>展开其余 <span data-lazy-rem>6</span> 个闭源模型</span><span data-en>Show <span data-lazy-rem>6</span> more closed models</span></button>
-          <p class="spec-lazy-status" data-lazy-status aria-live="polite"></p>
-          <noscript><div class="spec-lazy-noscript"><p><strong>其余 6 个闭源模型</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="closed/gemini/">Gemini（闭源 API）</a></li><li><a href="closed/glm/">GLM（闭源 API）</a></li><li><a href="closed/gpt/">GPT（闭源 API）</a></li><li><a href="closed/grok/">Grok（闭源 API）</a></li><li><a href="closed/kimi/">Kimi（闭源 API）</a></li><li><a href="closed/qwen/">Qwen（闭源 API）</a></li></ul></div></noscript>
-        </div>
+</div>
+<div class="spec-lazy" data-batch="4" data-global="__MODELS_INDEX_LAZY" data-lazy-key="closed" data-lazy-list="" data-src="models-index-data.js?v=d471c04fecfc" data-total="8" data-unit-en="closed models" data-unit-zh="个闭源模型">
+<button class="spec-lazy-btn" data-lazy-btn="" hidden="" type="button"><span data-zh="">展开其余 <span data-lazy-rem="">6</span> 个闭源模型</span><span data-en="">Show <span data-lazy-rem="">6</span> more closed models</span></button>
+<p aria-live="polite" class="spec-lazy-status" data-lazy-status=""></p>
+<noscript><div class="spec-lazy-noscript"><p><strong>其余 6 个闭源模型</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="closed/gemini/">Gemini（闭源 API）</a></li><li><a href="closed/glm/">GLM（闭源 API）</a></li><li><a href="closed/gpt/">GPT（闭源 API）</a></li><li><a href="closed/grok/">Grok（闭源 API）</a></li><li><a href="closed/kimi/">Kimi（闭源 API）</a></li><li><a href="closed/qwen/">Qwen（闭源 API）</a></li></ul></div></noscript>
+</div>
 </section>
 <section class="guide-list" id="guides">
 <h2><span data-zh="">模型是怎么做出来的</span><span data-en="">How models are made</span> <small><span data-zh="">从训练到部署</span><span data-en="">from training to serving</span></small></h2>
 <p class="sec-desc"><span data-zh="">这一栏回答「模型是怎么被造出来、又是怎么跑起来的」。学 AI 站讲使用者视角的基础，这里讲从业者的决定和代价。关键事实都挂论文或官方模型卡，拿不准的地方会写出来。</span><span data-en="">This section answers how models are built and how they run. Learn covers the user-facing basics; here we go into the decisions and costs practitioners face. Key facts link to papers or official model cards, and open questions are stated as such.</span></p>
 <div class="famcards">
-        <a class="m-famcard" href="guides/pretraining.html">
+<a class="m-famcard" href="guides/pretraining.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">预训练：模型怎么做到「什么都知道一点」</span><span data-en="">Pre-training: how a model comes to know a bit of everything</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
@@ -358,7 +358,7 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 </div>
 <p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
 </a>
-        <a class="m-famcard" href="guides/sft.html">
+<a class="m-famcard" href="guides/sft.html">
 <div class="m-famcard-h">
 <h3><span data-zh="">SFT：让续写机器学会「好好回答」</span><span data-en="">SFT: teaching a completion machine to answer well</span></h3>
 <span class="m-famcard-vendor"><span data-zh="">做模型专题</span><span data-en="">how models are made</span></span>
@@ -372,12 +372,12 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
 </div>
 <p class="m-famcard-go"><span data-zh="">读这一篇 →</span><span data-en="">Read this guide →</span></p>
 </a>
-      </div>
-        <div class="spec-lazy" data-lazy-list data-lazy-key="guides" data-global="__MODELS_INDEX_LAZY" data-src="models-index-data.js?v=d471c04fecfc" data-batch="4" data-total="18" data-unit-zh="篇做模型专题" data-unit-en="model guides">
-          <button type="button" class="spec-lazy-btn" data-lazy-btn hidden><span data-zh>展开其余 <span data-lazy-rem>16</span> 篇做模型专题</span><span data-en>Show <span data-lazy-rem>16</span> more model guides</span></button>
-          <p class="spec-lazy-status" data-lazy-status aria-live="polite"></p>
-          <noscript><div class="spec-lazy-noscript"><p><strong>其余 16 篇做模型专题</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="guides/alignment.html">偏好对齐：RLHF 与 DPO 在解决什么问题</a></li><li><a href="guides/distillation.html">蒸馏：小模型怎么从大模型身上学</a></li><li><a href="guides/data-compute.html">数据与算力：做模型的两大开销</a></li><li><a href="guides/long-context.html">长上下文：窗口、有效利用与成本</a></li><li><a href="guides/moe-selection.html">MoE 选型：总参数、激活参数与真实成本</a></li><li><a href="guides/training-stack.html">开源训练栈：多卡训练的工具链</a></li><li><a href="guides/serving-deep-dive.html">跑起来深水：KV 缓存、批处理与推理引擎</a></li><li><a href="guides/edge-deployment.html">端侧部署：带宽、量化与功耗的三重约束</a></li><li><a href="guides/gpu-cost-math.html">GPU 事实与成本数学：跑模型的硬件账</a></li><li><a href="guides/task-models.html">任务模型：嵌入、重排、OCR 与语音识别</a></li><li><a href="guides/vision-language-selection.html">视觉语言模型选型：分辨率、定位与读字</a></li><li><a href="guides/local-log-retention.html">把日志留在本地到底意味着什么</a></li><li><a href="guides/multimodal-memory.html">多模态模型的显存账怎么算</a></li><li><a href="guides/pre-flight-checks.html">本地跑起来之前先确认的七件事</a></li><li><a href="guides/quant-tier-precision.html">量化档位与精度损失：能说什么、不能说什么</a></li><li><a href="guides/read-official-evals.html">怎么按官方口径读一个模型的评测说明</a></li></ul></div></noscript>
-        </div>
+</div>
+<div class="spec-lazy" data-batch="4" data-global="__MODELS_INDEX_LAZY" data-lazy-key="guides" data-lazy-list="" data-src="models-index-data.js?v=d471c04fecfc" data-total="18" data-unit-en="model guides" data-unit-zh="篇做模型专题">
+<button class="spec-lazy-btn" data-lazy-btn="" hidden="" type="button"><span data-zh="">展开其余 <span data-lazy-rem="">16</span> 篇做模型专题</span><span data-en="">Show <span data-lazy-rem="">16</span> more model guides</span></button>
+<p aria-live="polite" class="spec-lazy-status" data-lazy-status=""></p>
+<noscript><div class="spec-lazy-noscript"><p><strong>其余 16 篇做模型专题</strong>（启用 JavaScript 可展开完整卡片；以下为精简链接）：</p><ul class="spec-lazy-list"><li><a href="guides/alignment.html">偏好对齐：RLHF 与 DPO 在解决什么问题</a></li><li><a href="guides/distillation.html">蒸馏：小模型怎么从大模型身上学</a></li><li><a href="guides/data-compute.html">数据与算力：做模型的两大开销</a></li><li><a href="guides/long-context.html">长上下文：窗口、有效利用与成本</a></li><li><a href="guides/moe-selection.html">MoE 选型：总参数、激活参数与真实成本</a></li><li><a href="guides/training-stack.html">开源训练栈：多卡训练的工具链</a></li><li><a href="guides/serving-deep-dive.html">跑起来深水：KV 缓存、批处理与推理引擎</a></li><li><a href="guides/edge-deployment.html">端侧部署：带宽、量化与功耗的三重约束</a></li><li><a href="guides/gpu-cost-math.html">GPU 事实与成本数学：跑模型的硬件账</a></li><li><a href="guides/task-models.html">任务模型：嵌入、重排、OCR 与语音识别</a></li><li><a href="guides/vision-language-selection.html">视觉语言模型选型：分辨率、定位与读字</a></li><li><a href="guides/local-log-retention.html">把日志留在本地到底意味着什么</a></li><li><a href="guides/multimodal-memory.html">多模态模型的显存账怎么算</a></li><li><a href="guides/pre-flight-checks.html">本地跑起来之前先确认的七件事</a></li><li><a href="guides/quant-tier-precision.html">量化档位与精度损失：能说什么、不能说什么</a></li><li><a href="guides/read-official-evals.html">怎么按官方口径读一个模型的评测说明</a></li></ul></div></noscript>
+</div>
 </section>
 <section class="howto">
 <h2><span data-zh="">怎么用这个站</span><span data-en="">How to use this site</span></h2>
@@ -680,6 +680,6 @@ html[data-lang="en"] .bench-spot .qs-figure .qs-img-en{display:block}
     <a href="https://models.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
     <button type="button" id="tabMore" class="tab-more" aria-controls="navDrawer" aria-expanded="false" data-ui-aria-label-zh="更多" data-ui-aria-label-en="More"><span class="ti" aria-hidden="true">⋯</span><span data-zh>更多</span><span data-en>More</span></button>
 </nav>
-<script src="lazy-list.js?v=3c72320d17e7" defer></script>
+<script defer="" src="lazy-list.js?v=3c72320d17e7"></script>
 </body>
 </html>
