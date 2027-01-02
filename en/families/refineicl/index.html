@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -118,7 +118,7 @@
 <p>要跑最大档（表格回归 165,359,543 参数（FP32，约 662MB）），显存和预算先按这一档估；小机器别拿最小档的体验代替。 许可含“MITNC-1.0（MIT + NO CLAUDE）：source-available，非 OSI 开源；禁止 Anthropic 及关联方、Claude、Claude Code、ClaudeBot 等抓取、训练、蒸馏、评测或基准测试。TabArena 适配层单独 MIT。”，商用或再分发前先读原文；本页不替你判断。</p>
 </article>
 </div>
-<p class="fam-fit-next">Next: <a href="https://tools.specul.com/en/finder/">narrow to three candidates</a> · <a href="https://models.specul.com/en/license.html">check the licence</a> · <a href="https://tools.specul.com/en/guides/">open task playbooks</a></p>
+<p class="fam-fit-next">Next: <a href="https://tools.specul.com/finder/">narrow to three candidates</a> · <a href="https://models.specul.com/en/license.html">check the licence</a> · <a href="https://tools.specul.com/guides/">open task playbooks</a></p>
 </section>
 <section class="fam-sec">
 <h2>Generations</h2>

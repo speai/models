@@ -16,7 +16,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
@@ -93,6 +93,11 @@
 <header class="page-head">
 <p class="eyebrow">How models are made　<span class="t-tag">training pipeline · stage 8</span></p>
 <h1>Edge deployment: bandwidth, quantisation and power<span class="sub">practitioner-perspective methodology · key facts carry official sources</span></h1>
+<figure class="cx cx-matrix" data-cx="m-09-edge-memory-matrix" data-cx-kind="matrix" id="m-09-edge-memory-matrix">
+<figcaption class="cx-cap"><span class="cx-tag">Glyph matrix</span><b class="cx-title">Unified memory vs discrete VRAM: four scenario checks</b><span class="cx-meta">Qualitative reading of the “Unified vs discrete memory” section</span></figcaption>
+<div class="cx-body"><p class="cx-sr">Screen-reader note: ● yes, ◐ partial, ○ no, ? unknown, · not applicable.</p><div class="cx-scroll"><table class="cx-matrix"><thead><tr><th class="cx-mh-name">Scenario</th><th>Unified</th><th>Discrete</th></tr></thead><tbody><tr><th class="cx-rowh">Small model always-on</th><td data-v="yes">●</td><td data-v="partial">◐</td></tr><tr><th class="cx-rowh">Large-model high throughput</th><td data-v="partial">◐</td><td data-v="yes">●</td></tr><tr><th class="cx-rowh">Expandable memory</th><td data-v="no">○</td><td data-v="yes">●</td></tr><tr><th class="cx-rowh">Cost-sensitive device</th><td data-v="yes">●</td><td data-v="partial">◐</td></tr></tbody></table></div><div class="cx-legend" role="list"><span class="cx-lg" role="listitem"><b aria-hidden="true" class="cx-g cx-g-yes">●</b>Yes</span><span class="cx-lg" role="listitem"><b aria-hidden="true" class="cx-g cx-g-partial">◐</b>Partial</span><span class="cx-lg" role="listitem"><b aria-hidden="true" class="cx-g cx-g-no">○</b>No</span><span class="cx-lg" role="listitem"><b aria-hidden="true" class="cx-g cx-g-unknown">?</b>Unknown</span></div></div>
+<p class="cx-note">● fits ◐ workable with limits ○ not a fit; qualitative reading of the guide’s bandwidth, quantisation and memory notes, not a benchmark.</p>
+</figure>
 <p class="lede">An edge device is not a small server: memory bandwidth, power and cooling become the ceiling before compute does. Accept on tokens per second, peak memory and sustained power.</p>
 </header>
 <nav aria-label="Article contents" class="fam-sec"><p>On this page</p><ul><li><a href="#guide-section-1">Bandwidth hits first</a></li><li><a href="#guide-section-2">Quantisation decides fit</a></li><li><a href="#guide-section-3">Unified vs discrete memory</a></li><li><a href="#guide-section-4">Power and cooling</a></li><li><a href="#guide-section-5">Acceptance checklist</a></li></ul></nav>
@@ -140,7 +145,7 @@
 <h2>What to do next</h2>
 <ul><li><a href="/en/guides/gpu-cost-math.html#capacity-workbench">Budget context and concurrency</a></li>
 <li><a href="https://learn.specul.com/en/guide/%E6%80%8E%E4%B9%88%E9%AA%8C%E8%AF%81%20AI%20%E7%9A%84%E8%BE%93%E5%87%BA/">Verify evidence for the output</a></li>
-<li><a href="https://tools.specul.com/en/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
+<li><a href="https://tools.specul.com/mcp/guides/failure-library.html#by-symptom">Troubleshoot by symptom</a></li></ul>
 </nav>
 <section class="fam-sec fam-sources">
 <h2>Sources</h2>
